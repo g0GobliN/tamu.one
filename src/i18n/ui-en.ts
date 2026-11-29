@@ -155,6 +155,7 @@ export const en = {
     introduction: "Research introduction",
     share: "Share",
     copied: "Link copied",
+    print: "Print",
     inThis: "IN THIS CHAPTER",
     contents: "CONTENTS",
     chapter: "Chapter",

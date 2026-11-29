@@ -3300,3 +3300,72 @@ html[lang="ne"] .collection-number {
   gap: 1.25rem;
   margin-top: 1.25rem;
 }
+
+/* ---------- Print ---------- */
+/*
+ * A printed chapter should be the words, the evidence and the credits: no
+ * navigation, no controls, no dark bands and no footer. Chapters get printed
+ * for classrooms, for family folders and for reading away from a screen.
+ */
+@page {
+  margin: 18mm;
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+  .museum-header,
+  .museum-footer,
+  .reading-progress,
+  .reading-tools,
+  .next-chapter,
+  .reading-section,
+  .reading-meta button,
+  .reading-meta .chapter-picker {
+    display: none !important;
+  }
+  .article-page,
+  .reading,
+  .reading-heading,
+  .reading-body {
+    max-width: none;
+  }
+  .reading {
+    margin: 0;
+    padding: 0;
+  }
+  .reading h1 {
+    font-size: 26pt;
+    line-height: 1.15;
+  }
+  .reading h2 {
+    font-size: 15pt;
+    break-after: avoid;
+  }
+  .reading p,
+  .reading li {
+    orphans: 3;
+    widows: 3;
+  }
+  .article-cover {
+    margin: 0 0 1rem;
+    padding: 0;
+  }
+  .article-cover img {
+    max-height: 7cm;
+    object-fit: cover;
+  }
+  .sources-block a {
+    color: #000;
+    text-decoration: none;
+  }
+  .source-note,
+  .source-review {
+    color: #000;
+  }
+  .source-review {
+    border-top: 1px solid #000;
+  }
+}

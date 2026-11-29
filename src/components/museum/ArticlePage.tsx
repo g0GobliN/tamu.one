@@ -6,6 +6,7 @@ import {
   ChevronDown,
   Clock,
   Link2,
+  Printer,
   Search,
   X,
 } from "lucide-react";
@@ -289,6 +290,9 @@ export function ArticlePage({ slug }: { slug: string }) {
             >
               {copied ? <Check size={14} /> : <Link2 size={14} />}{" "}
               {copied ? ui.article.copied : ui.article.share}
+            </Button>
+            <Button variant="ghost" size="sm" onClick={() => window.print()}>
+              <Printer size={14} /> {ui.article.print}
             </Button>
           </div>
         </header>

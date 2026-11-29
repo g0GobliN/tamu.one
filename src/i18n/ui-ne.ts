@@ -145,6 +145,7 @@ export const ne: Ui = {
     introduction: "अनुसन्धान परिचय",
     share: "साझा गर्नुहोस्",
     copied: "लिङ्क प्रतिलिपि भयो",
+    print: "प्रिन्ट",
     inThis: "यो अध्यायभित्र",
     contents: "विषयसूची",
     chapter: "अध्याय",
