@@ -1,0 +1,254 @@
+[
+  {
+    "id": "tamu",
+    "term": "Tamu",
+    "termNe": "तामु",
+    "definitionEn": "The name Gurung people use for themselves, spoken in ritual and in the names of community organisations. “Gurung” is the name the Nepali state and the wider world have used; Tamu is the self-designation, and the two are not interchangeable in every setting.",
+    "definitionNe": "गुरुङ जनताले आफ्नो लागि प्रयोग गर्ने नाम — कर्मकाण्डमा र सामुदायिक संस्थाका नाममा बोलिने। “गुरुङ” नेपाली राज्य र बाहिरी संसारले प्रयोग गर्ने नाम हो; तामु आत्म-नाम हो, र दुवै सधैँ एकअर्काको ठाउँमा प्रयोग हुँदैनन्।",
+    "article": "gurung-and-tamu",
+    "section": 3
+  },
+  {
+    "id": "gurung-name",
+    "term": "Gurung",
+    "termNe": "गुरुङ",
+    "definitionEn": "The name by which the community is known to the Nepali state, to British recruiters and in the ethnographic literature. Its origin is disputed — a place, an occupation or a clan label — and no derivation is firmly established.",
+    "definitionNe": "नेपाली राज्य, ब्रिटिश भर्तीकर्ता र नृवंशशास्त्रीय साहित्यले समुदायलाई चिन्ने नाम। यसको उत्पत्ति विवादित छ — ठाउँ, पेसा वा कुलको नामबाट आएको भनिन्छ — र कुनै व्युत्पत्ति पक्का भएको छैन।",
+    "article": "gurung-and-tamu",
+    "section": 3
+  },
+  {
+    "id": "tamu-kyi",
+    "term": "Tamu Kyi",
+    "termNe": "तामु क्यि",
+    "definitionEn": "The Gurung language. It is spoken in the villages of the homeland and by scattered families abroad, and in many places it is also the language of ritual recitation.",
+    "definitionNe": "गुरुङ भाषा। मातृभूमिका गाउँहरूमा र प्रवासमा छरिएका परिवारमा बोलिन्छ, र धेरै ठाउँमा कर्मकाण्डको भाषा पनि यही हो।",
+    "article": "tamu-kyi",
+    "section": 0
+  },
+  {
+    "id": "khema",
+    "term": "Khema",
+    "termNe": "खेमा",
+    "definitionEn": "The script developed for writing Tamu Kyi, also called Khema Phri or Khema Lipi. It joined Unicode in September 2024 with the block U+16100–U+1613F, which gives typed Khema characters a stable identity across systems.",
+    "definitionNe": "तामु क्यि लेख्न विकास गरिएको लिपि, जसलाई खेमा फ्रि वा खेमा लिपि पनि भनिन्छ। सेप्टेम्बर २०२४ मा यो युनिकोडमा U+16100–U+1613F ब्लकसहित समावेश भयो, जसले टाइप गरिएका खेमा अक्षरलाई सबै प्रणालीमा एउटै पहिचान दिन्छ।",
+    "article": "gurung-khema",
+    "section": 0
+  },
+  {
+    "id": "lho",
+    "term": "Lho",
+    "termNe": "ल्हो",
+    "definitionEn": "A year in the Tamu twelve-year cycle, each named after an animal — mouse, cow, tiger, cat, eagle and so on. People often know their birth lho, and some families consult it for marriages and auspicious days.",
+    "definitionNe": "तामु बाह्र-वर्षे चक्रमा एक वर्ष, हरेकको नाम एउटा जनावरबाट — मुसा, गाई, बाघ, बिरालो, गरुड आदि। मानिसले आफ्नो जन्म-ल्हो जान्छन्, र केही परिवार विवाह र साइत हेर्दा यसलाई सोध्छन्।",
+    "article": "tamu-calendar",
+    "section": 0
+  },
+  {
+    "id": "lohokor",
+    "term": "Lohokor",
+    "termNe": "ल्होकोर",
+    "definitionEn": "The twelve-year cycle itself — the round of animal years the Tamu calendar counts. An elder may describe age as the animal year of birth plus the number of completed cycles.",
+    "definitionNe": "बाह्र वर्षको चक्र आफैँ — तामु पात्रोले गन्ने जनावर-वर्षहरूको फेरो। एक जना वृद्धले उमेर जन्मको जनावर-वर्ष र पूरा भएका ल्होकोरका रूपमा भन्न सक्छन्।",
+    "article": "tamu-lhosar",
+    "section": 1
+  },
+  {
+    "id": "tamu-lhosar",
+    "term": "Tamu Lhosar",
+    "termNe": "तामु ल्होसार",
+    "definitionEn": "The Tamu new year, celebrated on the fifteenth of Poush and usually falling at the end of December, when the coming animal year is announced. It became a national public holiday in Nepal in 2002.",
+    "definitionNe": "तामु नयाँ वर्ष, पुस १५ गते मनाइन्छ र प्रायः डिसेम्बरको अन्त्यमा पर्छ, जब आउँदो जनावर-वर्ष घोषणा गरिन्छ। सन् २००२ मा यो नेपालमा राष्ट्रिय विदा भयो।",
+    "article": "tamu-lhosar",
+    "section": 0
+  },
+  {
+    "id": "barga",
+    "term": "Barga",
+    "termNe": "बर्ग",
+    "definitionEn": "Traditional age-keeping through the lho of birth and the number of twelve-year cycles completed, rather than a count of birthdays. It places a person in time and among everyone born under the same animal.",
+    "definitionNe": "जन्मदिन गन्नुको सट्टा जन्मको ल्हो र पूरा भएका बाह्र-वर्षे चक्रबाट उमेर राख्ने परम्परा। यसले मानिसलाई समयमा मात्र होइन, एउटै जनावरमा जन्मेका सबैसँग पनि राख्छ।",
+    "article": "tamu-lhosar",
+    "section": 4
+  },
+  {
+    "id": "rodhi",
+    "term": "Rodhi",
+    "termNe": "रोदी",
+    "definitionEn": "A village institution in which young people gathered in the evenings to sing, talk, court and often work together. It is remembered as a social institution with its own hosts and rules, not simply as a building or a party.",
+    "definitionNe": "युवाहरू साँझ भेला भई गाउने, बोल्ने, मन मिलाउने र प्रायः सँगै काम गर्ने गाउँको संस्था। यो आफ्नै घर-साहु र नियम भएको सामाजिक संस्थाका रूपमा सम्झिन्छ, केवल भवन वा भोजका रूपमा होइन।",
+    "article": "rodhi",
+    "section": 0
+  },
+  {
+    "id": "ghatu",
+    "term": "Ghatu",
+    "termNe": "घाटु",
+    "definitionEn": "A narrative dance-drama performed through the night in a village courtyard, with a guru leading singers, drummers and girl dancers. The story is royal, but its episodes include the ordinary work of the fields.",
+    "definitionNe": "गाउँको आँगनमा रातभर चल्ने कथात्मक नृत्य-नाटक, जहाँ गुरुले गायक, मादलवादक र किशोरी नर्तकीको नेतृत्व गर्छन्। कथा राजकीय छ, तर त्यसका दृश्यमा खेतको साधारण काम पनि पर्छ।",
+    "article": "ghatu",
+    "section": 0
+  },
+  {
+    "id": "sati-ghatu",
+    "term": "Sati Ghatu",
+    "termNe": "सती घाटु",
+    "definitionEn": "The full annual Ghatu performance, distinguished from baramase performances that present selected episodes at weddings and other celebrations. The two carry different obligations and are not interchangeable.",
+    "definitionNe": "पूरा वार्षिक घाटु प्रस्तुति — विवाह र अन्य उत्सवमा केही दृश्य मात्र देखाउने बारमासे प्रस्तुतिभन्दा फरक। दुवैका दायित्व फरक छन् र एकअर्काको ठाउँ लिन सक्दैनन्।",
+    "article": "ghatu",
+    "section": 1
+  },
+  {
+    "id": "pachyu",
+    "term": "Pachyu",
+    "termNe": "पाच्यु",
+    "definitionEn": "A ritual specialist whose work centres on the soul: diagnosing misfortune, negotiating with the dead and guiding the funeral journey. Pachyu knowledge is learned through apprenticeship, not from a book.",
+    "definitionNe": "आत्मामा केन्द्रित कर्मकाण्डी विशेषज्ञ — दुर्भाग्य पहिचान गर्ने, मृतकसँग वार्ता गर्ने र अन्त्येष्टिको यात्रा देखाउने। पाच्युको ज्ञान पुस्तकबाट होइन, गुरुसँग वर्षौँको सिकाइबाट आउँछ।",
+    "article": "klepri-lineages",
+    "section": 2
+  },
+  {
+    "id": "ghyabre",
+    "term": "Ghyabre",
+    "termNe": "घ्याब्रे",
+    "definitionEn": "One of the names the sources use for a Tamu ritual specialist, written Ghyabre or ghyabri according to the author and the village. The archive keeps each spelling beside the source that uses it rather than inventing a standard form.",
+    "definitionNe": "तामु कर्मकाण्डी विशेषज्ञका लागि स्रोतहरूले प्रयोग गर्ने नाममध्ये एक — लेखक र गाउँअनुसार घ्याब्रे वा घ्याब्रि लेखिन्छ। अभिलेखले एउटै मानक रूप नबनाई हरेक हिज्जेलाई आफ्नो स्रोतसँगै राख्छ।",
+    "article": "ritual-specialists",
+    "section": 0
+  },
+  {
+    "id": "klepri",
+    "term": "Klepri",
+    "termNe": "क्ल्येप्री",
+    "definitionEn": "A ritual specialist whose office is usually inherited within a family or recognised after a calling, and whose training runs for years with a senior practitioner. Distinct from the pachyu, though a household may call both.",
+    "definitionNe": "प्रायः परिवार वा वंशमा हस्तान्तरण हुने, वा बोलावटपछि चिनिने कर्मकाण्डी विशेषज्ञ, जसको तालिम वरिष्ठसँग वर्षौँ चल्छ। पाच्युभन्दा फरक पद, तर परिवारले दुवैलाई बोलाउन सक्छ।",
+    "article": "klepri-lineages",
+    "section": 0
+  },
+  {
+    "id": "pae",
+    "term": "Pae",
+    "termNe": "पाए",
+    "definitionEn": "The funeral rite that guides the soul to the realm of the ancestors, known as pae in Tamu Kyi and arghun in Nepali. It is the largest ceremony a household stages, and it may be deferred for months until it can be done properly.",
+    "definitionNe": "आत्मालाई पुर्खाकहाँ पुर्‍याउने अन्त्येष्टि कर्म — तामु क्यिमा पाए, नेपालीमा अर्घुन। घरले गर्ने सबैभन्दा ठूलो कर्म हो, र ठीकसँग गर्न नसकिए महिनौँ पर सारिन्छ।",
+    "article": "pae-arghun",
+    "section": 0
+  },
+  {
+    "id": "pe",
+    "term": "Pe / Pye",
+    "termNe": "प्ये",
+    "definitionEn": "The body of Tamu oral literature: recitations, invocations, accounts of origins and cosmological texts, transcribed pe, pye or pe-da lu-da. It is a collection of performed texts, not a single book.",
+    "definitionNe": "तामु मौखिक साहित्यको संसार — पाठ, आह्वान, उत्पत्तिका वर्णन र ब्रह्माण्डीय ग्रन्थ, जसलाई पे, प्ये वा पे-दा लु-दा लेखिन्छ। यो एउटै पुस्तक होइन, प्रस्तुत गरिने पाठहरूको सङ्ग्रह हो।",
+    "article": "pye-oral-literature",
+    "section": 0
+  },
+  {
+    "id": "kle",
+    "term": "Kle",
+    "termNe": "क्ले",
+    "definitionEn": "The Tamu term for the exogamous descent group: the clan a person must marry outside of. Membership passes through the father and brings ritual duties as well as a marriage rule.",
+    "definitionNe": "बहिर्विवाह गर्नुपर्ने वंश-समूहको तामु शब्द — अर्थात् जुन कुलबाहिर विवाह गर्नुपर्छ। सदस्यता बुबाको वंशबाट आउँछ र विवाहको नियमसँगै कर्मकाण्डी दायित्व पनि बोक्छ।",
+    "article": "clans",
+    "section": 4
+  },
+  {
+    "id": "thar",
+    "term": "Thar",
+    "termNe": "थर",
+    "definitionEn": "The Nepali word for surname or family name. Many Gurungs use Gurung itself as a thar while keeping a clan name alongside it, which is one reason the terms are often confused in English.",
+    "definitionNe": "थर वा पारिवारिक नामको नेपाली शब्द। धेरै गुरुङले “गुरुङ” आफैँलाई थरका रूपमा प्रयोग गर्छन् र छेउमा कुलको नाम पनि राख्छन् — अंग्रेजीमा यही कारण यी शब्द फरक नपारी प्रयोग भएका छन्।",
+    "article": "clans",
+    "section": 4
+  },
+  {
+    "id": "char-jat",
+    "term": "Char Jat",
+    "termNe": "चार जात",
+    "definitionEn": "The “four clans” — Ghale, Ghotane, Lama and Lamichhane in Nepali, with Tamu names beside them. Twentieth-century writers ranked the four above the sixteen; many Gurungs and recent scholars reject that ranking as a product of caste thinking.",
+    "definitionNe": "“चार जात” — नेपालीमा घले, घोटाने, लामा र लामिछाने, छेउमा तामु नामहरू। बीसौँ शताब्दीका लेखकले चारलाई सोर्हभन्दा माथि राखे; धेरै गुरुङ र नयाँ शोधकर्ताले त्यो क्रम जातीय सोचको उपज भनी अस्वीकार गर्छन्।",
+    "article": "clans",
+    "section": 1
+  },
+  {
+    "id": "sora-jat",
+    "term": "Sora Jat",
+    "termNe": "सोर्ह जात",
+    "definitionEn": "The “sixteen clans”, the larger grouping beside the Char Jat. The number and the names vary between sources, and that variation is part of what the record itself shows.",
+    "definitionNe": "“सोर्ह जात”, चार जातको छेउको ठूलो समूह। सङ्ख्या र नाम स्रोतअनुसार फरक पर्छ, र त्यो फरक अभिलेखले आफैँ देखाउने कुराको हिस्सा हो।",
+    "article": "clans",
+    "section": 5
+  },
+  {
+    "id": "ghale",
+    "term": "Ghale",
+    "termNe": "घले",
+    "definitionEn": "A clan grouping associated with the old ruling houses of the middle hills, and the name of the kings remembered in Kaski and Lamjung. Who counts as Ghale, and what the old kings actually ruled, is debated.",
+    "definitionNe": "मध्य पहाडका पुराना राजघरानासँग जोडिएको कुल-समूह, र कास्की-लमजुङमा सम्झिएका राजाहरूको नाम। को घले गनिन्छ र पुराना राजाले वास्तवमा के शासन गरे भन्ने विवादित छ।",
+    "article": "ghale-kings",
+    "section": 0
+  },
+  {
+    "id": "toh-pa",
+    "term": "Toh-pa",
+    "termNe": "तोह-पा",
+    "definitionEn": "A trading partnership remembered in the northern Gurung areas: households, or a hill household and a Tibetan trader, moving goods over the passes on mutual credit. It ended less because the trade failed than because the border closed.",
+    "definitionNe": "उत्तरी गुरुङ क्षेत्रमा सम्झिएको व्यापारिक साझेदारी — घरपरिवार, वा पहाडको घर र तिब्बती व्यापारीबीच, पारि मालसामान सार्ने पारस्परिक साखको व्यवस्था। यो व्यापार घाटा भएर होइन, सीमा बन्द भएर टुङ्गियो।",
+    "article": "toh-pa",
+    "section": 0
+  },
+  {
+    "id": "lahure",
+    "term": "Lahure",
+    "termNe": "लाहुरे",
+    "definitionEn": "A word from Lahore, where Nepali soldiers served: first a man who had been there, then any Nepali serving abroad, then any man working away from home. It carries a mixture of respect and reproach.",
+    "definitionNe": "लाहोरबाट आएको शब्द, जहाँ नेपाली सिपाही सेवा गर्थे: पहिले त्यहाँ पुगेको मानिस, त्यसपछि विदेशमा सेवा गर्ने जोकोही नेपाली, अनि घरबाहिर काम गर्ने जोकोही पुरुष। यसमा आदर र हेला दुवै मिसिएको छ।",
+    "article": "lahure",
+    "section": 0
+  },
+  {
+    "id": "dhee",
+    "term": "Dhee",
+    "termNe": "धी",
+    "definitionEn": "The diaspora organisation: village societies that federated into district and national Tamu Dhee bodies with constitutions, elected committees and charity status. Its most visible work is welfare and the annual Lhosar event.",
+    "definitionNe": "प्रवासको संस्था — गाउँ-समाजहरू मिलेर जिल्ला र राष्ट्रिय तामु धी निकाय बने, विधान, निर्वाचित समिति र च्यारिटी दर्तासहित। यसको सबैभन्दा देखिने काम कल्याण र वार्षिक ल्होसार कार्यक्रम हो।",
+    "article": "diaspora-institutions",
+    "section": 0
+  },
+  {
+    "id": "muluki-ain",
+    "term": "Muluki Ain",
+    "termNe": "मुलुकी ऐन",
+    "definitionEn": "The legal code of 1854 that reorganised Nepal's population into ranked categories. Its effects reached Gurung households through land, law and marriage, and the ranking it fixed is still argued over.",
+    "definitionNe": "सन् १८५४ को कानुन, जसले नेपालको जनसंख्यालाई श्रेणीबद्ध समूहमा बाँड्यो। यसको असर गुरुङ घरपरिवारसम्म जमिन, कानुन र विवाहमार्फत पुग्यो, र यसले स्थिर गरेको क्रम अझै बहसको विषय छ।",
+    "article": "unified-nepal-and-muluki-ain",
+    "section": 2
+  },
+  {
+    "id": "gurkha",
+    "term": "Gurkha",
+    "termNe": "गोर्खा",
+    "definitionEn": "The soldier identity built around service in the British and Indian armies. It is not a synonym for Gurung: Gurungs are one of the groups recruited, and the word describes a military tradition rather than a people.",
+    "definitionNe": "ब्रिटिश र भारतीय सेनामा सेवाका वरिपरि बनेको सिपाही पहिचान। यो गुरुङको पर्यायवाची होइन: गुरुङ भर्ती हुने समूहमध्ये एक हुन्, र शब्दले जनतालाई होइन, सैन्य परम्परालाई जनाउँछ।",
+    "article": "gurkha-history",
+    "section": 0
+  },
+  {
+    "id": "ghandruk",
+    "term": "Ghandruk",
+    "termNe": "घान्द्रुक",
+    "definitionEn": "A village beneath Annapurna, often used in the literature as the example of a Gurung village. The archive treats it as one place with its own history, not as a model for all Gurungs.",
+    "definitionNe": "अन्नपूर्णमुनिको गाउँ, जसलाई साहित्यमा गुरुङ गाउँको उदाहरणका रूपमा प्रायः प्रयोग गरिन्छ। अभिलेखले यसलाई आफ्नै इतिहास भएको एक ठाउँ मान्छ, सबै गुरुङको नमुना होइन।",
+    "article": "ghandruk",
+    "section": 0
+  },
+  {
+    "id": "sikles",
+    "term": "Sikles",
+    "termNe": "सिक्लेस",
+    "definitionEn": "A village in Kaski associated with language documentation and with a detailed local study of life-cycle rituals. It is not interchangeable with Kohla, another place the sources describe.",
+    "definitionNe": "कास्कीको गाउँ, भाषा-अभिलेखन र जीवनचक्रका कर्मकाण्डको विस्तृत स्थानीय अध्ययनसँग जोडिएको। यो अर्को स्रोतमा वर्णित कोह्लासँग अदलबदल गर्न मिल्ने ठाउँ होइन।",
+    "article": "sikles",
+    "section": 0
+  }
+]

@@ -1682,6 +1682,56 @@ section {
   text-align: center;
 }
 
+/* Glossary: one term per row, definition beside it, chapter link beneath. */
+.glossary-list {
+  border-top: 1px solid var(--border);
+  margin-top: 0.5rem;
+}
+.glossary-entry {
+  display: grid;
+  grid-template-columns: minmax(9rem, 15rem) 1fr;
+  gap: 1.5rem;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.glossary-entry dt {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.glossary-term {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.glossary-alt {
+  font-size: 0.82rem;
+  color: var(--muted-foreground);
+}
+.glossary-entry dd {
+  margin: 0;
+}
+.glossary-entry dd p {
+  line-height: 1.7;
+}
+.glossary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+  color: var(--primary);
+}
+.glossary-link strong {
+  font-weight: 500;
+}
+@media (max-width: 640px) {
+  .glossary-entry {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+}
+
 .article-heading {
   padding-bottom: 2rem;
   max-width: 960px;

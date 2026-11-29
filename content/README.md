@@ -15,6 +15,7 @@ content/
 │   └── diaspora/        Gurkha service, Britain, India, Hong Kong, North America
 ├── collections/         the five collection pages (intro, lead, body, theme list)
 ├── timeline.json        every dated event, with English and Nepali text
+├── glossary.json        every term the archive defines, in both languages
 └── sources.json         the bibliography (one entry per cited work)
 ```
 
@@ -97,6 +98,16 @@ to, and `en`/`ne` title and text.
 `sources.json` is the bibliography: `id`, `author`, `title`, `year`, `url`,
 `kind`. Ids are cited by articles, so adding a source means adding an entry here
 and referencing its id in the article's `sources` list.
+
+## Glossary
+
+`content/glossary.json` holds one entry per term: `id`, the term in Latin and
+Devanagari (`term`, `termNe`), a definition in each language
+(`definitionEn`, `definitionNe`), and the article and section that treat it in
+full (`article`, `section` — the section is zero-based, matching `#section-0`).
+The glossary page links each entry to that passage, so the definitions never
+drift from the chapters that carry their sources. A test fails if an entry
+points at a missing article or section.
 
 ## Taking the content elsewhere
 

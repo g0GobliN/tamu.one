@@ -43,6 +43,7 @@ export const en = {
     journey: "The book",
     timeline: "Timeline",
     library: "Knowledge library",
+    glossary: "Glossary",
     archive: "The Archive",
     about: "About TAMU",
     help: "Help & docs",
@@ -123,6 +124,22 @@ export const en = {
       "Every article in the collection, in this language. A result opens at the passage it matched.",
     prompt:
       "Type a name, a place, a festival or a word — the search reads every chapter, not only the page you are on.",
+  },
+  glossary: {
+    eyebrow: "TAMU · WORDS AND NAMES",
+    title: "Glossary",
+    intro:
+      "The words the archive uses, in Tamu Kyi and in Nepali — a short definition, and a link to the chapter where the term is treated in full.",
+    searchLabel: "Search the glossary",
+    searchPlaceholder: "A word, a name or a meaning…",
+    clear: "Clear search",
+    entryOne: "term",
+    entryMany: "terms",
+    readIn: "Read in",
+    otherScript: "Also written",
+    emptyTitle: "No matching terms",
+    emptyText: "Try another word, or another spelling.",
+    note: "Each definition follows the chapter it links to, which carries the sources. Where the sources spell a term differently, the spelling used in that chapter is kept.",
   },
   library: {
     eyebrow: "TAMU · CONNECTED KNOWLEDGE",
@@ -773,6 +790,11 @@ Anything else:
       title: "Search the library",
       description:
         "Search every article in the TAMU library — history, language, culture, homeland and diaspora — and open the passage that matched.",
+    },
+    glossary: {
+      title: "Glossary",
+      description:
+        "The Tamu Kyi and Nepali terms used across the archive, each defined and linked to the chapter that treats it in full.",
     },
     sources: {
       title: "Sources & credits",

@@ -17,6 +17,7 @@ import { Route as CreditsRouteImport } from './routes/credits'
 import { Route as CultureRouteImport } from './routes/culture'
 import { Route as DiasporaRouteImport } from './routes/diaspora'
 import { Route as GeographyRouteImport } from './routes/geography'
+import { Route as GlossaryRouteImport } from './routes/glossary'
 import { Route as HelpRouteImport } from './routes/help'
 import { Route as HistoryRouteImport } from './routes/history'
 import { Route as JourneyRouteImport } from './routes/journey'
@@ -35,6 +36,7 @@ import { Route as LangCreditsRouteImport } from './routes/$lang.credits'
 import { Route as LangCultureRouteImport } from './routes/$lang.culture'
 import { Route as LangDiasporaRouteImport } from './routes/$lang.diaspora'
 import { Route as LangGeographyRouteImport } from './routes/$lang.geography'
+import { Route as LangGlossaryRouteImport } from './routes/$lang.glossary'
 import { Route as LangHelpRouteImport } from './routes/$lang.help'
 import { Route as LangHistoryRouteImport } from './routes/$lang.history'
 import { Route as LangJourneyRouteImport } from './routes/$lang.journey'
@@ -88,6 +90,11 @@ const DiasporaRoute = DiasporaRouteImport.update({
 const GeographyRoute = GeographyRouteImport.update({
   id: '/geography',
   path: '/geography',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GlossaryRoute = GlossaryRouteImport.update({
+  id: '/glossary',
+  path: '/glossary',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HelpRoute = HelpRouteImport.update({
@@ -180,6 +187,11 @@ const LangGeographyRoute = LangGeographyRouteImport.update({
   path: '/$lang/geography',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangGlossaryRoute = LangGlossaryRouteImport.update({
+  id: '/$lang/glossary',
+  path: '/$lang/glossary',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LangHelpRoute = LangHelpRouteImport.update({
   id: '/$lang/help',
   path: '/$lang/help',
@@ -260,6 +272,7 @@ export interface FileRoutesByFullPath {
   '/culture': typeof CultureRoute
   '/diaspora': typeof DiasporaRoute
   '/geography': typeof GeographyRoute
+  '/glossary': typeof GlossaryRoute
   '/help': typeof HelpRoute
   '/history': typeof HistoryRoute
   '/journey': typeof JourneyRoute
@@ -277,6 +290,7 @@ export interface FileRoutesByFullPath {
   '/$lang/culture': typeof LangCultureRoute
   '/$lang/diaspora': typeof LangDiasporaRoute
   '/$lang/geography': typeof LangGeographyRoute
+  '/$lang/glossary': typeof LangGlossaryRoute
   '/$lang/help': typeof LangHelpRoute
   '/$lang/history': typeof LangHistoryRoute
   '/$lang/journey': typeof LangJourneyRoute
@@ -302,6 +316,7 @@ export interface FileRoutesByTo {
   '/culture': typeof CultureRoute
   '/diaspora': typeof DiasporaRoute
   '/geography': typeof GeographyRoute
+  '/glossary': typeof GlossaryRoute
   '/help': typeof HelpRoute
   '/history': typeof HistoryRoute
   '/journey': typeof JourneyRoute
@@ -319,6 +334,7 @@ export interface FileRoutesByTo {
   '/$lang/culture': typeof LangCultureRoute
   '/$lang/diaspora': typeof LangDiasporaRoute
   '/$lang/geography': typeof LangGeographyRoute
+  '/$lang/glossary': typeof LangGlossaryRoute
   '/$lang/help': typeof LangHelpRoute
   '/$lang/history': typeof LangHistoryRoute
   '/$lang/journey': typeof LangJourneyRoute
@@ -345,6 +361,7 @@ export interface FileRoutesById {
   '/culture': typeof CultureRoute
   '/diaspora': typeof DiasporaRoute
   '/geography': typeof GeographyRoute
+  '/glossary': typeof GlossaryRoute
   '/help': typeof HelpRoute
   '/history': typeof HistoryRoute
   '/journey': typeof JourneyRoute
@@ -362,6 +379,7 @@ export interface FileRoutesById {
   '/$lang/culture': typeof LangCultureRoute
   '/$lang/diaspora': typeof LangDiasporaRoute
   '/$lang/geography': typeof LangGeographyRoute
+  '/$lang/glossary': typeof LangGlossaryRoute
   '/$lang/help': typeof LangHelpRoute
   '/$lang/history': typeof LangHistoryRoute
   '/$lang/journey': typeof LangJourneyRoute
@@ -389,6 +407,7 @@ export interface FileRouteTypes {
     | '/culture'
     | '/diaspora'
     | '/geography'
+    | '/glossary'
     | '/help'
     | '/history'
     | '/journey'
@@ -406,6 +425,7 @@ export interface FileRouteTypes {
     | '/$lang/culture'
     | '/$lang/diaspora'
     | '/$lang/geography'
+    | '/$lang/glossary'
     | '/$lang/help'
     | '/$lang/history'
     | '/$lang/journey'
@@ -431,6 +451,7 @@ export interface FileRouteTypes {
     | '/culture'
     | '/diaspora'
     | '/geography'
+    | '/glossary'
     | '/help'
     | '/history'
     | '/journey'
@@ -448,6 +469,7 @@ export interface FileRouteTypes {
     | '/$lang/culture'
     | '/$lang/diaspora'
     | '/$lang/geography'
+    | '/$lang/glossary'
     | '/$lang/help'
     | '/$lang/history'
     | '/$lang/journey'
@@ -473,6 +495,7 @@ export interface FileRouteTypes {
     | '/culture'
     | '/diaspora'
     | '/geography'
+    | '/glossary'
     | '/help'
     | '/history'
     | '/journey'
@@ -490,6 +513,7 @@ export interface FileRouteTypes {
     | '/$lang/culture'
     | '/$lang/diaspora'
     | '/$lang/geography'
+    | '/$lang/glossary'
     | '/$lang/help'
     | '/$lang/history'
     | '/$lang/journey'
@@ -516,6 +540,7 @@ export interface RootRouteChildren {
   CultureRoute: typeof CultureRoute
   DiasporaRoute: typeof DiasporaRoute
   GeographyRoute: typeof GeographyRoute
+  GlossaryRoute: typeof GlossaryRoute
   HelpRoute: typeof HelpRoute
   HistoryRoute: typeof HistoryRoute
   JourneyRoute: typeof JourneyRoute
@@ -533,6 +558,7 @@ export interface RootRouteChildren {
   LangCultureRoute: typeof LangCultureRoute
   LangDiasporaRoute: typeof LangDiasporaRoute
   LangGeographyRoute: typeof LangGeographyRoute
+  LangGlossaryRoute: typeof LangGlossaryRoute
   LangHelpRoute: typeof LangHelpRoute
   LangHistoryRoute: typeof LangHistoryRoute
   LangJourneyRoute: typeof LangJourneyRoute
@@ -606,6 +632,13 @@ declare module '@tanstack/react-router' {
       path: '/geography'
       fullPath: '/geography'
       preLoaderRoute: typeof GeographyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/glossary': {
+      id: '/glossary'
+      path: '/glossary'
+      fullPath: '/glossary'
+      preLoaderRoute: typeof GlossaryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/help': {
@@ -734,6 +767,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangGeographyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/glossary': {
+      id: '/$lang/glossary'
+      path: '/$lang/glossary'
+      fullPath: '/$lang/glossary'
+      preLoaderRoute: typeof LangGlossaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$lang/help': {
       id: '/$lang/help'
       path: '/$lang/help'
@@ -844,6 +884,7 @@ const rootRouteChildren: RootRouteChildren = {
   CultureRoute: CultureRoute,
   DiasporaRoute: DiasporaRoute,
   GeographyRoute: GeographyRoute,
+  GlossaryRoute: GlossaryRoute,
   HelpRoute: HelpRoute,
   HistoryRoute: HistoryRoute,
   JourneyRoute: JourneyRoute,
@@ -861,6 +902,7 @@ const rootRouteChildren: RootRouteChildren = {
   LangCultureRoute: LangCultureRoute,
   LangDiasporaRoute: LangDiasporaRoute,
   LangGeographyRoute: LangGeographyRoute,
+  LangGlossaryRoute: LangGlossaryRoute,
   LangHelpRoute: LangHelpRoute,
   LangHistoryRoute: LangHistoryRoute,
   LangJourneyRoute: LangJourneyRoute,

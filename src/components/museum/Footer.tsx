@@ -9,6 +9,7 @@ export function Footer() {
     { to: "/journey", label: ui.footer.journey },
     { to: "/timeline", label: ui.footer.timeline },
     { to: "/library", label: ui.footer.library },
+    { to: "/glossary", label: ui.footer.glossary },
     { to: "/archive", label: ui.footer.archive },
   ] as const;
 
