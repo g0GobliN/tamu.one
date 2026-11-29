@@ -40,10 +40,13 @@ export function Library({ variant = "library" }: { variant?: "library" | "archiv
   /** The section a search matched, so a result can send the reader straight there. */
   const matchFor = (article: (typeof list)[number]) => {
     if (!needle) return undefined;
-    const section = article.sections.find((s) =>
+    const index = article.sections.findIndex((s) =>
       `${s.title} ${s.text}`.toLocaleLowerCase(locale).includes(needle),
     );
-    return section ? `${ui.library.foundIn}: ${section.title}` : undefined;
+    const section = index >= 0 ? article.sections[index] : undefined;
+    return section
+      ? { label: `${ui.library.foundIn}: ${section.title}`, anchor: index }
+      : undefined;
   };
   const startChapters = bookSlugs
     .slice(0, 5)
@@ -182,9 +185,17 @@ export function Library({ variant = "library" }: { variant?: "library" | "archiv
         </div>
         {results.length ? (
           <div className="article-grid">
-            {results.map((a) => (
-              <ArticleCard key={a.slug} article={a} match={matchFor(a)} />
-            ))}
+            {results.map((a) => {
+              const match = matchFor(a);
+              return (
+                <ArticleCard
+                  key={a.slug}
+                  article={a}
+                  match={match?.label}
+                  matchAnchor={match?.anchor}
+                />
+              );
+            })}
           </div>
         ) : (
           <div className="empty-state">

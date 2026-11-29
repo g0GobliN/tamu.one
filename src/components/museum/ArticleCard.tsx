@@ -8,10 +8,13 @@ import { AppLink } from "./AppLink";
 export function ArticleCard({
   article: a,
   match,
+  matchAnchor,
 }: {
   article: LocalizedArticle;
   /** Where a library search matched inside the article, when it did. */
   match?: string | undefined;
+  /** That section's position, so the card opens at the passage instead of the top. */
+  matchAnchor?: number | undefined;
 }) {
   const ui = useUi();
   const locale = useLocale();
@@ -23,6 +26,7 @@ export function ArticleCard({
     <AppLink
       to="/library/$slug"
       params={{ slug: a.slug }}
+      {...(matchAnchor === undefined ? {} : { hash: `section-${matchAnchor}` })}
       className={`article-card ${photo ? "" : "text-card"}`}
     >
       {photo ? (
