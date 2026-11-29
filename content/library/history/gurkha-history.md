@@ -9,8 +9,6 @@ reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
 image: gurkha
-imageNote: Memorial in Whitehall, London; commemorates Gurkha service broadly, not Gurungs alone.
-imageNoteNe: लन्डनको Whitehall मा स्मारक; गोर्खा सेवाको व्यापक सम्झना, गुरुङको मात्र होइन।
 sources:
   - guide
   - pariyar

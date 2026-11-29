@@ -8,6 +8,7 @@ periodNe: ऐतिहासिक चलन र सामाजिक परि
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: wedding
 sources:
   - guide
   - kinship

@@ -8,7 +8,9 @@ periodNe: ऐतिहासिक अवलोकन र स्थानीय 
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: stoneVillage
+image: landrukTerraces
+imageNote: Rice terraces at Landruk, Kaski, the kind of shared seasonal work the article describes.
+imageNoteNe: लान्द्रुक, कास्कीका धानका तारा — लेखमा वर्णित साझा मौसमी कामको प्रकार।
 sources:
   - world
   - guide

@@ -8,7 +8,9 @@ periodNe: १९औँ–२१औँ शताब्दी
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: gurkha
+image: sherchan
+imageNote: Min Bahadur Sherchan, one of the Gurungs the article names.
+imageNoteNe: मिनबहादुर शेर्चन — लेखमा नाम लिइएका गुरुङमध्ये एक।
 sources:
   - guide
   - ghale

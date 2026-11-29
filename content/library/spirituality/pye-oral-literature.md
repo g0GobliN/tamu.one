@@ -8,6 +8,9 @@ periodNe: मौखिक परम्परा · अभिलेख सन् 
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: ghatuPleasure
+imageNote: Ghatu dancers in costume; the pye epics are sung within the Ghatu cycle, but this is a performance photograph.
+imageNoteNe: पोसाकमा घाटु नर्तक; प्ये महाकाव्य घाटु-चक्रभित्रै गाइन्छ, तर यो प्रस्तुतिको तस्बिर हो।
 sources:
   - pe-review
   - evans

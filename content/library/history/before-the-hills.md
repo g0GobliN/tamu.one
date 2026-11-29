@@ -8,9 +8,9 @@ periodNe: गहिरो विगत · लिखित अभिलेखअ�
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
-image: dawn
-imageNote: Annapurna at dawn from Ghandruk; a present-day landscape, not the site described in the traditions.
-imageNoteNe: घान्द्रुकबाट बिहानको अन्नपूर्ण; आजको भूदृश्य, परम्परामा वर्णन गरिएको स्थलको तस्बिर होइन।
+image: satellite
+imageNote: The Annapurna Himal seen from orbit: the modern range, not the seabed the article describes.
+imageNoteNe: कक्षबाट देखिने अन्नपूर्ण हिमाल: आजको शृङ्खला, लेखमा वर्णित समुद्री तल होइन।
 sources:
   - tamu-naxi
   - evans

@@ -8,6 +8,7 @@ periodNe: समकालीन · सन् २०१३ देखिको अ
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: newYork
 sources:
   - ela
 sourceNote.ela: Background; ELA’s Work; In New York · undated community description, not a current census

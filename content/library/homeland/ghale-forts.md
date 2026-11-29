@@ -8,6 +8,7 @@ periodNe: करिब १५औँ–१९औँ शताब्दी
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
+image: nuwakotDurbar
 sources:
   - kaski-state
   - vamshavali

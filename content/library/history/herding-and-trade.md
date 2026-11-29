@@ -9,6 +9,8 @@ reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
 image: terraces
+imageNote: Terraced fields above Ghandruk; the article follows herds and salt that moved past such villages.
+imageNoteNe: घान्द्रुकमाथिका खेतका तारा; लेख यस्तै गाउँ हुँदै गएका बथान र नुनको पछि लाग्छ।
 sources:
   - guide
   - world

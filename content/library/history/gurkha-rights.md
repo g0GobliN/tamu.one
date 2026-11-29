@@ -8,6 +8,9 @@ periodNe: १९४७ देखि आजसम्म
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: kulbirThapa
+imageNote: The Aldershot statue of Kulbir Thapa VC; the campaign described is about pensions and settlement, not this memorial.
+imageNoteNe: एल्डरशटमा कुलबीर थापा (भीसी) को सालिक; वर्णित अभियान पेन्सन र बसोबासको हो, यो स्मारकको होइन।
 sources:
   - pariyar
   - florence

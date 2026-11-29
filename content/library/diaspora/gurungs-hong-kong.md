@@ -8,6 +8,7 @@ periodNe: अभिलेखित भ्रमण · नोभेम्बर �
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: hongKong
 sources:
   - world
 sourceNote.world: pp. 186–189: Gurungs in Hong Kong; visit and accompanying film notes

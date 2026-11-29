@@ -8,6 +8,7 @@ periodNe: मौखिक परम्परा र प्रारम्भि�
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
+image: manang
 sources:
   - pignede
   - guide

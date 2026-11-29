@@ -8,6 +8,9 @@ periodNe: १९९० को दशक–अहिले
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
+image: gurkhaStudents
+imageNote: Gurkha students photographed in Burma in 1959–60: an overseas association of the kind described.
+imageNoteNe: १९५९–६० मा बर्मामा खिचिएका गोर्खा विद्यार्थी: वर्णित प्रकारको विदेशी संस्था।
 sources:
   - florence
   - pariyar

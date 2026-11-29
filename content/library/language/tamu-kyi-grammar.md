@@ -8,6 +8,9 @@ periodNe: भाषिक अनुसन्धान · १९औँ शता�
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
+image: vastuFolio
+imageNote: A Sanskrit Vastu Samgraha folio in Nepali script; it shows the script the grammar is written in, not Tamu Kyi itself.
+imageNoteNe: नेपाली लिपिमा संस्कृत वास्तुसंग्रहको पत्र; व्याकरण जुन लिपिमा लेखिन्छ त्यो देखाउँछ, तमु क्यी आफैँ होइन।
 sources:
   - glottolog
   - sil-survey

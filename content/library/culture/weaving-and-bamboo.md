@@ -8,9 +8,7 @@ periodNe: ऐतिहासिक शिल्प · सन् १९९० क
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: house
-imageNote: Reconstructed household interior; context only, not a demonstration of fibre processing.
-imageNoteNe: पुनर्निर्मित घरको भित्री भाग; केवल परिवेश, रेसा प्रशोधनको प्रदर्शन होइन।
+image: doko
 sources:
   - guide
   - world

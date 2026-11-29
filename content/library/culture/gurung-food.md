@@ -8,9 +8,7 @@ periodNe: ऐतिहासिक विवरण र जीवित अभ्
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: house
-imageNote: Museum reconstruction of a Gurung household; illustrative, not a photograph of a meal in Thak.
-imageNoteNe: गुरुङ घरपरिवारको सङ्ग्रहालय पुनर्निर्माण; उदाहरण मात्र, थाकको भोजनको तस्बिर होइन।
+image: dalBhat
 sources:
   - guide
   - world

@@ -8,9 +8,7 @@ periodNe: जीवित परम्परा
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: house
-imageNote: Museum reconstruction of Gurung domestic life.
-imageNoteNe: गुरुङ घरेलु जीवनको सङ्ग्रहालय पुनर्निर्माण।
+image: dohori
 sources:
   - rodhi
   - guide

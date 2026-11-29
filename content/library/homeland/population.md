@@ -8,9 +8,9 @@ periodNe: २०२१ को जनगणना
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: sikles
-imageNote: Sikles village, Kaski.
-imageNoteNe: सिक्लेस गाउँ, कास्की।
+image: familyGokhunga
+imageNote: A household at Gokhunga in Gorkha district: a family, not a census table.
+imageNoteNe: गोरखा जिल्लाको गोखुङ्गाको एक परिवार: परिवार, जनगणना तालिका होइन।
 sources:
   - census
   - glottolog

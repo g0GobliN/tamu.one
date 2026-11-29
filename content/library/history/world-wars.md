@@ -8,6 +8,7 @@ periodNe: १९१४–१९४५
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: warCemetery
 sources:
   - pariyar
   - guide

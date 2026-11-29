@@ -8,9 +8,7 @@ periodNe: करिब ७औँ–१९औँ शताब्दी
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: manang
-imageNote: The Manang valley; northern landscapes of the kind crossed by trade and migration routes, not a photograph of Kyirong.
-imageNoteNe: मनाङ उपत्यका; व्यापार र बसाइँसराइका बाटो भएर हिँडिने उत्तरी भूदृश्य, क्यिरोङको तस्बिर होइन।
+image: gangapurna
 sources:
   - mumford-book
   - world

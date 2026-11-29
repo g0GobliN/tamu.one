@@ -8,6 +8,9 @@ periodNe: जीवित परम्परा
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: paeCremation
+imageNote: A Hindu cremation at Pashupatinath; the Gurung pae rite is separate, and this is a Kathmandu ghat rather than a village funeral.
+imageNoteNe: पशुपतिनाथमा हिन्दु दाहसंस्कार; गुरुङको पे विधि छुट्टै हो, र यो गाउँको अन्त्येष्टि होइन, काठमाडौँको घाट हो।
 sources:
   - mumford
   - shanti

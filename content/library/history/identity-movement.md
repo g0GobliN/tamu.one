@@ -8,6 +8,9 @@ periodNe: १९९० देखि आजसम्म
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: lhosar2018b
+imageNote: A Tamu Lhosar gathering in Kathmandu: the public festival through which the identity movement reached a wider audience, not its script campaign.
+imageNoteNe: काठमाडौँमा तामु ल्होसार भेला: पहिचान आन्दोलनले फराकिलो श्रोता भेटेको सार्वजनिक चाड, यसको लिपि अभियान होइन।
 sources:
   - ghale
   - florence

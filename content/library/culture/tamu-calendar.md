@@ -8,7 +8,9 @@ periodNe: जीवित परम्परा
 reviewed: 27 November 2026
 reviewedNe: २७ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: lhosar
+image: lhosar2018a
+imageNote: A Tamu Lhosar gathering in Kathmandu, one fixed point in the lho calendar rather than a calendar itself.
+imageNoteNe: काठमाडौँमा तामु ल्होसार भेला — ल्हो पात्रोको एउटा निश्चित बिन्दु, पात्रो आफैँ होइन।
 sources:
   - ntb
   - guide

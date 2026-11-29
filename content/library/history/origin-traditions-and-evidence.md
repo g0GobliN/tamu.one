@@ -8,9 +8,9 @@ periodNe: गहिरो अतीतदेखि करिब १७०० स
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
-image: mountains
-imageNote: The northern horizon that Gurung origin traditions remember; illustrative.
-imageNoteNe: गुरुङ उत्पत्ति-परम्पराले सम्झने उत्तरी क्षितिज; केवल उदाहरणका लागि।
+image: annapurnaPanorama
+imageNote: The Annapurna massif near Manang; the origin traditions described are told about this country, not photographed by it.
+imageNoteNe: मनाङ नजिकको अन्नपूर्ण हिमशृङ्खला; वर्णित उत्पत्ति-परम्परा यही भूगोलको कथा हो, तस्बिर होइन।
 sources:
   - tamu-naxi
   - guide

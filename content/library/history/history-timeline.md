@@ -8,6 +8,7 @@ periodNe: पुर्ख्यौली कालदेखि आजसम्�
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: dawn
 sources:
   - evans
   - ghale

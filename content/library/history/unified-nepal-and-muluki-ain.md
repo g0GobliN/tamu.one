@@ -8,6 +8,9 @@ periodNe: १७६८–१९५१
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: prithviPortrait
+imageNote: Prithvi Narayan Shah with his commander Shivaram Singh Basnyat; the Muluki Ain itself is not pictured.
+imageNoteNe: पृथ्वीनारायण शाह र सेनापति शिवराम सिंह बस्न्यात; मुलुकी ऐन आफैँ तस्बिरमा छैन।
 sources:
   - ghale
   - guide

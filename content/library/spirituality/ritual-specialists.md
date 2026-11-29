@@ -8,6 +8,7 @@ periodNe: नृवंश-वर्णनको काल
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: diyo
 sources:
   - pettigrew
   - mumford

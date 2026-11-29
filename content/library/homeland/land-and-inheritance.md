@@ -8,7 +8,7 @@ periodNe: ऐतिहासिक कालदेखि आजसम्म
 reviewed: 29 November 2026
 reviewedNe: २९ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: terraces
+image: paddy
 sources:
   - messerschmidt
   - regmi

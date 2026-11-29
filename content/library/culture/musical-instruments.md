@@ -8,7 +8,7 @@ periodNe: जीवित परम्परा
 reviewed: 27 November 2026
 reviewedNe: २७ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: ghatu
+image: madal
 sources:
   - moisala
   - guide

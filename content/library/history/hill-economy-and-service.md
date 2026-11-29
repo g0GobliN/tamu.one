@@ -8,9 +8,9 @@ periodNe: करिब १७००–१९४७
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
-image: homeland
-imageNote: Terraced fields and grazing slopes below the Annapurna massif.
-imageNoteNe: अन्नपूर्ण हिमशृङ्खलामुनिका खेत र चरनका भिरालो जमिन।
+image: manangStreet
+imageNote: The main street of Manang, a trading village of the kind the article describes.
+imageNoteNe: मनाङ गाउँको मुख्य बजार — लेखमा वर्णित प्रकारको व्यापारिक गाउँ।
 sources:
   - regmi
   - messerschmidt

@@ -9,8 +9,6 @@ reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
 image: house
-imageNote: Museum reconstruction of a Gurung household; illustrative only.
-imageNoteNe: गुरुङ घरपरिवारको सङ्ग्रहालय पुनर्निर्माण; केवल उदाहरणका लागि।
 sources:
   - kinship
   - guide

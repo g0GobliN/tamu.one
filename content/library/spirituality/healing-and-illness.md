@@ -8,7 +8,9 @@ periodNe: नृवंश-अभिलेख · २०औँ शताब्द�
 reviewed: 29 November 2026
 reviewedNe: २९ नोभेम्बर २०२६
 evidence: Academic research
-image: house
+image: jhakri
+imageNote: A jhakri with drum and bells at his altar: a healer of the kind the article describes.
+imageNoteNe: वेदीमा ढ्याङग्रो र घुँघुरासहित झांक्री: लेखमा वर्णित प्रकारको उपचारक।
 sources:
   - pettigrew
   - mumford

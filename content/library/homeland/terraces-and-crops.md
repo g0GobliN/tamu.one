@@ -8,9 +8,7 @@ periodNe: गाउँका ऐतिहासिक अवलोकन
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: village
-imageNote: Ghandruk village landscape; regional context, not a photograph of the Thak fields discussed.
-imageNoteNe: घान्द्रुक गाउँको भूदृश्य; क्षेत्रीय परिवेश, चर्चा गरिएको थाकका खेतको तस्बिर होइन।
+image: plantation
 sources:
   - world
   - guide

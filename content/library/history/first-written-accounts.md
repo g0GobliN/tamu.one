@@ -8,9 +8,9 @@ periodNe: १८०२–१९२८
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
-image: house
-imageNote: A hill house of the kind nineteenth-century travellers described; illustrative only.
-imageNoteNe: उन्नाइसौँ शताब्दीका यात्रीहरूले वर्णन गरेको जस्तो पहाडी घर; केवल उदाहरणका लागि।
+image: manuscriptStotra
+imageNote: A tenth-century Buddhist manuscript folio: writing in the hills is far older than the European accounts described.
+imageNoteNe: दशौँ शताब्दीको बौद्ध पाण्डुलिपि पत्र: पहाडमा लेखन वर्णित युरोपेली विवरणभन्दा धेरै पुरानो छ।
 sources:
   - kirkpatrick
   - hamilton

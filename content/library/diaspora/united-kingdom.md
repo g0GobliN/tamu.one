@@ -8,6 +8,7 @@ periodNe: समकालीन
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: london
 sources:
   - florence
   - pariyar

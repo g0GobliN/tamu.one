@@ -8,7 +8,9 @@ periodNe: १९९० देखि आजसम्म
 reviewed: 27 November 2026
 reviewedNe: २७ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: festival
+image: gurkhaAssemblage
+imageNote: An 1820 watercolour of assembled Gurkhas; community organisation has older military roots than the modern associations described.
+imageNoteNe: १८२० को जलरङमा गोर्खाहरूको भेला; सामुदायिक सङ्गठनको जरा वर्णित आधुनिक संस्थाभन्दा पुरानो सैनिक छ।
 sources:
   - florence
   - ghale

@@ -8,6 +8,7 @@ periodNe: जीवित परम्परा
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
+image: culturalDance
 sources:
   - guide
   - ntb
