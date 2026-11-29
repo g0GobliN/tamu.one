@@ -13,6 +13,7 @@ import { motion } from "motion/react";
 import { Button } from "@/components/ui/button";
 import { getMedia } from "@/data/media";
 import { useSlideshow } from "@/hooks/use-slideshow";
+import { heroPhotoIds, type HeroPhotoId } from "@/lib/hero-order";
 import { getArticleBySlug, getTopic } from "@/i18n/content";
 import { useLocale, useUi } from "@/i18n";
 import { localizeMedia } from "@/i18n/media-ne";
@@ -20,13 +21,11 @@ import { bookSlugs } from "@/data/book";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
 
-/** The photographs that drift behind the opening words, in the order they appear. */
-const heroPhotoIds = ["mountains", "paddy", "festival", "ghatu", "dawn", "stoneVillage"] as const;
-
-export function Home() {
+export function Home({ heroOrder }: { heroOrder?: readonly HeroPhotoId[] }) {
   const ui = useUi();
   const locale = useLocale();
-  const heroPhotos = heroPhotoIds.map((id) => localizeMedia(getMedia(id), locale));
+  // The route loader shuffles this list on every visit; the curated order is the fallback.
+  const heroPhotos = (heroOrder ?? heroPhotoIds).map((id) => localizeMedia(getMedia(id), locale));
   const slideshow = useSlideshow(heroPhotos.length, 6500);
   const heroPhoto = heroPhotos[slideshow.index] ?? heroPhotos[0]!;
 
