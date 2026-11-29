@@ -122,7 +122,7 @@ export function Header() {
           <LanguageSwitcher />
           <span className="header-divider" />
           <Button asChild variant="ghost" size="icon" aria-label={ui.nav.search}>
-            <AppLink to="/library">
+            <AppLink to="/search">
               <Search size={19} />
             </AppLink>
           </Button>

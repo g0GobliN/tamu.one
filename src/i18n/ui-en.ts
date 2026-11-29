@@ -116,6 +116,14 @@ export const en = {
     bookNote:
       "Numbered chapters appear in the book, in reading order. The rest are library articles you can read on their own.",
   },
+  search: {
+    eyebrow: "TAMU · CONNECTED KNOWLEDGE",
+    title: "Search the whole library",
+    intro:
+      "Every article in the collection, in this language. A result opens at the passage it matched.",
+    prompt:
+      "Type a name, a place, a festival or a word — the search reads every chapter, not only the page you are on.",
+  },
   library: {
     eyebrow: "TAMU · CONNECTED KNOWLEDGE",
     title: "The knowledge library",
@@ -760,6 +768,11 @@ Anything else:
     archive: {
       title: "The Archive",
       description: "Search the full TAMU archive of sourced articles on Gurung heritage.",
+    },
+    search: {
+      title: "Search the library",
+      description:
+        "Search every article in the TAMU library — history, language, culture, homeland and diaspora — and open the passage that matched.",
     },
     sources: {
       title: "Sources & credits",
