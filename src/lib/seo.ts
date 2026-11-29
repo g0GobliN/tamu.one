@@ -38,3 +38,35 @@ export function pageHead(
     ],
   };
 }
+
+/**
+ * Structured data for an article, so a search engine can tell a sourced chapter
+ * from an ordinary post: the work, its language, when it was last reviewed and
+ * the sources it cites.
+ */
+export function articleStructuredData(input: {
+  title: string;
+  summary: string;
+  url: string;
+  locale: Locale;
+  reviewed: string;
+  category: string;
+  citations: string[];
+}) {
+  const date = Date.parse(input.reviewed);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: input.title,
+    description: input.summary,
+    url: input.url,
+    mainEntityOfPage: input.url,
+    inLanguage: input.locale === "ne" ? "ne" : "en",
+    ...(Number.isNaN(date) ? {} : { dateModified: new Date(date).toISOString().slice(0, 10) }),
+    author: { "@type": "Organization", name: "TAMU", url: SITE_URL },
+    publisher: { "@type": "Organization", name: "TAMU", url: SITE_URL },
+    isPartOf: { "@type": "WebSite", name: "TAMU", url: SITE_URL },
+    about: [{ "@type": "Thing", name: input.category }],
+    citation: input.citations.map((name) => ({ "@type": "CreativeWork", name })),
+  };
+}

@@ -2,12 +2,12 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 
 import { ArticleNotFound } from "@/components/museum/ArticleNotFound";
 import { ArticlePage } from "@/components/museum/ArticlePage";
-import { articles } from "@/data/heritage";
+import { articles, sources } from "@/data/heritage";
 import { getUi, localeFromParams } from "@/i18n";
 import { getArticle } from "@/i18n/content";
 import { pathFor } from "@/i18n/locales";
 import { assertLocale } from "@/i18n/route-head";
-import { absoluteUrl } from "@/lib/seo";
+import { absoluteUrl, articleStructuredData } from "@/lib/seo";
 
 export const Route = createFileRoute("/$lang/library/$slug")({
   beforeLoad: ({ params }) => assertLocale(params),
@@ -28,6 +28,10 @@ export const Route = createFileRoute("/$lang/library/$slug")({
       };
     const localized = getArticle(article, locale);
     const url = absoluteUrl(pathFor(locale, `/library/${article.slug}`));
+    const citations = article.sourceIds.flatMap((id) => {
+      const source = sources.find((s) => s.id === id);
+      return source ? [`${source.author} (${source.year}). ${source.title}`] : [];
+    });
     return {
       meta: [
         { title: `${localized.title} · TAMU` },
@@ -40,6 +44,22 @@ export const Route = createFileRoute("/$lang/library/$slug")({
         { name: "twitter:card", content: "summary_large_image" },
       ],
       links: [{ rel: "canonical", href: url }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify(
+            articleStructuredData({
+              title: localized.title,
+              summary: localized.summary,
+              url,
+              locale,
+              reviewed: localized.reviewed,
+              category: localized.category,
+              citations,
+            }),
+          ),
+        },
+      ],
     };
   },
   notFoundComponent: ArticleNotFound,

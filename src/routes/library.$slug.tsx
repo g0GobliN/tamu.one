@@ -1,9 +1,9 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import { articles } from "@/data/heritage";
+import { articles, sources } from "@/data/heritage";
 import { ArticlePage } from "@/components/museum/ArticlePage";
 import { ArticleNotFound } from "@/components/museum/ArticleNotFound";
 import { getArticle } from "@/i18n/content";
-import { absoluteUrl } from "@/lib/seo";
+import { absoluteUrl, articleStructuredData } from "@/lib/seo";
 
 export const Route = createFileRoute("/library/$slug")({
   loader: ({ params }) => {
@@ -19,6 +19,10 @@ export const Route = createFileRoute("/library/$slug")({
       };
     const localized = getArticle(a, "en");
     const url = absoluteUrl(`/library/${a.slug}`);
+    const citations = a.sourceIds.flatMap((id) => {
+      const source = sources.find((s) => s.id === id);
+      return source ? [`${source.author} (${source.year}). ${source.title}`] : [];
+    });
     return {
       meta: [
         { title: `${localized.title} · TAMU` },
@@ -31,6 +35,22 @@ export const Route = createFileRoute("/library/$slug")({
         { name: "twitter:card", content: "summary_large_image" },
       ],
       links: [{ rel: "canonical", href: url }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify(
+            articleStructuredData({
+              title: localized.title,
+              summary: localized.summary,
+              url,
+              locale: "en",
+              reviewed: localized.reviewed,
+              category: localized.category,
+              citations,
+            }),
+          ),
+        },
+      ],
     };
   },
   notFoundComponent: ArticleNotFound,
