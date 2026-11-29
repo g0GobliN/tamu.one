@@ -2874,6 +2874,38 @@ html[lang="ne"] .collection-number {
   text-decoration: underline;
 }
 
+/* The page range or chapter a claim rests on, when the article records one. */
+.source-note {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+  opacity: 0.85;
+}
+
+/* What the reader can check and correct once they reach the end of the evidence. */
+.source-review {
+  margin-top: 1.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+}
+
+.source-review p {
+  margin: 0;
+}
+
+.source-review .text-link {
+  align-self: flex-start;
+  font-size: 0.78rem;
+}
+
 .next-chapter {
   display: block;
   max-width: 42rem;

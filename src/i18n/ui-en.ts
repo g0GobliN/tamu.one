@@ -180,6 +180,7 @@ export const en = {
     evidenceEyebrow: "FOLLOW THE EVIDENCE",
     sourcesTitle: "Sources & further reading",
     citationMissing: "Page-level claim citations not yet supplied",
+    correctionSubject: "Correction",
     correctionTitle: "Heritage grows through conversation.",
     correctionText: "Know a different local account, or spotted something that needs correcting?",
     correctionCta: "Share your knowledge",

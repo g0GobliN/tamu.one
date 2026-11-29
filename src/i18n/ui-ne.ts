@@ -169,6 +169,7 @@ export const ne: Ui = {
     evidenceEyebrow: "प्रमाण पछ्याउनुहोस्",
     sourcesTitle: "स्रोत र थप पठन",
     citationMissing: "पृष्ठ-स्तरका दाबीका सन्दर्भ अझै दिइएका छैनन्",
+    correctionSubject: "सुधार",
     correctionTitle: "सम्पदा संवादबाट बढ्छ।",
     correctionText: "फरक स्थानीय विवरण थाहा छ, वा सुधार्नुपर्ने कुरा भेट्नुभयो?",
     correctionCta: "आफ्नो ज्ञान साझा गर्नुहोस्",
