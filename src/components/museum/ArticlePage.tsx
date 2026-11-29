@@ -13,8 +13,11 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { getArticleBySlug, getArticles } from "@/i18n/content";
 import { useLocale, useUi } from "@/i18n";
+import { contact } from "@/data/contact";
 import { sources } from "@/data/heritage";
 import { getMedia } from "@/data/media";
+import { pathFor } from "@/i18n/locales";
+import { absoluteUrl } from "@/lib/seo";
 import { bookParts, bookPlace, bookSlugs } from "@/data/book";
 import { localizeMedia } from "@/i18n/media-ne";
 import { ArticleCard } from "./ArticleCard";
@@ -188,6 +191,12 @@ export function ArticlePage({ slug }: { slug: string }) {
         (x.rawCategory === a.rawCategory || x.sourceIds.some((id) => a.sourceIds.includes(id))),
     )
     .slice(0, 3);
+  // A correction arrives as ordinary mail, the same way every other contribution does.
+  const correctionHref = `mailto:${contact.email}?subject=${encodeURIComponent(
+    `${ui.article.correctionSubject}: ${a.title}`,
+  )}&body=${encodeURIComponent(
+    `${a.title}\n${absoluteUrl(pathFor(locale, `/library/${a.slug}`))}\n\n`,
+  )}`;
 
   return (
     <main className="article-page">
@@ -408,15 +417,27 @@ export function ArticlePage({ slug }: { slug: string }) {
             <ol>
               {a.sourceIds.map((id) => {
                 const source = sources.find((s) => s.id === id);
-                return source ? (
+                if (!source) return null;
+                const note = a.sourceNotes?.[id];
+                return (
                   <li key={id}>
                     <a href={source.url} target="_blank" rel="noreferrer">
                       {source.author} · {source.year} — {source.title}
                     </a>
+                    {note && <small className="source-note">{note}</small>}
                   </li>
-                ) : null;
+                );
               })}
             </ol>
+            <footer className="source-review">
+              <p>
+                {ui.article.lastReviewed} {a.reviewed} · {a.evidence} · {ui.article.communityReview}
+              </p>
+              <p>{ui.article.correctionText}</p>
+              <a className="text-link" href={correctionHref}>
+                {ui.article.correctionCta} <ArrowUpRight size={15} />
+              </a>
+            </footer>
           </section>
         </div>
       </article>
