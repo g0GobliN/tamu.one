@@ -1588,6 +1588,13 @@ section {
   flex-wrap: wrap;
   gap: 0.6rem;
 }
+.search-prompt {
+  max-width: 44rem;
+  margin-top: 2rem;
+  color: var(--muted-foreground);
+  font-size: 1.02rem;
+  line-height: 1.8;
+}
 .search-input {
   flex: 1;
   min-width: 0;

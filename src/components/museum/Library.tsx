@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { getArticles } from "@/i18n/content";
 import { bookSlugs } from "@/data/book";
 import { useLocale, useUi } from "@/i18n";
+import { articleMatches, matchedSection } from "@/lib/article-search";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
 
@@ -25,11 +26,7 @@ export function Library({ variant = "library" }: { variant?: "library" | "archiv
     if (region !== "All" && a.region !== region) return false;
     if (evidence !== "All" && a.rawEvidence !== evidence) return false;
     if (!needle) return true;
-    return (
-      [a.title, a.summary, a.region, a.period].some((field) =>
-        field.toLocaleLowerCase(locale).includes(needle),
-      ) || a.sections.some((s) => `${s.title} ${s.text}`.toLocaleLowerCase(locale).includes(needle))
-    );
+    return articleMatches(a, needle, locale);
   });
   const results =
     sort === "title" ? [...found].sort((a, b) => a.title.localeCompare(b.title, locale)) : found;
@@ -40,13 +37,9 @@ export function Library({ variant = "library" }: { variant?: "library" | "archiv
   /** The section a search matched, so a result can send the reader straight there. */
   const matchFor = (article: (typeof list)[number]) => {
     if (!needle) return undefined;
-    const index = article.sections.findIndex((s) =>
-      `${s.title} ${s.text}`.toLocaleLowerCase(locale).includes(needle),
-    );
-    const section = index >= 0 ? article.sections[index] : undefined;
-    return section
-      ? { label: `${ui.library.foundIn}: ${section.title}`, anchor: index }
-      : undefined;
+    const anchor = matchedSection(article, needle, locale);
+    const section = anchor === undefined ? undefined : article.sections[anchor];
+    return section ? { label: `${ui.library.foundIn}: ${section.title}`, anchor } : undefined;
   };
   const startChapters = bookSlugs
     .slice(0, 5)

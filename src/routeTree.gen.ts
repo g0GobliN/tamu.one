@@ -23,6 +23,7 @@ import { Route as JourneyRouteImport } from './routes/journey'
 import { Route as LanguageRouteImport } from './routes/language'
 import { Route as OralHistoryRouteImport } from './routes/oral-history'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SearchRouteImport } from './routes/search'
 import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TimelineRouteImport } from './routes/timeline'
@@ -40,6 +41,7 @@ import { Route as LangJourneyRouteImport } from './routes/$lang.journey'
 import { Route as LangLanguageRouteImport } from './routes/$lang.language'
 import { Route as LangOralHistoryRouteImport } from './routes/$lang.oral-history'
 import { Route as LangPrivacyRouteImport } from './routes/$lang.privacy'
+import { Route as LangSearchRouteImport } from './routes/$lang.search'
 import { Route as LangSourcesRouteImport } from './routes/$lang.sources'
 import { Route as LangTermsRouteImport } from './routes/$lang.terms'
 import { Route as LangTimelineRouteImport } from './routes/$lang.timeline'
@@ -116,6 +118,11 @@ const OralHistoryRoute = OralHistoryRouteImport.update({
 const PrivacyRoute = PrivacyRouteImport.update({
   id: '/privacy',
   path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SourcesRoute = SourcesRouteImport.update({
@@ -203,6 +210,11 @@ const LangPrivacyRoute = LangPrivacyRouteImport.update({
   path: '/$lang/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangSearchRoute = LangSearchRouteImport.update({
+  id: '/$lang/search',
+  path: '/$lang/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LangSourcesRoute = LangSourcesRouteImport.update({
   id: '/$lang/sources',
   path: '/$lang/sources',
@@ -254,6 +266,7 @@ export interface FileRoutesByFullPath {
   '/language': typeof LanguageRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
+  '/search': typeof SearchRoute
   '/sources': typeof SourcesRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
@@ -270,6 +283,7 @@ export interface FileRoutesByFullPath {
   '/$lang/language': typeof LangLanguageRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/search': typeof LangSearchRoute
   '/$lang/sources': typeof LangSourcesRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/timeline': typeof LangTimelineRoute
@@ -294,6 +308,7 @@ export interface FileRoutesByTo {
   '/language': typeof LanguageRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
+  '/search': typeof SearchRoute
   '/sources': typeof SourcesRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
@@ -310,6 +325,7 @@ export interface FileRoutesByTo {
   '/$lang/language': typeof LangLanguageRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/search': typeof LangSearchRoute
   '/$lang/sources': typeof LangSourcesRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/timeline': typeof LangTimelineRoute
@@ -335,6 +351,7 @@ export interface FileRoutesById {
   '/language': typeof LanguageRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
+  '/search': typeof SearchRoute
   '/sources': typeof SourcesRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
@@ -351,6 +368,7 @@ export interface FileRoutesById {
   '/$lang/language': typeof LangLanguageRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/search': typeof LangSearchRoute
   '/$lang/sources': typeof LangSourcesRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/timeline': typeof LangTimelineRoute
@@ -377,6 +395,7 @@ export interface FileRouteTypes {
     | '/language'
     | '/oral-history'
     | '/privacy'
+    | '/search'
     | '/sources'
     | '/terms'
     | '/timeline'
@@ -393,6 +412,7 @@ export interface FileRouteTypes {
     | '/$lang/language'
     | '/$lang/oral-history'
     | '/$lang/privacy'
+    | '/$lang/search'
     | '/$lang/sources'
     | '/$lang/terms'
     | '/$lang/timeline'
@@ -417,6 +437,7 @@ export interface FileRouteTypes {
     | '/language'
     | '/oral-history'
     | '/privacy'
+    | '/search'
     | '/sources'
     | '/terms'
     | '/timeline'
@@ -433,6 +454,7 @@ export interface FileRouteTypes {
     | '/$lang/language'
     | '/$lang/oral-history'
     | '/$lang/privacy'
+    | '/$lang/search'
     | '/$lang/sources'
     | '/$lang/terms'
     | '/$lang/timeline'
@@ -457,6 +479,7 @@ export interface FileRouteTypes {
     | '/language'
     | '/oral-history'
     | '/privacy'
+    | '/search'
     | '/sources'
     | '/terms'
     | '/timeline'
@@ -473,6 +496,7 @@ export interface FileRouteTypes {
     | '/$lang/language'
     | '/$lang/oral-history'
     | '/$lang/privacy'
+    | '/$lang/search'
     | '/$lang/sources'
     | '/$lang/terms'
     | '/$lang/timeline'
@@ -498,6 +522,7 @@ export interface RootRouteChildren {
   LanguageRoute: typeof LanguageRoute
   OralHistoryRoute: typeof OralHistoryRoute
   PrivacyRoute: typeof PrivacyRoute
+  SearchRoute: typeof SearchRoute
   SourcesRoute: typeof SourcesRoute
   TermsRoute: typeof TermsRoute
   TimelineRoute: typeof TimelineRoute
@@ -514,6 +539,7 @@ export interface RootRouteChildren {
   LangLanguageRoute: typeof LangLanguageRoute
   LangOralHistoryRoute: typeof LangOralHistoryRoute
   LangPrivacyRoute: typeof LangPrivacyRoute
+  LangSearchRoute: typeof LangSearchRoute
   LangSourcesRoute: typeof LangSourcesRoute
   LangTermsRoute: typeof LangTermsRoute
   LangTimelineRoute: typeof LangTimelineRoute
@@ -622,6 +648,13 @@ declare module '@tanstack/react-router' {
       path: '/privacy'
       fullPath: '/privacy'
       preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sources': {
@@ -743,6 +776,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangPrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/search': {
+      id: '/$lang/search'
+      path: '/$lang/search'
+      fullPath: '/$lang/search'
+      preLoaderRoute: typeof LangSearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$lang/sources': {
       id: '/$lang/sources'
       path: '/$lang/sources'
@@ -810,6 +850,7 @@ const rootRouteChildren: RootRouteChildren = {
   LanguageRoute: LanguageRoute,
   OralHistoryRoute: OralHistoryRoute,
   PrivacyRoute: PrivacyRoute,
+  SearchRoute: SearchRoute,
   SourcesRoute: SourcesRoute,
   TermsRoute: TermsRoute,
   TimelineRoute: TimelineRoute,
@@ -826,6 +867,7 @@ const rootRouteChildren: RootRouteChildren = {
   LangLanguageRoute: LangLanguageRoute,
   LangOralHistoryRoute: LangOralHistoryRoute,
   LangPrivacyRoute: LangPrivacyRoute,
+  LangSearchRoute: LangSearchRoute,
   LangSourcesRoute: LangSourcesRoute,
   LangTermsRoute: LangTermsRoute,
   LangTimelineRoute: LangTimelineRoute,
