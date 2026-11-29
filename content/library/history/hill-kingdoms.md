@@ -8,6 +8,7 @@ periodNe: करिब १५औँ–१८औँ शताब्दी
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: gorakhnathTemple
 sources:
   - ghale
   - guide

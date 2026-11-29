@@ -8,6 +8,9 @@ periodNe: मौखिक परम्परादेखि बीसौँ श�
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
+image: fishtail
+imageNote: Annapurna and Machhapuchhare above Pokhara: the landscape clan origin stories point to, not any one clan’s account.
+imageNoteNe: पोखरामाथि अन्नपूर्ण र माछापुच्छ्रे: कुल-उत्पत्ति कथा जोडिने भूदृश्य, कुनै एक कुलको वर्णन होइन।
 sources:
   - pignede
   - bista

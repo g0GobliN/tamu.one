@@ -8,9 +8,9 @@ periodNe: १९५८–२०२३
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
-image: village
-imageNote: A Gurung village of the kind long-term fieldwork returned to across generations.
-imageNoteNe: पुस्तौँसम्म दीर्घकालीन फिल्डवर्क फर्किएको जस्तो गुरुङ गाउँ।
+image: nyplPlate
+imageNote: An 1868 studio plate labelled “Kus or Khas, Goorkha, dominant tribe, Nipal”: the label is the period’s, not the community’s.
+imageNoteNe: १८६८ को स्टुडियो तस्बिर, लेबल “कुस वा खस, गोर्खा, प्रमुख जाति, नेपाल”: लेबल त्यो बेलाको हो, समुदायको होइन।
 sources:
   - bista
   - pignede

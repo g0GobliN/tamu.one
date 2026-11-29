@@ -8,6 +8,9 @@ periodNe: वंशावलीको काल · ईपूर्वको प�
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: raghuvamsa
+imageNote: A seventeenth-century Raghuvamsa manuscript in Nepali script: a copied classical text, not a Gurung genealogy.
+imageNoteNe: नेपाली लिपिमा सत्रौँ शताब्दीको रघुवंश पाण्डुलिपि: प्रतिलिपि गरिएको शास्त्रीय पाठ, गुरुङ वंशावली होइन।
 sources:
   - vamshavali
   - hamilton

@@ -8,6 +8,9 @@ periodNe: करिब १७औँ–२०औँ शताब्दी
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: humdeStupa
+imageNote: The chorten at Humde in Manang, a village on the salt and wool routes the article describes; the trade partnership itself is not pictured.
+imageNoteNe: मनाङको हुम्डेको चोर्तेन — लेखमा वर्णित नुन र ऊनको बाटोमा पर्ने गाउँ; व्यापार-साझेदारी आफैँ तस्बिरमा छैन।
 sources:
   - hamilton
   - hodgson

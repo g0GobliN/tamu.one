@@ -9,8 +9,6 @@ reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
 image: sikles
-imageNote: Present-day Sikles village, Kaski; not a photograph of the Kohla archaeological site.
-imageNoteNe: आजको सिक्लेस गाउँ, कास्की; कोह्ला पुरातात्त्विक स्थलको तस्बिर होइन।
 sources:
   - ela
   - initiation

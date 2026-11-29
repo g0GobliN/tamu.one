@@ -8,9 +8,9 @@ periodNe: गोठालो जीवनका ऐतिहासिक अव�
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: mountains
-imageNote: Annapurna mountain landscape; geographical context, not a photograph of a documented herding camp.
-imageNoteNe: अन्नपूर्ण हिमाली भूदृश्य; भौगोलिक परिवेश, अभिलेखित गोठालो शिविरको तस्बिर होइन।
+image: sheepDhorpatan
+imageNote: Sheep in the Dhorpatan reserve; the article’s high pastures lie further north.
+imageNoteNe: ढोरपाटन संरक्षण क्षेत्रमा भेडा; लेखका उच्च चरन अझ उत्तरमा छन्।
 sources:
   - guide
   - world

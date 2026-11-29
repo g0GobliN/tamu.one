@@ -8,7 +8,9 @@ periodNe: पुस्तौँभरि
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: homeland
+image: ethnicTypes
+imageNote: An 1868 studio portrait labelled “A Gurkha, a Brahmin and a Sood”: the labels are the photographer’s.
+imageNoteNe: १८६८ को स्टुडियो तस्बिर “गोर्खा, बाहुन र सूद”: लेबल तस्बिरकारका हुन्।
 sources:
   - pettigrew
   - florence

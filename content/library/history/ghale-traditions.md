@@ -8,6 +8,7 @@ periodNe: ऐतिहासिक परम्परा
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: gorkhaPalace
 sources:
   - ghale
   - evans

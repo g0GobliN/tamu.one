@@ -8,6 +8,7 @@ periodNe: सबै कालखण्ड
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
+image: brass
 sources:
   - evans
   - pettigrew

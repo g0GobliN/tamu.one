@@ -8,9 +8,7 @@ periodNe: जीवित परम्परा
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: ghatu
-imageNote: Ghatu performers in festival dress, Kathmandu, 2018.
-imageNoteNe: चाडपर्वको पोसाकमा घाटु कलाकार, काठमाडौँ, २०१८।
+image: lhosarWomen
 sources:
   - lags
   - guide

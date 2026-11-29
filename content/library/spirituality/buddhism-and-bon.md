@@ -8,7 +8,7 @@ periodNe: ऐतिहासिक र वर्तमान
 reviewed: 27 November 2026
 reviewedNe: २७ नोभेम्बर २०२६
 evidence: Academic research
-image: manang
+image: bhrakaMonastery
 sources:
   - pettigrew
   - mumford

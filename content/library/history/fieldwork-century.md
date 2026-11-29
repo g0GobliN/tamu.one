@@ -8,9 +8,9 @@ periodNe: १९५० को दशक–२००० को दशक
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
-image: village
-imageNote: Ghandruk, one of the villages where long-term ethnographic research was carried out.
-imageNoteNe: घान्द्रुक; दीर्घकालीन नृवंश-अनुसन्धान भएका गाउँमध्ये एक।
+image: ghandrukView
+imageNote: The view from Ghandruk across the Modi Khola, the sort of village base later fieldworkers used.
+imageNoteNe: घान्द्रुकबाट मोदी खोलातर्फको दृश्य — पछिका क्षेत्र-अनुसन्धाताले प्रयोग गरेजस्तो गाउँ-आधार।
 sources:
   - pignede
   - guide

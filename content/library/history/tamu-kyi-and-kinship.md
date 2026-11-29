@@ -8,9 +8,9 @@ periodNe: ऐतिहासिक कालदेखि आजसम्म
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
-image: ghatu
-imageNote: Performance traditions carry kinship and ritual knowledge alongside the recited texts.
-imageNoteNe: प्रस्तुति-परम्पराले वाचित पाठसँगै नाता र कर्मकाण्डी ज्ञान पनि बोक्छ।
+image: dalsurGhale
+imageNote: A posthumous portrait of Dalsur Ghale Magar: an ancestor figure, not a kinship chart.
+imageNoteNe: दलसुर घले मगरको मरणोपरान्त चित्र: पुर्खाको आकृति, नाता-तालिका होइन।
 sources:
   - kinship
   - pignede

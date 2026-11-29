@@ -8,6 +8,9 @@ periodNe: जीवित परम्परा
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
+image: butterLamps
+imageNote: Butter lamps at Jamchen Lhakhang, Boudhanath: the kind of offering a klepri makes, in a Kathmandu monastery.
+imageNoteNe: बौद्धनाथको जम्चेन ल्हाखाङमा दियो: क्लेप्रीले चढाउने प्रकारको अर्पण, काठमाडौँको गुम्बामा।
 sources:
   - mumford-book
   - mumford

@@ -8,6 +8,7 @@ periodNe: करिब १५औँ–१८औँ शताब्दी
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
+image: kaskikot
 sources:
   - kaski-state
   - vamshavali

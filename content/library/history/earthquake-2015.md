@@ -8,7 +8,7 @@ periodNe: २०१५ देखि आजसम्म
 reviewed: 27 November 2026
 reviewedNe: २७ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: house
+image: earthquake2072
 sources:
   - ghale
   - census

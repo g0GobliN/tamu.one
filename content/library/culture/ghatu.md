@@ -9,8 +9,6 @@ reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
 image: ghatu
-imageNote: Ghatu performers at a Kathmandu Tamu Lhosar celebration.
-imageNoteNe: काठमाडौँको तामु ल्होसार उत्सवमा घाटु कलाकार।
 sources:
   - ghatu-full
   - moisala

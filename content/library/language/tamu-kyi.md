@@ -8,9 +8,7 @@ periodNe: जीवित भाषा
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: lhosar
-imageNote: Community gathering at Tamu Lhosar; illustrative only.
-imageNoteNe: तामु ल्होसारमा सामुदायिक भेला; केवल उदाहरणका लागि।
+image: tamuSpeakers
 sources:
   - glottolog
   - ela

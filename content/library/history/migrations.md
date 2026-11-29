@@ -8,9 +8,9 @@ periodNe: पुर्ख्यौली कथा
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
-image: dawn
-imageNote: Annapurna viewed from Ghandruk; geographical context only.
-imageNoteNe: घान्द्रुकबाट देखिने अन्नपूर्ण; केवल भौगोलिक परिवेश।
+image: manangRoute
+imageNote: Manang from the Annapurna Circuit trail: a route of movement, not a record of any one migration.
+imageNoteNe: अन्नपूर्ण सर्किट बाटोबाट मनाङ: आवतजावतको मार्ग, कुनै एउटा बसाइँसराइको अभिलेख होइन।
 sources:
   - evans
   - pettigrew

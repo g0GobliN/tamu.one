@@ -9,8 +9,6 @@ reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
 image: mountains
-imageNote: Present-day Annapurna landscape; not evidence of an ancestral migration.
-imageNoteNe: आजको अन्नपूर्ण भूदृश्य; पुर्ख्यौली बसाइँसराइको प्रमाण होइन।
 sources:
   - glottolog
   - evans

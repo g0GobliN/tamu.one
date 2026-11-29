@@ -8,6 +8,9 @@ periodNe: मौखिक परम्परा
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
+image: gangapurnaManang
+imageNote: Gangapurna in the Annapurna Himal: the landscape the ancestor traditions are set in.
+imageNoteNe: अन्नपूर्ण हिमालमा गंगापूर्ण: पुर्खाका परम्परा जोडिएको भूदृश्य।
 sources:
   - pignede
   - mumford-book

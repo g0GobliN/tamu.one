@@ -8,7 +8,9 @@ periodNe: १९६० को दशक–अहिले
 reviewed: 29 November 2026
 reviewedNe: २९ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: gurkha
+image: gurungKid
+imageNote: A Gurung child at Dana, Nepal, rather than the diaspora-born generation discussed.
+imageNoteNe: दाना, नेपालको गुरुङ बालबालिका — चर्चा गरिएको प्रवासमा जन्मेको पुस्ता होइन।
 sources:
   - pariyar
   - florence

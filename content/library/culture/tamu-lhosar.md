@@ -9,8 +9,6 @@ reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
 image: festival
-imageNote: Tamu Lhosar celebration in Kathmandu, 2018.
-imageNoteNe: काठमाडौँमा तामु ल्होसार उत्सव, २०१८।
 sources:
   - ntb
   - florence

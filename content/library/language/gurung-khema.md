@@ -8,6 +8,7 @@ periodNe: बीसौँ शताब्दीको उत्तरार्�
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: khema
 sources:
   - unicode
   - khema

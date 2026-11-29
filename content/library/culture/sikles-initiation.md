@@ -8,6 +8,9 @@ periodNe: सन् २०२२ मा प्रकाशित स्थान
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: siklesVillage
+imageNote: Sikles village, where the Ghatu initiation cycle described here is held; the photograph is the settlement, not the rite.
+imageNoteNe: सिक्लेस गाउँ, जहाँ यहाँ वर्णित घाटु दीक्षा-चक्र हुन्छ; तस्बिर बस्तीको हो, विधिको होइन।
 sources:
   - initiation
   - guide

@@ -8,9 +8,7 @@ periodNe: जीवित परम्परा
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Scholarly interpretation
-image: festival
-imageNote: A Tamu Lhosar gathering in Kathmandu; one urban celebration, not the whole ritual year.
-imageNoteNe: काठमाडौँमा तामु ल्होसार भेला; एउटा सहरी उत्सव, पूरै कर्मकाण्डी वर्ष होइन।
+image: lhosarOffering
 sources:
   - lhosar-paper
   - ntb

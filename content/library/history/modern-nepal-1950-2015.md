@@ -8,6 +8,9 @@ periodNe: १९५१–२०१५
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: pokharaNight
+imageNote: Pokhara at night: the urban growth of the period, not a scene from any single decade.
+imageNoteNe: रातको पोखरा: त्यो अवधिको सहरी विस्तार, कुनै एउटा दशकको दृश्य होइन।
 sources:
   - ghale
   - census

@@ -8,9 +8,9 @@ periodNe: १९९० को दशक–अहिले
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Academic research
-image: festival
-imageNote: A Tamu Lhosar gathering in Kathmandu; one public expression of contemporary identity.
-imageNoteNe: काठमाडौँमा तामु ल्होसार भेला; समकालीन पहिचानको एउटा सार्वजनिक अभिव्यक्ति।
+image: lhosar2018c
+imageNote: A Tamu Lhosar crowd in Kathmandu: public celebration standing in for the community life described.
+imageNoteNe: काठमाडौँमा तामु ल्होसारको भीड: वर्णित सामुदायिक जीवनको प्रतिनिधित्व गर्ने सार्वजनिक उत्सव।
 sources:
   - census
   - ela

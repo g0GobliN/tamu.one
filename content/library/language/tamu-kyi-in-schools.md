@@ -8,7 +8,7 @@ periodNe: १९५० को दशक–अहिले
 reviewed: 29 November 2026
 reviewedNe: २९ नोभेम्बर २०२६
 evidence: Academic research
-image: children
+image: classroom
 sources:
   - census
   - sil-survey

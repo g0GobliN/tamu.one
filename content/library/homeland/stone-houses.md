@@ -8,9 +8,7 @@ periodNe: ऐतिहासिक घरेलु जीवन र परिव
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
-image: house
-imageNote: Museum reconstruction of Gurung domestic life; not a preserved historical house in Thak.
-imageNoteNe: गुरुङ घरेलु जीवनको सङ्ग्रहालय पुनर्निर्माण; थाकको संरक्षित ऐतिहासिक घर होइन।
+image: stoneVillage
 sources:
   - guide
   - world

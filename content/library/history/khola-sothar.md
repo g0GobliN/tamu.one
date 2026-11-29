@@ -8,9 +8,7 @@ periodNe: पुर्ख्यौली बस्ती
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
-image: sikles
-imageNote: Present-day Sikles, the village below the Kohla ridge; context only.
-imageNoteNe: आजको सिक्लेस, कोह्ला डाँडामुनिको गाउँ; केवल परिवेश।
+image: siklesStream
 sources:
   - evans
 titleEn: Kohla: an ancestral landscape

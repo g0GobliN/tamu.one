@@ -8,6 +8,7 @@ periodNe: सहरी अवलोकन · १९९०–२०१० को 
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: pokhara
 sources:
   - world
   - florence

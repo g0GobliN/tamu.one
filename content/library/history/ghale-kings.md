@@ -9,8 +9,6 @@ reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Oral tradition & archaeology
 image: homeland
-imageNote: Ghandruk and the Kaski hills; the fort and palace sites discussed here are not pictured.
-imageNoteNe: घान्द्रुक र कास्कीका पहाड; यहाँ चर्चा गरिएका किल्ला र दरबार-स्थलको तस्बिर होइन।
 sources:
   - kaski-state
   - pignede

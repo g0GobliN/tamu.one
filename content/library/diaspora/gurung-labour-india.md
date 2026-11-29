@@ -8,6 +8,9 @@ periodNe: अभिलेखित पारिवारिक इतिहा�
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: loadCarriers
+imageNote: Gorkha load carriers in Nepal, 1908; the article traces labour routes that ran on to India.
+imageNoteNe: नेपालमा गोर्खा भारी बोक्नेहरू, १९०८; लेख भारततर्फ गएका श्रम-मार्गको पछि लाग्छ।
 sources:
   - world
 sourceNote.world: pp. 182–185: A Gurung Migrant Worker in India

@@ -8,6 +8,7 @@ periodNe: २०१३–अहिले अभिलेख परियोज�
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: school
 sources:
   - ela
   - pe-review
