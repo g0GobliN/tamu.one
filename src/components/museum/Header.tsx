@@ -96,7 +96,12 @@ export function Header() {
   return (
     <header className="museum-header">
       <div className="header-inner">
-        <AppLink to="/" className="brand" onClick={goHome}>
+        {/*
+          The brand points at the home route, and the router's default matching is a
+          prefix match, so every page under /ne would mark the wordmark as the
+          current page. Only the landing page itself should do that.
+        */}
+        <AppLink to="/" className="brand" activeOptions={{ exact: true }} onClick={goHome}>
           <Mountain size={30} strokeWidth={1.2} />
           <span>
             TAMU<small>{ui.brand.small}</small>
