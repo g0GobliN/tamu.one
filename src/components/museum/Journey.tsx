@@ -1,8 +1,10 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { bookParts, bookSlugs } from "@/data/book";
+import { getMedia } from "@/data/media";
 import { getArticleBySlug } from "@/i18n/content";
 import { useLocale, useUi } from "@/i18n";
+import { localizeMedia } from "@/i18n/media-ne";
 import { AppLink } from "./AppLink";
 
 /**
@@ -21,25 +23,34 @@ export function Journey() {
     }),
   );
   const first = bySlug.get(bookSlugs[0] ?? "");
+  const cover = localizeMedia(getMedia("windowView"), locale);
 
   return (
     <main className="book-cover">
-      <section className="page-heading book-heading">
-        <span className="eyebrow">{ui.book.eyebrow}</span>
-        <h1>{ui.book.title}</h1>
-        <p>{ui.book.intro}</p>
-        <div className="book-actions">
-          {first && (
-            <Button asChild size="lg">
-              <AppLink to="/library/$slug" params={{ slug: first.slug }}>
-                {ui.book.startCta} <ArrowRight />
-              </AppLink>
-            </Button>
-          )}
-          <AppLink to="/library" className="text-link">
-            {ui.book.browseNote} <ArrowUpRight size={16} />
-          </AppLink>
+      <section className="page-heading book-heading heading-split">
+        <div>
+          <span className="eyebrow">{ui.book.eyebrow}</span>
+          <h1>{ui.book.title}</h1>
+          <p>{ui.book.intro}</p>
+          <div className="book-actions">
+            {first && (
+              <Button asChild size="lg">
+                <AppLink to="/library/$slug" params={{ slug: first.slug }}>
+                  {ui.book.startCta} <ArrowRight />
+                </AppLink>
+              </Button>
+            )}
+            <AppLink to="/library" className="text-link">
+              {ui.book.browseNote} <ArrowUpRight size={16} />
+            </AppLink>
+          </div>
         </div>
+        <figure className="heading-figure is-portrait">
+          <img src={cover.url} alt={cover.title} width={1280} height={1707} />
+          <figcaption>
+            {cover.title} · {cover.creator} · {cover.license}
+          </figcaption>
+        </figure>
       </section>
 
       <section className="book-contents">

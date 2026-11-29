@@ -8,6 +8,7 @@ periodNe: भाषिक अनुसन्धान · १९५० को द
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: children
 sources:
   - ela
   - glottolog

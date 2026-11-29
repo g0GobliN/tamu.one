@@ -8,6 +8,7 @@ periodNe: ऐतिहासिक कालदेखि आजसम्म
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: terraces
 sources:
   - guide
   - world

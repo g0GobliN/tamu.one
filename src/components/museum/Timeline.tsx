@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { articles } from "@/data/heritage";
+import { getMedia } from "@/data/media";
 import { eras } from "@/data/timeline";
 import { getArticle, getTimeline } from "@/i18n/content";
 import { eraLabel, useLocale, useUi } from "@/i18n";
+import { localizeMedia } from "@/i18n/media-ne";
 import { AppLink } from "./AppLink";
 
 export function Timeline() {
@@ -14,13 +16,22 @@ export function Timeline() {
   const list = [...getTimeline(locale)]
     .sort((a, b) => a.sort - b.sort)
     .filter((e) => era === "All" || e.era === era);
+  const headingPhoto = localizeMedia(getMedia("gurkhaPlate"), locale);
 
   return (
     <main>
-      <section className="page-heading">
-        <span className="eyebrow">{ui.timeline.eyebrow}</span>
-        <h1>{ui.timeline.title}</h1>
-        <p>{ui.timeline.intro}</p>
+      <section className="page-heading heading-split">
+        <div>
+          <span className="eyebrow">{ui.timeline.eyebrow}</span>
+          <h1>{ui.timeline.title}</h1>
+          <p>{ui.timeline.intro}</p>
+        </div>
+        <figure className="heading-figure">
+          <img src={headingPhoto.url} alt={headingPhoto.title} width={760} height={705} />
+          <figcaption>
+            {headingPhoto.title} · {headingPhoto.creator}
+          </figcaption>
+        </figure>
       </section>
       <section className="tl-wrap">
         <div className="category-tabs" aria-label={ui.timeline.periodsLabel}>

@@ -1,7 +1,7 @@
 /**
  * The book.
  *
- * The library is a shelf of 88 sourced articles; the book is the one order a
+ * The library is a shelf of sourced articles; the book is the one order a
  * first-time reader should meet them in. Parts group the chapters the way a
  * printed history would, and every chapter is an ordinary library article, so
  * its prose, sources and translations stay in one place.

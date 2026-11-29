@@ -8,6 +8,7 @@ periodNe: ऐतिहासिक अवलोकन र स्थानीय 
 reviewed: 25 November 2026
 reviewedNe: २५ नोभेम्बर २०२६
 evidence: Academic research
+image: stoneVillage
 sources:
   - world
   - guide

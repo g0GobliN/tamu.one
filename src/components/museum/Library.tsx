@@ -3,7 +3,9 @@ import { ArrowRight, Search, SlidersHorizontal, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getArticles } from "@/i18n/content";
 import { bookSlugs } from "@/data/book";
+import { getMedia } from "@/data/media";
 import { useLocale, useUi } from "@/i18n";
+import { localizeMedia } from "@/i18n/media-ne";
 import { articleMatches, matchedSection } from "@/lib/article-search";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
@@ -33,6 +35,7 @@ export function Library({ variant = "library" }: { variant?: "library" | "archiv
 
   const title = variant === "archive" ? ui.library.archiveTitle : ui.library.title;
   const intro = variant === "archive" ? ui.library.archiveIntro : ui.library.intro;
+  const headingPhoto = localizeMedia(getMedia("brass"), locale);
 
   /** The section a search matched, so a result can send the reader straight there. */
   const matchFor = (article: (typeof list)[number]) => {
@@ -49,10 +52,18 @@ export function Library({ variant = "library" }: { variant?: "library" | "archiv
 
   return (
     <main className="library-page">
-      <section className="page-heading">
-        <span className="eyebrow">{ui.library.eyebrow}</span>
-        <h1>{title}</h1>
-        <p>{intro}</p>
+      <section className="page-heading heading-split">
+        <div>
+          <span className="eyebrow">{ui.library.eyebrow}</span>
+          <h1>{title}</h1>
+          <p>{intro}</p>
+        </div>
+        <figure className="heading-figure">
+          <img src={headingPhoto.url} alt={headingPhoto.title} width={1280} height={853} />
+          <figcaption>
+            {headingPhoto.title} · {headingPhoto.creator} · {headingPhoto.license}
+          </figcaption>
+        </figure>
       </section>
       <section className="library-content">
         {variant === "library" && readingQuietly && startChapters.length > 0 && (

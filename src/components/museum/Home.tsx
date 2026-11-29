@@ -1,7 +1,18 @@
-import { ArrowRight, ArrowDown, Compass, BookOpen, Mic, Globe2, ArrowUpRight } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowDown,
+  Compass,
+  BookOpen,
+  Mic,
+  Globe2,
+  ArrowUpRight,
+  Pause,
+  Play,
+} from "lucide-react";
 import { motion } from "motion/react";
 import { Button } from "@/components/ui/button";
 import { getMedia } from "@/data/media";
+import { useSlideshow } from "@/hooks/use-slideshow";
 import { getArticleBySlug, getTopic } from "@/i18n/content";
 import { useLocale, useUi } from "@/i18n";
 import { localizeMedia } from "@/i18n/media-ne";
@@ -9,9 +20,15 @@ import { bookSlugs } from "@/data/book";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
 
+/** The photographs that drift behind the opening words, in the order they appear. */
+const heroPhotoIds = ["mountains", "paddy", "festival", "ghatu", "dawn", "stoneVillage"] as const;
+
 export function Home() {
   const ui = useUi();
   const locale = useLocale();
+  const heroPhotos = heroPhotoIds.map((id) => localizeMedia(getMedia(id), locale));
+  const slideshow = useSlideshow(heroPhotos.length, 6500);
+  const heroPhoto = heroPhotos[slideshow.index] ?? heroPhotos[0]!;
 
   const collections = [
     {
@@ -56,14 +73,20 @@ export function Home() {
   return (
     <main>
       <section className="home-hero">
-        <img
-          className="hero-photo"
-          src={getMedia("mountains").url}
-          alt={ui.home.heroAlt}
-          width={2200}
-          height={1457}
-          fetchPriority="high"
-        />
+        <div className="hero-media">
+          {heroPhotos.map((photo, index) => (
+            <img
+              key={photo.id}
+              className={`hero-photo ${index === slideshow.index ? "is-active" : ""}`}
+              src={photo.url}
+              alt={index === slideshow.index ? photo.title : ""}
+              width={1920}
+              height={1280}
+              loading={index < 2 ? "eager" : "lazy"}
+              fetchPriority={index === 0 ? "high" : "low"}
+            />
+          ))}
+        </div>
         <div className="hero-shade" />
         <motion.div
           className="hero-content"
@@ -100,12 +123,34 @@ export function Home() {
             </Button>
           </div>
         </motion.div>
+        <div className="hero-dots" role="group" aria-label={ui.home.galleryLabel}>
+          {heroPhotos.map((photo, index) => (
+            <button
+              key={photo.id}
+              type="button"
+              className={index === slideshow.index ? "is-active" : ""}
+              aria-label={`${ui.home.showPhoto} ${index + 1}: ${photo.title}`}
+              aria-current={index === slideshow.index ? "true" : undefined}
+              onClick={() => slideshow.go(index)}
+            />
+          ))}
+          <button
+            type="button"
+            className="hero-pause"
+            aria-label={slideshow.playing ? ui.home.pausePhotos : ui.home.playPhotos}
+            onClick={slideshow.toggle}
+          >
+            {slideshow.playing ? <Pause size={13} /> : <Play size={13} />}
+          </button>
+        </div>
         <div className="hero-foot">
           <span>{ui.home.region}</span>
           <a href="#collections" aria-label={ui.home.exploreAria}>
             <ArrowDown size={17} /> <span>{ui.home.discover}</span>
           </a>
-          <AppLink to="/sources">{ui.home.photoCredit}</AppLink>
+          <AppLink to="/sources">
+            {ui.home.photoCredit}: {heroPhoto.creator} · {heroPhoto.license}
+          </AppLink>
         </div>
       </section>
       <section className="heritage-intro" id="collections">

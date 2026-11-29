@@ -308,12 +308,31 @@ img {
   overflow: hidden;
   color: var(--ink-foreground);
 }
+.hero-media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
 .hero-photo {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.4s ease;
+}
+.hero-photo.is-active {
+  opacity: 1;
+  animation: hero-drift 16s ease-out forwards;
+}
+@keyframes hero-drift {
+  from {
+    transform: scale(1.03);
+  }
+  to {
+    transform: scale(1.13) translate3d(0, -1.5%, 0);
+  }
 }
 .hero-shade {
   position: absolute;
@@ -387,6 +406,66 @@ img {
   display: flex;
   gap: 0.4rem;
   align-items: center;
+}
+.hero-dots {
+  position: absolute;
+  bottom: 3.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  z-index: 2;
+}
+.hero-dots button {
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: 1px solid color-mix(in oklab, var(--ink-foreground) 60%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  transition:
+    width 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+.hero-dots button:hover,
+.hero-dots button:focus-visible {
+  border-color: var(--accent);
+}
+.hero-dots button.is-active {
+  width: 1.5rem;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.hero-dots .hero-pause {
+  display: flex;
+  align-items: center;
+  width: auto;
+  height: auto;
+  margin-left: 0.35rem;
+  padding: 0.25rem;
+  border: 0;
+  color: var(--ink-foreground);
+  opacity: 0.75;
+}
+.hero-dots .hero-pause:hover,
+.hero-dots .hero-pause:focus-visible {
+  opacity: 1;
+}
+@media (max-width: 767px) {
+  .hero-dots {
+    bottom: 1.4rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo {
+    transition: none;
+  }
+  .hero-photo.is-active {
+    animation: none;
+  }
 }
 @media (min-width: 768px) {
   .hero-foot {
@@ -3180,6 +3259,45 @@ html[lang="ne"] .collection-number {
 
 .book-heading p {
   max-width: 46rem;
+}
+
+/* A page heading with a credited photograph, for pages that had no image at all */
+.heading-split {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.heading-split > div {
+  min-width: 0;
+}
+.heading-figure {
+  margin: 0;
+}
+.heading-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+.heading-figure.is-portrait img {
+  aspect-ratio: 3 / 4;
+}
+.heading-figure figcaption {
+  margin-top: 0.65rem;
+  color: var(--muted-foreground);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+@media (min-width: 900px) {
+  .heading-split {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 3rem;
+  }
+  .heading-figure.is-portrait {
+    max-width: 22rem;
+    justify-self: end;
+  }
 }
 
 .book-actions {

@@ -8,6 +8,7 @@ periodNe: १८१५–१९४७
 reviewed: 28 November 2026
 reviewedNe: २८ नोभेम्बर २०२६
 evidence: Scholarly interpretation
+image: gurkhaPlate
 sources:
   - vansittart
   - hamilton
