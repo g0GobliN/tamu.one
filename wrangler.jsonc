@@ -4,7 +4,7 @@
   // `bun run build` emits dist/server/server.js (a fetch-handler Worker) and
   // dist/client (static assets). Cloudflare serves the static files directly
   // and hands every other request to the Worker, which renders the page.
-  "name": "tamu-one",
+  "name": "tamu",
   "main": "./dist/server/server.js",
   "compatibility_date": "2026-11-27",
   "assets": {
