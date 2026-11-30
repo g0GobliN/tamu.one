@@ -112,8 +112,8 @@ The museum is built from its own content and code.
 You'll need [Bun](https://bun.sh).
 
 ```sh
-git clone https://github.com/g0GobliN/tamu.git
-cd tamu
+git clone https://github.com/g0GobliN/tamu.one.git
+cd tamu.one
 bun install
 bun run dev
 ```
@@ -138,9 +138,7 @@ CI runs lint, typecheck, tests and a production build on every pull request.
 
 ## ✦ Deployment
 
-TAMU runs as a Cloudflare Worker with static assets.
-
-Pages are rendered at the edge, assets are served from the same deployment, and `tamu.one` is the production domain.
+TAMU runs as a Cloudflare Worker with static assets: pages are rendered at the edge and the assets are served from the same deployment. Configuration lives in `wrangler.jsonc`.
 
 ```sh
 bun run build    # Build Worker + client assets
@@ -148,19 +146,11 @@ bun run cf:dev   # Run the built Worker locally in workerd
 bun run deploy   # Build and publish with Wrangler
 ```
 
-`wrangler.jsonc` defines the Worker, entry point and assets directory. No extra deployment flags or repository secrets are needed for the standard deployment.
-
-The live site publishes from `main` through Cloudflare Workers Builds. Forks can deploy into their own Cloudflare accounts and connect their own domains.
+Deploying needs a Cloudflare account of your own — `bun run deploy` publishes the Worker and its assets to whichever account Wrangler is authenticated against, so a fork can be deployed and given its own domain.
 
 ### Visitor analytics
 
-Visits are counted by Cloudflare Web Analytics, read from the same Worker deployment. It answers the questions the project actually needs: how many people came, which pages they read, which sites sent them and which country they connected from. It is cookieless, sets nothing on the reader's device and reports aggregate numbers rather than people.
-
-1. In the Cloudflare dashboard open **Analytics & Logs → Web Analytics**, add the site (`tamu.one` or the `workers.dev` hostname) and copy its beacon token.
-2. Add the token to the build as `VITE_CF_ANALYTICS_TOKEN` — in Workers Builds under **Settings → Build variables**, or in a local `.env` file.
-3. Rebuild or redeploy. The token is public: it identifies the site, not a person.
-
-Without the variable the beacon script is never added and the site collects nothing. Reports appear in Web Analytics a few minutes after the first visits; the same page shows top pages, referrers, countries, browsers and Core Web Vitals.
+Visits are counted with Cloudflare Web Analytics. The value for `VITE_CF_ANALYTICS_TOKEN` (see [`.env.example`](.env.example)) is the beacon token of your own Web Analytics property — it identifies the site, not a person, so it is safe to keep in a build variable. It is cookieless, sets nothing on the reader's device and reports aggregate numbers rather than people. Without the variable the beacon script is never added and the site collects nothing.
 
 ---
 
