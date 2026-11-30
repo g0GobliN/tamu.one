@@ -16,8 +16,8 @@
   "observability": {
     "enabled": true,
   },
-  // Once tamu.one is active in Cloudflare (nameservers pointed at the zone),
-  // `wrangler deploy` can attach the domain itself instead of the dashboard:
+  // To serve the site from its own domain instead of the workers.dev address,
+  // attach the hostnames to the Worker — either here or in the dashboard:
   //
   // "routes": [
   //   { "pattern": "tamu.one", "custom_domain": true },
