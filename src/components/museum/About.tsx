@@ -45,6 +45,9 @@ export function About() {
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
+        <a className="about-more" href={contact.buildNotesUrl} target="_blank" rel="noreferrer">
+          {ui.about.buildNotesLink} <ArrowUpRight size={16} />
+        </a>
         <div className="about-signature">
           <p className="about-signature-name">{ui.about.founderName}</p>
           <p className="about-signature-role">{ui.about.founderRole}</p>
