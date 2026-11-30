@@ -150,7 +150,7 @@ Deploying needs a Cloudflare account of your own — `bun run deploy` publishes 
 
 ### Visitor analytics
 
-Visits are counted with Cloudflare Web Analytics, configured at build time through `VITE_CF_ANALYTICS_TOKEN` (see [`.env.example`](.env.example)). It is cookieless, sets nothing on the reader's device and reports aggregate numbers rather than people. Without the variable the beacon script is never added and the site collects nothing.
+Visits are counted with Cloudflare Web Analytics. The value for `VITE_CF_ANALYTICS_TOKEN` (see [`.env.example`](.env.example)) is the beacon token of your own Web Analytics property — it identifies the site, not a person, so it is safe to keep in a build variable. It is cookieless, sets nothing on the reader's device and reports aggregate numbers rather than people. Without the variable the beacon script is never added and the site collects nothing.
 
 ---
 
