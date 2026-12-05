@@ -305,6 +305,11 @@ export const en = {
     terms: "Full terms",
     foot: "Most of these files come from Wikimedia Commons, where the original description pages hold the full licence deed and revision history. Spot a missing or wrong credit?",
     footCta: "Tell us",
+    recordingsTitle: "Recordings",
+    recordingsLede:
+      "The audio and video played in the library, each with its performers, place, rights holder and licence.",
+    recordingsNote:
+      "These are externally produced recordings, credited in full and used non-commercially. They play from this site rather than a third-party player, so pressing play loads no tracker. If you hold rights to a recording and want it changed or removed, write to us.",
   },
   media: {
     listen: "Listen",
