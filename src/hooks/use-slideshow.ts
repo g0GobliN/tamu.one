@@ -4,8 +4,9 @@ import { useEffect, useState } from "react";
  * Steps through a list on a fixed interval, one item at a time.
  *
  * The cycle never starts for a reader who has asked their system for reduced
- * motion, and the reader can pause it, so a moving hero stays a choice rather
- * than something the page does to them.
+ * motion, so a moving hero stays something the page respects rather than
+ * something it does to them. There are no controls: the pictures change on
+ * their own.
  */
 export function useSlideshow(length: number, intervalMs: number) {
   const [index, setIndex] = useState(0);

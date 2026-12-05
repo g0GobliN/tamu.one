@@ -407,58 +407,6 @@ img {
   gap: 0.4rem;
   align-items: center;
 }
-.hero-dots {
-  position: absolute;
-  bottom: 3.6rem;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  z-index: 2;
-}
-.hero-dots button {
-  width: 0.5rem;
-  height: 0.5rem;
-  padding: 0;
-  border: 1px solid color-mix(in oklab, var(--ink-foreground) 60%, transparent);
-  border-radius: 999px;
-  background: transparent;
-  cursor: pointer;
-  transition:
-    width 0.3s ease,
-    background 0.3s ease,
-    border-color 0.3s ease;
-}
-.hero-dots button:hover,
-.hero-dots button:focus-visible {
-  border-color: var(--accent);
-}
-.hero-dots button.is-active {
-  width: 1.5rem;
-  background: var(--accent);
-  border-color: var(--accent);
-}
-.hero-dots .hero-pause {
-  display: flex;
-  align-items: center;
-  width: auto;
-  height: auto;
-  margin-left: 0.35rem;
-  padding: 0.25rem;
-  border: 0;
-  color: var(--ink-foreground);
-  opacity: 0.75;
-}
-.hero-dots .hero-pause:hover,
-.hero-dots .hero-pause:focus-visible {
-  opacity: 1;
-}
-@media (max-width: 767px) {
-  .hero-dots {
-    bottom: 1.4rem;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   .hero-photo {
     transition: none;

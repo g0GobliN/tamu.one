@@ -1,14 +1,10 @@
-import type { MediaId } from "@/data/media";
+import { media, type MediaId } from "@/data/media";
 
-/** The photographs that drift behind the opening words, in their curated order. */
-export const heroPhotoIds = [
-  "mountains",
-  "paddy",
-  "festival",
-  "ghatu",
-  "dawn",
-  "stoneVillage",
-] as const satisfies readonly MediaId[];
+/**
+ * Every photograph in the archive drifts behind the opening words, so the hero
+ * is a window on the whole collection rather than the same six pictures.
+ */
+export const heroPhotoIds: readonly MediaId[] = media.map((item) => item.id);
 
 export type HeroPhotoId = (typeof heroPhotoIds)[number];
 

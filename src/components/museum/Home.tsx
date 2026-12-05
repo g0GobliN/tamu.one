@@ -1,14 +1,4 @@
-import {
-  ArrowRight,
-  ArrowDown,
-  Compass,
-  BookOpen,
-  Mic,
-  Globe2,
-  ArrowUpRight,
-  Pause,
-  Play,
-} from "lucide-react";
+import { ArrowRight, ArrowDown, Compass, BookOpen, Mic, Globe2, ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
 import { Button } from "@/components/ui/button";
 import { getMedia } from "@/data/media";
@@ -24,10 +14,22 @@ import { AppLink } from "./AppLink";
 export function Home({ heroOrder }: { heroOrder?: readonly HeroPhotoId[] }) {
   const ui = useUi();
   const locale = useLocale();
-  // The route loader shuffles this list on every visit; the curated order is the fallback.
+  // Every photograph in the archive, in an order the route loader shuffles on
+  // each visit, so a reader meets a different run of pictures every time.
   const heroPhotos = (heroOrder ?? heroPhotoIds).map((id) => localizeMedia(getMedia(id), locale));
   const slideshow = useSlideshow(heroPhotos.length, 6500);
-  const heroPhoto = heroPhotos[slideshow.index] ?? heroPhotos[0]!;
+  const total = heroPhotos.length;
+  const activeIndex = total > 0 ? slideshow.index % total : 0;
+  const heroPhoto = heroPhotos[activeIndex] ?? heroPhotos[0]!;
+  // Only three photographs are in the document at a time — the one on screen,
+  // the next one, and the previous one, which stays mounted so the change can
+  // fade across it. A window this small keeps the browser from fetching the
+  // whole archive on the first visit.
+  const shownIndexes = [
+    activeIndex,
+    (activeIndex + 1) % total,
+    (activeIndex - 1 + total) % total,
+  ].filter((index, position, all) => all.indexOf(index) === position);
 
   const collections = [
     {
@@ -73,18 +75,22 @@ export function Home({ heroOrder }: { heroOrder?: readonly HeroPhotoId[] }) {
     <main>
       <section className="home-hero">
         <div className="hero-media">
-          {heroPhotos.map((photo, index) => (
-            <img
-              key={photo.id}
-              className={`hero-photo ${index === slideshow.index ? "is-active" : ""}`}
-              src={photo.url}
-              alt={index === slideshow.index ? photo.title : ""}
-              width={1920}
-              height={1280}
-              loading={index < 2 ? "eager" : "lazy"}
-              fetchPriority={index === 0 ? "high" : "low"}
-            />
-          ))}
+          {shownIndexes.map((index) => {
+            const photo = heroPhotos[index] ?? heroPhotos[0]!;
+            const active = index === activeIndex;
+            return (
+              <img
+                key={photo.id}
+                className={`hero-photo ${active ? "is-active" : ""}`}
+                src={photo.url}
+                alt={active ? photo.title : ""}
+                width={1920}
+                height={1280}
+                loading={active ? "eager" : "lazy"}
+                fetchPriority={active ? "high" : "low"}
+              />
+            );
+          })}
         </div>
         <div className="hero-shade" />
         <motion.div
@@ -122,26 +128,6 @@ export function Home({ heroOrder }: { heroOrder?: readonly HeroPhotoId[] }) {
             </Button>
           </div>
         </motion.div>
-        <div className="hero-dots" role="group" aria-label={ui.home.galleryLabel}>
-          {heroPhotos.map((photo, index) => (
-            <button
-              key={photo.id}
-              type="button"
-              className={index === slideshow.index ? "is-active" : ""}
-              aria-label={`${ui.home.showPhoto} ${index + 1}: ${photo.title}`}
-              aria-current={index === slideshow.index ? "true" : undefined}
-              onClick={() => slideshow.go(index)}
-            />
-          ))}
-          <button
-            type="button"
-            className="hero-pause"
-            aria-label={slideshow.playing ? ui.home.pausePhotos : ui.home.playPhotos}
-            onClick={slideshow.toggle}
-          >
-            {slideshow.playing ? <Pause size={13} /> : <Play size={13} />}
-          </button>
-        </div>
         <div className="hero-foot">
           <span>{ui.home.region}</span>
           <a href="#collections" aria-label={ui.home.exploreAria}>
