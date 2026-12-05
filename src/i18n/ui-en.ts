@@ -306,6 +306,18 @@ export const en = {
     foot: "Most of these files come from Wikimedia Commons, where the original description pages hold the full licence deed and revision history. Spot a missing or wrong credit?",
     footCta: "Tell us",
   },
+  media: {
+    listen: "Listen",
+    watch: "Watch",
+    source: "Source record",
+    playAudio: "Play the song",
+    playVideo: "Play the video",
+    stop: "Stop",
+    openAudio: "Open the audio file",
+    openVideo: "Open the video file",
+    silentLead:
+      "The first few seconds of this source recording are silent; playback begins just after them.",
+  },
   oral: {
     eyebrow: "ORAL HISTORY",
     title: "Stories from our elders",

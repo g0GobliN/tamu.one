@@ -109,6 +109,33 @@ The glossary page links each entry to that passage, so the definitions never
 drift from the chapters that carry their sources. A test fails if an entry
 points at a missing article or section.
 
+## Audio and video
+
+Recordings live in `public/media/` and are catalogued in `content/media.json`. To play
+one between two paragraphs of an article, put a marker on a line of its own:
+
+```markdown
+[[media:charitra-tamu-song]]
+```
+
+Each entry keeps `id`, `kind` (`audio` or `video`), `src`, `duration`, both languages
+(`titleEn`/`titleNe`, `summaryEn`/`summaryNe`, `noteEn`/`noteNe`), and the credit line:
+`performer`, `place`, `date`, `rightsHolder`, `licence`, `licenceUrl`, `sourceUrl` and
+`sourceLabel`. A video also needs a `poster` image. A recording whose file opens with
+silence can set `startAtSeconds`, and playback then begins at that offset the first time
+the reader presses play; the duration and scrubber still come from the file. Recordings
+play from this site with the browser's own player — there is no third-party embed and no
+tracker. Each one has a play/stop button and a direct link to the file, so it can still be
+heard if a browser mishandles the inline player. The button and the player are plain
+server-rendered markup driven by `src/lib/media-controls.js`, which is inlined into the
+page head: the first click plays, even before the site's own JavaScript has loaded, and
+React does not re-render either element (reapplying a media element's attributes reloads
+the file and silences playback).
+
+The notes carry the honest limits of the clip: where it was recorded, what kind of
+performance it is, and what it is not. A marker pointing at an id that does not exist
+renders nothing, and a test fails if a marker is unresolved or a file is missing.
+
 ## Taking the content elsewhere
 
 The Markdown files are complete documents: each contains the article in English

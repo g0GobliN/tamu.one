@@ -12,6 +12,9 @@
     "binding": "ASSETS",
     "html_handling": "none",
     "not_found_handling": "none",
+    // The asset layer ignores Range headers, which stops Safari from playing the inline
+    // recordings. Route media through the Worker (src/server.ts) so it can answer 206.
+    "run_worker_first": ["/media/*"],
   },
   "observability": {
     "enabled": true,

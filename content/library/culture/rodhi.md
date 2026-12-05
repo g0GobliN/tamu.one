@@ -90,6 +90,8 @@ The guide also describes visits between groups in neighbouring villages, sometim
 
 Singing and joking created relationships across settlements as well as within a home group, which is why Rodhi should not be reduced to a stage show or one style of duet. The exchanges between groups were the mechanism by which young people from different villages knew each other at all — and in a society where marriage moves a woman to another village, that knowledge had consequences beyond a night's amusement.
 
+[[media:madal-jhyaure-sali-bhena-jau]]
+
 Its social setting could involve age peers, hosts, visitors and work companions together, so the group was not a closed circle of friends. It was closer to an institution with a membership that changed, visitors who had to be received, and a calendar of occasions. A reader who imagines a village disco has the noise right and the structure wrong.
 
 And the structure included work, which is where the modern division between leisure and labour breaks down.
@@ -103,6 +105,8 @@ The visiting also had an economic edge, since a village that received visitors f
 मार्गदर्शिकाले छिमेकी गाउँका समूहबीचको भेटघाट पनि वर्णन गर्छ, कहिलेकाहीँ रातमा लामो हिँडाइ र बिहानको कामअघि फर्कने सर्तसहित। त्यो विवरणमा रोकिनु जरुरी छ, किनकि यसले मापन तोक्छ: रोधी बाटोको छेउको साँझको मनोरञ्जन होइन, तर अन्धकारमा घण्टौँ हिँडाइ माग्न सक्ने र बिहानको कामका लागि सबैलाई घर पुर्‍याउन सक्ने सञ्जाल थियो।
 
 गीत र ठट्टाले एउटै घरको समूहभित्रजत्तिकै बस्तीबीच पनि सम्बन्ध बनाउँथे, त्यसैले रोधीलाई मञ्चको कार्यक्रम वा एउटै किसिमको जुहारीमा खुम्च्याउनु हुँदैन। समूहबीचको आदानप्रदान नै त्यो कुरा थियो जसले फरक गाउँका युवाले एकअर्कालाई चिन्थे — र जहाँ विवाहले महिलालाई अर्को गाउँमा सार्छ, त्यहाँ त्यो चिनाइको परिणाम रातको रमाइलोभन्दा बढी हुन्थ्यो।
+
+[[media:madal-jhyaure-sali-bhena-jau]]
 
 यसको सामाजिक परिवेशमा समउमेरका साथी, आयोजक, पाहुना र कामका सहयोगी सँगै हुन्थे, त्यसैले समूह साथीहरूको बन्द घेरा थिएन। यो सदस्यता फेरिने, पाहुना स्वागत गर्नुपर्ने र अवसरको पात्रो भएको संस्थाजस्तो थियो। गाउँको डिस्को कल्पना गर्नेले हल्ला ठीक पाउँछ, ढाँचा गलत।
 

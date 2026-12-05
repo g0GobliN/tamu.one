@@ -23,8 +23,11 @@ import { bookParts, bookPlace, bookSlugs } from "@/data/book";
 import { localizeMedia } from "@/i18n/media-ne";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
+import { MediaFigure } from "./MediaFigure";
 
 const BOLD_ITALIC = /(\*\*[^*]+\*\*|_[^_]+_)/g;
+/** A block of its own that asks for one recording, e.g. `[[media:charitra-tamu-song]]`. */
+const MEDIA_MARKER = /^\[\[media:([a-z0-9-]+)\]\]$/;
 
 function escapeRegExp(value: string) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -92,15 +95,17 @@ function SectionText({
     .filter(Boolean);
   return (
     <>
-      {blocks.map((block, i) => (
-        <p key={`${sectionKey}-${i}`}>{inline(block, `${sectionKey}-${i}`, query)}</p>
-      ))}
+      {blocks.map((block, i) => {
+        const marker = MEDIA_MARKER.exec(block);
+        if (marker?.[1]) return <MediaFigure key={`${sectionKey}-media-${i}`} id={marker[1]} />;
+        return <p key={`${sectionKey}-${i}`}>{inline(block, `${sectionKey}-${i}`, query)}</p>;
+      })}
     </>
   );
 }
 
 function plainText(text: string) {
-  return text.replace(/\*\*|_/g, "");
+  return text.replace(/\[\[media:[^\]]+\]\]/g, "").replace(/\*\*|_/g, "");
 }
 
 /** A short passage around the first match, so a result shows why it matched. */
@@ -114,7 +119,15 @@ function snippetFor(text: string, query: string) {
 }
 
 function wordCount(sections: { text: string }[]) {
-  return sections.reduce((total, s) => total + s.text.split(/\s+/).filter(Boolean).length, 0);
+  return sections.reduce(
+    (total, s) =>
+      total +
+      s.text
+        .replace(/\[\[media:[^\]]+\]\]/g, "")
+        .split(/\s+/)
+        .filter(Boolean).length,
+    0,
+  );
 }
 
 export function ArticlePage({ slug }: { slug: string }) {

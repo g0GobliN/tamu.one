@@ -1627,6 +1627,114 @@ section {
   line-height: 1.7;
   max-width: 60rem;
 }
+/* inline recordings inside a chapter */
+.media-figure {
+  margin: 2.2rem 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  overflow: hidden;
+}
+.media-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  padding: 0.85rem 1.15rem;
+  border-bottom: 1px solid var(--border);
+}
+.media-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.media-toggle:hover {
+  filter: brightness(1.08);
+}
+.media-toggle:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.media-file-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+}
+.media-silent-note {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--muted-foreground);
+  line-height: 1.55;
+}
+.media-frame {
+  background: #000;
+}
+.media-frame audio {
+  display: block;
+  width: 100%;
+  padding: 0.9rem 1rem;
+  background: var(--muted);
+}
+.media-frame video {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  background: #000;
+}
+.media-figure figcaption {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem 1.15rem 1.15rem;
+}
+.media-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+.media-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.media-summary {
+  line-height: 1.7;
+}
+.media-credit {
+  font-size: 0.82rem;
+  color: var(--muted-foreground);
+  line-height: 1.55;
+}
+.media-note {
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+  border-left: 2px solid var(--border);
+  padding-left: 0.75rem;
+}
+.media-source {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+.media-figure a {
+  color: var(--primary);
+}
+.media-figure a:hover {
+  text-decoration: underline;
+}
 
 @media (max-width: 900px) {
   .contribute-page {

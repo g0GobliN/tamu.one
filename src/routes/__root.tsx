@@ -15,6 +15,7 @@ import { Footer } from "@/components/museum/Footer";
 import { AppLink } from "@/components/museum/AppLink";
 import { localeFromPath, stripLocale, useUi } from "@/i18n";
 import { analyticsHeadScripts } from "@/lib/analytics";
+import mediaControlsScript from "@/lib/media-controls.js?raw";
 import appCss from "../styles.css?url";
 
 function NotFoundComponent() {
@@ -178,6 +179,9 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang={lang}>
       <head>
+        {/* Inlined rather than fetched: an inline recording's play button has to
+            work on the very first click, before any script could be downloaded. */}
+        <script dangerouslySetInnerHTML={{ __html: mediaControlsScript }} />
         <HeadContent />
       </head>
       <body>

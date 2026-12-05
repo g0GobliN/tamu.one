@@ -10,5 +10,9 @@ not cover the editorial content or the photographs:
   Creative Commons licences recorded in src/data/media.ts (CC BY 2.0, CC BY-SA 2.0, CC BY-SA 3.0,
   CC BY-SA 4.0). Attribution and share-alike terms apply. Each entry keeps the creator, licence,
   licence URL and original Wikimedia Commons file name.
+- Audio and video in public/media are externally produced recordings, used non-commercially under
+  the CC BY-NC-SA terms published with Music and Dances from Central Nepal: The Works of Subi Shah
+  (Open Book Publishers). Each entry in content/media.json records its performers, place, rights
+  holder, licence and source record. They are not covered by the Apache License 2.0.
 - Article text in src/data is editorial content of the project. Quotes, translations and excerpts
   remain the property of their original authors and are cited in the article sources.
