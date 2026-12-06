@@ -21,7 +21,7 @@ export function Glossary() {
     : all;
 
   return (
-    <main className="library-page">
+    <main id="main-content" tabIndex={-1} className="library-page">
       <section className="page-heading">
         <span className="eyebrow">{ui.glossary.eyebrow}</span>
         <h1>{ui.glossary.title}</h1>
@@ -57,7 +57,7 @@ export function Glossary() {
         {entries.length ? (
           <dl className="glossary-list">
             {entries.map((entry) => (
-              <div className="glossary-entry" key={entry.id}>
+              <div className="glossary-entry" key={entry.id} id={entry.id}>
                 <dt>
                   <span className="glossary-term">{entry.term}</span>
                   <span className="glossary-alt">

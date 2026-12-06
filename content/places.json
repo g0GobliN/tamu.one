@@ -1,0 +1,75 @@
+[
+  {
+    "id": "ghandruk",
+    "nameEn": "Ghandruk",
+    "nameNe": "घान्द्रुक",
+    "regionEn": "Kaski, Gandaki",
+    "regionNe": "कास्की, गण्डकी",
+    "article": "ghandruk",
+    "image": "village",
+    "slugs": [
+      "ghandruk",
+      "terraces-and-crops",
+      "stone-houses",
+      "annapurna-conservation",
+      "ghale-forts",
+      "land-and-inheritance"
+    ]
+  },
+  {
+    "id": "sikles",
+    "nameEn": "Sikles",
+    "nameNe": "सिक्लेस",
+    "regionEn": "Kaski, Gandaki",
+    "regionNe": "कास्की, गण्डकी",
+    "article": "sikles",
+    "image": "sikles",
+    "slugs": [
+      "sikles",
+      "sikles-initiation",
+      "tamu-kyi-in-schools",
+      "seasonal-herding",
+      "communal-labour"
+    ]
+  },
+  {
+    "id": "manang",
+    "nameEn": "Manang",
+    "nameNe": "मनाङ",
+    "regionEn": "Manang, Gandaki",
+    "regionNe": "मनाङ, गण्डकी",
+    "article": "manang",
+    "image": "manang",
+    "slugs": ["manang", "kyirong-and-the-north", "salt-and-wool", "seasonal-herding"]
+  },
+  {
+    "id": "lamjung",
+    "nameEn": "Lamjung",
+    "nameNe": "लमजुङ",
+    "regionEn": "Lamjung, Gandaki",
+    "regionNe": "लमजुङ, गण्डकी",
+    "article": "lamjung",
+    "image": "gurungKid",
+    "slugs": ["lamjung", "hill-kingdoms", "gurkha-history", "land-and-inheritance"]
+  },
+  {
+    "id": "kohla",
+    "nameEn": "Kohla",
+    "nameNe": "कोह्ला",
+    "regionEn": "Kaski–Lamjung highlands",
+    "regionNe": "कास्की–लमजुङ उच्च पहाड",
+    "article": "khola-sothar",
+    "image": "siklesStream",
+    "slugs": ["khola-sothar", "migrations", "ghale-kings", "before-the-hills"]
+  },
+  {
+    "id": "dhorpatan",
+    "nameEn": "Dhorpatan",
+    "nameNe": "ढोरपाटन",
+    "regionEn": "Baglung, Rukum and Myagdi",
+    "regionNe": "बागलुङ, रुकुम र म्याग्दी",
+    "article": "dhorpatan-herding",
+    "image": "sheepDhorpatan",
+    "slugs": ["dhorpatan-herding", "seasonal-herding", "herding-and-trade"]
+  }
+]

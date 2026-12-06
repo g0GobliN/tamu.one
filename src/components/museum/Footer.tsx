@@ -9,6 +9,8 @@ export function Footer() {
     { to: "/journey", label: ui.footer.journey },
     { to: "/timeline", label: ui.footer.timeline },
     { to: "/library", label: ui.footer.library },
+    { to: "/recently-reviewed", label: ui.footer.recentlyReviewed },
+    { to: "/places", label: ui.footer.places },
     { to: "/glossary", label: ui.footer.glossary },
     { to: "/archive", label: ui.footer.archive },
   ] as const;
@@ -19,6 +21,7 @@ export function Footer() {
     { to: "/contribute", label: ui.footer.contribute },
     { to: "/sources", label: ui.footer.sources },
     { to: "/credits", label: ui.footer.credits },
+    { to: "/census", label: ui.footer.population },
   ] as const;
 
   return (
@@ -78,6 +81,7 @@ export function Footer() {
           <AppLink to="/terms">{ui.footer.terms}</AppLink>
           <AppLink to="/help">{ui.footer.help}</AppLink>
           <AppLink to="/oral-history">{ui.footer.oralHistories}</AppLink>
+          <AppLink to="/reading-list">{ui.footer.readingList}</AppLink>
         </div>
       </div>
     </footer>
