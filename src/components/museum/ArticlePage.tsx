@@ -7,23 +7,28 @@ import {
   Clock,
   Link2,
   Printer,
+  Quote,
   Search,
   X,
 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { getArticleBySlug, getArticles } from "@/i18n/content";
+import { getGlossary, type LocalizedGlossaryEntry } from "@/lib/glossary";
 import { useLocale, useUi } from "@/i18n";
 import { contact } from "@/data/contact";
 import { sources } from "@/data/heritage";
 import { getMedia } from "@/data/media";
 import { pathFor } from "@/i18n/locales";
 import { absoluteUrl } from "@/lib/seo";
+import { buildCitation } from "@/lib/citation";
 import { bookParts, bookPlace, bookSlugs } from "@/data/book";
 import { localizeMedia } from "@/i18n/media-ne";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
 import { MediaFigure } from "./MediaFigure";
+import { ReadingSize } from "./ReadingSize";
+import { SaveChapter } from "./SaveChapter";
 
 const BOLD_ITALIC = /(\*\*[^*]+\*\*|_[^_]+_)/g;
 /** A block of its own that asks for one recording, e.g. `[[media:charitra-tamu-song]]`. */
@@ -51,7 +56,46 @@ function Highlighted({ text, query }: { text: string; query: string }) {
 }
 
 /** Renders the light inline Markdown used in the library: **bold** and _italic_. */
-function inline(text: string, keyPrefix: string, query: string) {
+interface TermGroup {
+  pattern: RegExp;
+  lookup: Map<string, string>;
+  used: Set<string>;
+}
+
+/** One term pattern per section, longest first so "Tamu Kyi" wins over "Tamu". */
+function termPattern(terms: LocalizedGlossaryEntry[]) {
+  const source = [...terms]
+    .sort((a, b) => b.term.length - a.term.length)
+    .map((entry) => escapeRegExp(entry.term))
+    .join("|");
+  return new RegExp(`(?<![\\p{L}\\p{M}])(${source})(?![\\p{L}\\p{M}])`, "giu");
+}
+
+/**
+ * Plain prose with the first mention of a glossary term linked to its entry.
+ * Each term is linked once per chapter, so the page reads as prose rather than
+ * as a dictionary entry with sentences threaded through it.
+ */
+function withTermLinks(text: string, group: TermGroup | undefined, query: string) {
+  if (!group) return <Highlighted text={text} query={query} />;
+  return (
+    <>
+      {text.split(group.pattern).map((part, index) => {
+        if (index % 2 === 0) return <Highlighted key={index} text={part} query={query} />;
+        const id = group.lookup.get(part.toLocaleLowerCase());
+        if (!id || group.used.has(id)) return <span key={index}>{part}</span>;
+        group.used.add(id);
+        return (
+          <AppLink key={index} to="/glossary" hash={id} className="term-link">
+            {part}
+          </AppLink>
+        );
+      })}
+    </>
+  );
+}
+
+function inline(text: string, keyPrefix: string, query: string, group?: TermGroup) {
   return text
     .split(BOLD_ITALIC)
     .filter(Boolean)
@@ -71,11 +115,7 @@ function inline(text: string, keyPrefix: string, query: string) {
           </em>
         );
       }
-      return (
-        <span key={key}>
-          <Highlighted text={part} query={query} />
-        </span>
-      );
+      return <span key={key}>{withTermLinks(part, group, query)}</span>;
     });
 }
 
@@ -84,10 +124,12 @@ function SectionText({
   text,
   sectionKey,
   query,
+  termGroup,
 }: {
   text: string;
   sectionKey: string;
   query: string;
+  termGroup?: TermGroup | undefined;
 }) {
   const blocks = text
     .split(/\n\s*\n/)
@@ -98,7 +140,9 @@ function SectionText({
       {blocks.map((block, i) => {
         const marker = MEDIA_MARKER.exec(block);
         if (marker?.[1]) return <MediaFigure key={`${sectionKey}-media-${i}`} id={marker[1]} />;
-        return <p key={`${sectionKey}-${i}`}>{inline(block, `${sectionKey}-${i}`, query)}</p>;
+        return (
+          <p key={`${sectionKey}-${i}`}>{inline(block, `${sectionKey}-${i}`, query, termGroup)}</p>
+        );
       })}
     </>
   );
@@ -138,12 +182,16 @@ export function ArticlePage({ slug }: { slug: string }) {
   const [query, setQuery] = useState("");
   const [progress, setProgress] = useState(0);
   const [pickerOpen, setPickerOpen] = useState(false);
+  const [citeOpen, setCiteOpen] = useState(false);
+  const [citeCopied, setCiteCopied] = useState(false);
   const pickerRef = useRef<HTMLDivElement>(null);
   const pickerButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     setQuery("");
     setPickerOpen(false);
+    setCiteOpen(false);
+    setCiteCopied(false);
   }, [slug]);
 
   // The chapter list closes the way a menu should: outside click, or Escape back to its button.
@@ -164,6 +212,16 @@ export function ArticlePage({ slug }: { slug: string }) {
       document.removeEventListener("keydown", closeOnEscape);
     };
   }, [pickerOpen]);
+
+  // The citation panel closes on Escape, the same way the chapter menu does.
+  useEffect(() => {
+    if (!citeOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setCiteOpen(false);
+    };
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [citeOpen]);
 
   useEffect(() => {
     const onScroll = () => {
@@ -186,6 +244,30 @@ export function ArticlePage({ slug }: { slug: string }) {
         : [],
     );
   }, [a, needle]);
+
+  // Each glossary term is linked in the first section that uses it, and not in
+  // the chapter that defines it.
+  const glossaryBySection = useMemo<LocalizedGlossaryEntry[][]>(() => {
+    if (!a) return [];
+    const entries = getGlossary(locale).filter((entry) => entry.article !== a.slug);
+    const claimed = new Set<string>();
+    return a.sections.map((section) => {
+      const text = section.text.toLocaleLowerCase(locale);
+      const present = entries.filter(
+        (entry) => !claimed.has(entry.id) && text.includes(entry.term.toLocaleLowerCase(locale)),
+      );
+      present.forEach((entry) => claimed.add(entry.id));
+      return present;
+    });
+  }, [a, locale]);
+
+  const chapterTerms = useMemo(
+    () =>
+      glossaryBySection
+        .flat()
+        .filter((entry, index, all) => all.findIndex((other) => other.id === entry.id) === index),
+    [glossaryBySection],
+  );
 
   if (!a) return null;
 
@@ -212,8 +294,26 @@ export function ArticlePage({ slug }: { slug: string }) {
     `${a.title}\n${absoluteUrl(pathFor(locale, `/library/${a.slug}`))}\n\n`,
   )}`;
 
+  const citation = buildCitation({
+    title: a.title,
+    url: absoluteUrl(pathFor(locale, `/library/${a.slug}`)),
+    reviewed: a.reviewed,
+    locale,
+    archive: ui.article.citeArchive,
+    accessedLabel: ui.article.citeAccessed,
+  });
+
+  const copyCitation = async () => {
+    try {
+      await navigator.clipboard.writeText(citation);
+      setCiteCopied(true);
+    } catch {
+      setCiteCopied(false);
+    }
+  };
+
   return (
-    <main className="article-page">
+    <main id="main-content" tabIndex={-1} className="article-page">
       <div className="reading-progress" aria-hidden="true" style={{ width: `${progress}%` }} />
       <article className="reading">
         <header className="reading-heading">
@@ -307,8 +407,40 @@ export function ArticlePage({ slug }: { slug: string }) {
             <Button variant="ghost" size="sm" onClick={() => window.print()}>
               <Printer size={14} /> {ui.article.print}
             </Button>
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setCiteOpen((open) => !open)}
+              aria-expanded={citeOpen}
+              aria-controls="cite-panel"
+            >
+              <Quote size={14} /> {ui.article.cite}
+            </Button>
+            <ReadingSize />
+            <SaveChapter slug={a.slug} />
           </div>
         </header>
+
+        {citeOpen && (
+          <div
+            className="cite-panel"
+            id="cite-panel"
+            role="region"
+            aria-label={ui.article.citeTitle}
+          >
+            <span className="eyebrow">{ui.article.citeTitle}</span>
+            <p>{citation}</p>
+            <div className="cite-actions">
+              <Button size="sm" onClick={copyCitation}>
+                {citeCopied ? <Check size={14} /> : <Quote size={14} />}
+                {citeCopied ? ui.article.citeCopied : ui.article.citeCopy}
+              </Button>
+              <Button size="sm" variant="ghost" onClick={() => setCiteOpen(false)}>
+                {ui.article.citeClose}
+              </Button>
+            </div>
+          </div>
+        )}
 
         {photo && (
           <figure className="article-cover">
@@ -387,15 +519,32 @@ export function ArticlePage({ slug }: { slug: string }) {
               {ui.article.englishOnly} <a href={`/library/${a.slug}`}>{ui.article.seeEnglish}</a>
             </p>
           )}
-          {a.sections.map((s, i) => (
-            <section id={`section-${i}`} key={s.title} className="reading-chapter">
-              <span className="chapter-index" aria-hidden="true">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h2>{s.title}</h2>
-              <SectionText text={s.text} sectionKey={`${i}-${s.title}`} query={needle} />
-            </section>
-          ))}
+          {a.sections.map((s, i) => {
+            const terms = glossaryBySection[i] ?? [];
+            const group = terms.length
+              ? {
+                  pattern: termPattern(terms),
+                  lookup: new Map(
+                    terms.map((entry) => [entry.term.toLocaleLowerCase(locale), entry.id]),
+                  ),
+                  used: new Set<string>(),
+                }
+              : undefined;
+            return (
+              <section id={`section-${i}`} key={s.title} className="reading-chapter">
+                <span className="chapter-index" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h2>{s.title}</h2>
+                <SectionText
+                  text={s.text}
+                  sectionKey={`${i}-${s.title}`}
+                  query={needle}
+                  termGroup={needle ? undefined : group}
+                />
+              </section>
+            );
+          })}
         </div>
 
         {place && !next && (
@@ -456,6 +605,21 @@ export function ArticlePage({ slug }: { slug: string }) {
               </a>
             </footer>
           </section>
+
+          {chapterTerms.length > 0 && (
+            <section className="chapter-terms" aria-labelledby="chapter-terms-title">
+              <h2 id="chapter-terms-title">{ui.article.termsTitle}</h2>
+              <ul>
+                {chapterTerms.map((entry) => (
+                  <li key={entry.id}>
+                    <AppLink to="/glossary" hash={entry.id}>
+                      {entry.term}
+                    </AppLink>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
         </div>
       </article>
 
