@@ -3603,6 +3603,642 @@ html[lang="ne"] .collection-number {
   margin-top: 1.25rem;
 }
 
+/* ---------- Skip link ---------- */
+/* Hidden until focused, then the first Tab offers a way past the navigation. */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 80;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--background);
+  color: var(--foreground);
+  font-size: 0.9rem;
+  transform: translateY(-200%);
+  transition: transform 0.15s ease;
+}
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ---------- Quick search palette ---------- */
+.palette-trigger {
+  gap: 0.45rem;
+  padding-inline: 0.5rem;
+  width: auto;
+}
+.palette-key {
+  display: none;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--muted-foreground);
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+  padding: 0.05rem 0.35rem;
+}
+@media (min-width: 900px) {
+  .palette-key {
+    display: inline-block;
+  }
+}
+.palette-dialog {
+  top: 14%;
+  translate: -50% 0;
+  display: block;
+  width: min(40rem, calc(100vw - 2rem));
+  max-width: none;
+  padding: 0;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 4px);
+  background: var(--background);
+  box-shadow: 0 30px 70px color-mix(in oklab, var(--foreground) 22%, transparent);
+}
+.palette-search {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--border);
+}
+.palette-search > svg {
+  flex: none;
+  color: var(--muted-foreground);
+}
+.palette-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.2rem 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--foreground);
+  font-size: 1.05rem;
+}
+.palette-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted-foreground);
+  cursor: pointer;
+}
+.palette-clear:hover {
+  color: var(--foreground);
+  background: var(--muted);
+}
+.palette-results {
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem;
+  max-height: min(60vh, 26rem);
+  overflow-y: auto;
+}
+.palette-result {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  border: 0;
+  padding: 0.65rem 0.8rem;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.palette-result.active {
+  background: var(--muted);
+}
+.palette-result-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  line-height: 1.3;
+}
+.palette-result-meta {
+  display: block;
+  margin-top: 0.15rem;
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  color: var(--muted-foreground);
+}
+.palette-result-match {
+  flex: none;
+  max-width: 11rem;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--primary);
+  text-align: right;
+}
+.palette-empty {
+  padding: 1.8rem 1.2rem;
+  color: var(--muted-foreground);
+  line-height: 1.7;
+}
+.palette-empty strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--foreground);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.palette-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1.2rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--muted-foreground);
+}
+.palette-foot a {
+  color: var(--primary);
+}
+.palette-foot a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Citation panel ---------- */
+.cite-panel {
+  max-width: 42rem;
+  margin-top: 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.cite-panel p {
+  margin: 0.4rem 0 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.cite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* ---------- Reading size ---------- */
+.reading-size {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+.reading-size button {
+  padding: 0.3rem 0.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted-foreground);
+  font-family: inherit;
+  font-size: 0.78rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.reading-size button:hover:not(:disabled) {
+  background: var(--muted);
+  color: var(--foreground);
+}
+.reading-size button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.reading-size .reading-size-reset {
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+}
+html[data-reading-size="sm"] .reading-body {
+  font-size: 1rem;
+}
+html[data-reading-size="lg"] .reading-body {
+  font-size: 1.32rem;
+}
+
+/* ---------- Recently reviewed ---------- */
+.recent-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.recent-item {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: start;
+  padding: 1.1rem 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: inherit;
+  transition: border-color 0.2s ease;
+}
+.recent-item:hover {
+  border-color: var(--primary);
+}
+.recent-item time {
+  padding-top: 0.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+.recent-copy {
+  display: block;
+}
+.recent-copy h2 {
+  margin: 0.3rem 0 0.35rem;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+.recent-copy p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+}
+.recent-item > svg {
+  color: var(--primary);
+}
+.recent-feed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+}
+@media (max-width: 720px) {
+  .recent-item {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .recent-item time {
+    grid-column: 1 / -1;
+    padding-top: 0;
+  }
+}
+
+/* ---------- Glossary links in prose ---------- */
+.term-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in oklab, var(--primary) 55%, transparent);
+  text-underline-offset: 0.2em;
+}
+.term-link:hover {
+  color: var(--primary);
+  text-decoration-color: var(--primary);
+}
+.chapter-terms {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+.chapter-terms h2 {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  margin-bottom: 0.7rem;
+}
+.chapter-terms ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.chapter-terms a {
+  display: inline-block;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--primary);
+}
+.chapter-terms a:hover {
+  border-color: var(--primary);
+  background: var(--muted);
+}
+
+/* A glossary entry is a link target, so landing on it must clear the header. */
+.glossary-entry {
+  scroll-margin-top: 110px;
+}
+
+/* ---------- Places ---------- */
+.place-grid {
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 720px) {
+  .place-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1100px) {
+  .place-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.place-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: inherit;
+  transition: border-color 0.2s ease;
+}
+.place-card:hover {
+  border-color: var(--primary);
+}
+.place-card img {
+  width: 100%;
+  height: 13rem;
+  object-fit: cover;
+}
+.place-card-body {
+  display: block;
+  padding: 1.1rem 1.2rem 1.3rem;
+}
+.place-card-body h2 {
+  font-size: 1.7rem;
+  margin: 0.3rem 0 0.5rem;
+}
+.place-card-body p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+}
+.place-card-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+  font-size: 0.78rem;
+  color: var(--primary);
+}
+.place-chapters,
+.place-moments,
+.place-others {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 1.5rem 4rem;
+}
+.place-moment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.2rem;
+}
+.place-moment-list li {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1.2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border);
+}
+.place-moment-list li > span {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+.place-moment-list strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+.place-moment-list p {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+}
+.place-others div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+.place-others a {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+.place-others a:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+@media (max-width: 620px) {
+  .place-moment-list li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.4rem;
+  }
+}
+
+/* ---------- Reading list ---------- */
+.saved-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+.saved-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 0.75rem;
+  align-items: start;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.saved-main {
+  color: inherit;
+  display: block;
+}
+.saved-main h2 {
+  font-size: 1.4rem;
+  margin: 0.3rem 0 0.4rem;
+}
+.saved-main p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+}
+.saved-main time {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+.saved-remove {
+  white-space: nowrap;
+}
+.saved-arrow {
+  margin-top: 0.35rem;
+  color: var(--primary);
+}
+@media (max-width: 700px) {
+  .saved-item {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .saved-arrow {
+    display: none;
+  }
+}
+
+/* ---------- Census ---------- */
+.census-kpis {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 720px) {
+  .census-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1100px) {
+  .census-kpis {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.census-kpis > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1.2rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.census-kpis span {
+  font-size: 0.78rem;
+  color: var(--muted-foreground);
+}
+.census-kpis strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--foreground);
+}
+.census-kpis small {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+.census-chart,
+.census-table,
+.census-note,
+.census-sources {
+  max-width: 1000px;
+  margin: auto;
+  padding: 3rem 1.5rem 0;
+}
+.census-chart-frame {
+  padding: 1rem 0.5rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.census-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.census-table caption {
+  text-align: left;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  margin-bottom: 0.8rem;
+}
+.census-table th,
+.census-table td {
+  padding: 0.7rem 0.6rem;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.census-table thead th {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+.census-table tbody th {
+  text-align: left;
+  font-weight: 500;
+}
+.census-table th:first-child,
+.census-table td:first-child {
+  text-align: left;
+}
+.census-note p {
+  line-height: 1.75;
+  color: var(--muted-foreground);
+}
+.census-note .text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.8rem;
+}
+.census-sources h2 {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  margin-bottom: 0.7rem;
+}
+.census-sources ol {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+.census-sources a {
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.census-sources a:hover {
+  color: var(--primary);
+}
+
 /* ---------- Print ---------- */
 /*
  * A printed chapter should be the words, the evidence and the credits: no

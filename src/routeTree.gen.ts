@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ArchiveRouteImport } from './routes/archive'
+import { Route as CensusRouteImport } from './routes/census'
 import { Route as ContributeRouteImport } from './routes/contribute'
 import { Route as CreditsRouteImport } from './routes/credits'
 import { Route as CultureRouteImport } from './routes/culture'
@@ -24,6 +25,8 @@ import { Route as JourneyRouteImport } from './routes/journey'
 import { Route as LanguageRouteImport } from './routes/language'
 import { Route as OralHistoryRouteImport } from './routes/oral-history'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as ReadingListRouteImport } from './routes/reading-list'
+import { Route as RecentlyReviewedRouteImport } from './routes/recently-reviewed'
 import { Route as SearchRouteImport } from './routes/search'
 import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as TermsRouteImport } from './routes/terms'
@@ -31,6 +34,7 @@ import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as LangIndexRouteImport } from './routes/$lang.index'
 import { Route as LangAboutRouteImport } from './routes/$lang.about'
 import { Route as LangArchiveRouteImport } from './routes/$lang.archive'
+import { Route as LangCensusRouteImport } from './routes/$lang.census'
 import { Route as LangContributeRouteImport } from './routes/$lang.contribute'
 import { Route as LangCreditsRouteImport } from './routes/$lang.credits'
 import { Route as LangCultureRouteImport } from './routes/$lang.culture'
@@ -43,14 +47,20 @@ import { Route as LangJourneyRouteImport } from './routes/$lang.journey'
 import { Route as LangLanguageRouteImport } from './routes/$lang.language'
 import { Route as LangOralHistoryRouteImport } from './routes/$lang.oral-history'
 import { Route as LangPrivacyRouteImport } from './routes/$lang.privacy'
+import { Route as LangReadingListRouteImport } from './routes/$lang.reading-list'
+import { Route as LangRecentlyReviewedRouteImport } from './routes/$lang.recently-reviewed'
 import { Route as LangSearchRouteImport } from './routes/$lang.search'
 import { Route as LangSourcesRouteImport } from './routes/$lang.sources'
 import { Route as LangTermsRouteImport } from './routes/$lang.terms'
 import { Route as LangTimelineRouteImport } from './routes/$lang.timeline'
 import { Route as LibraryIndexRouteImport } from './routes/library.index'
 import { Route as LibrarySlugRouteImport } from './routes/library.$slug'
+import { Route as PlacesIndexRouteImport } from './routes/places.index'
+import { Route as PlacesPlaceRouteImport } from './routes/places.$place'
 import { Route as LangLibraryIndexRouteImport } from './routes/$lang.library.index'
 import { Route as LangLibrarySlugRouteImport } from './routes/$lang.library.$slug'
+import { Route as LangPlacesIndexRouteImport } from './routes/$lang.places.index'
+import { Route as LangPlacesPlaceRouteImport } from './routes/$lang.places.$place'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -65,6 +75,11 @@ const AboutRoute = AboutRouteImport.update({
 const ArchiveRoute = ArchiveRouteImport.update({
   id: '/archive',
   path: '/archive',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CensusRoute = CensusRouteImport.update({
+  id: '/census',
+  path: '/census',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContributeRoute = ContributeRouteImport.update({
@@ -127,6 +142,16 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReadingListRoute = ReadingListRouteImport.update({
+  id: '/reading-list',
+  path: '/reading-list',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RecentlyReviewedRoute = RecentlyReviewedRouteImport.update({
+  id: '/recently-reviewed',
+  path: '/recently-reviewed',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SearchRoute = SearchRouteImport.update({
   id: '/search',
   path: '/search',
@@ -160,6 +185,11 @@ const LangAboutRoute = LangAboutRouteImport.update({
 const LangArchiveRoute = LangArchiveRouteImport.update({
   id: '/$lang/archive',
   path: '/$lang/archive',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangCensusRoute = LangCensusRouteImport.update({
+  id: '/$lang/census',
+  path: '/$lang/census',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LangContributeRoute = LangContributeRouteImport.update({
@@ -222,6 +252,16 @@ const LangPrivacyRoute = LangPrivacyRouteImport.update({
   path: '/$lang/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangReadingListRoute = LangReadingListRouteImport.update({
+  id: '/$lang/reading-list',
+  path: '/$lang/reading-list',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangRecentlyReviewedRoute = LangRecentlyReviewedRouteImport.update({
+  id: '/$lang/recently-reviewed',
+  path: '/$lang/recently-reviewed',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LangSearchRoute = LangSearchRouteImport.update({
   id: '/$lang/search',
   path: '/$lang/search',
@@ -252,6 +292,16 @@ const LibrarySlugRoute = LibrarySlugRouteImport.update({
   path: '/library/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PlacesIndexRoute = PlacesIndexRouteImport.update({
+  id: '/places/',
+  path: '/places/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlacesPlaceRoute = PlacesPlaceRouteImport.update({
+  id: '/places/$place',
+  path: '/places/$place',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LangLibraryIndexRoute = LangLibraryIndexRouteImport.update({
   id: '/$lang/library/',
   path: '/$lang/library/',
@@ -262,11 +312,22 @@ const LangLibrarySlugRoute = LangLibrarySlugRouteImport.update({
   path: '/$lang/library/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangPlacesIndexRoute = LangPlacesIndexRouteImport.update({
+  id: '/$lang/places/',
+  path: '/$lang/places/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangPlacesPlaceRoute = LangPlacesPlaceRouteImport.update({
+  id: '/$lang/places/$place',
+  path: '/$lang/places/$place',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/archive': typeof ArchiveRoute
+  '/census': typeof CensusRoute
   '/contribute': typeof ContributeRoute
   '/credits': typeof CreditsRoute
   '/culture': typeof CultureRoute
@@ -279,12 +340,15 @@ export interface FileRoutesByFullPath {
   '/language': typeof LanguageRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
+  '/reading-list': typeof ReadingListRoute
+  '/recently-reviewed': typeof RecentlyReviewedRoute
   '/search': typeof SearchRoute
   '/sources': typeof SourcesRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/archive': typeof LangArchiveRoute
+  '/$lang/census': typeof LangCensusRoute
   '/$lang/contribute': typeof LangContributeRoute
   '/$lang/credits': typeof LangCreditsRoute
   '/$lang/culture': typeof LangCultureRoute
@@ -297,20 +361,27 @@ export interface FileRoutesByFullPath {
   '/$lang/language': typeof LangLanguageRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/reading-list': typeof LangReadingListRoute
+  '/$lang/recently-reviewed': typeof LangRecentlyReviewedRoute
   '/$lang/search': typeof LangSearchRoute
   '/$lang/sources': typeof LangSourcesRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/timeline': typeof LangTimelineRoute
   '/library/$slug': typeof LibrarySlugRoute
+  '/places/$place': typeof PlacesPlaceRoute
   '/$lang/': typeof LangIndexRoute
   '/library/': typeof LibraryIndexRoute
+  '/places/': typeof PlacesIndexRoute
   '/$lang/library/$slug': typeof LangLibrarySlugRoute
+  '/$lang/places/$place': typeof LangPlacesPlaceRoute
   '/$lang/library/': typeof LangLibraryIndexRoute
+  '/$lang/places/': typeof LangPlacesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/archive': typeof ArchiveRoute
+  '/census': typeof CensusRoute
   '/contribute': typeof ContributeRoute
   '/credits': typeof CreditsRoute
   '/culture': typeof CultureRoute
@@ -323,12 +394,15 @@ export interface FileRoutesByTo {
   '/language': typeof LanguageRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
+  '/reading-list': typeof ReadingListRoute
+  '/recently-reviewed': typeof RecentlyReviewedRoute
   '/search': typeof SearchRoute
   '/sources': typeof SourcesRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/archive': typeof LangArchiveRoute
+  '/$lang/census': typeof LangCensusRoute
   '/$lang/contribute': typeof LangContributeRoute
   '/$lang/credits': typeof LangCreditsRoute
   '/$lang/culture': typeof LangCultureRoute
@@ -341,21 +415,28 @@ export interface FileRoutesByTo {
   '/$lang/language': typeof LangLanguageRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/reading-list': typeof LangReadingListRoute
+  '/$lang/recently-reviewed': typeof LangRecentlyReviewedRoute
   '/$lang/search': typeof LangSearchRoute
   '/$lang/sources': typeof LangSourcesRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/timeline': typeof LangTimelineRoute
   '/library/$slug': typeof LibrarySlugRoute
+  '/places/$place': typeof PlacesPlaceRoute
   '/$lang': typeof LangIndexRoute
   '/library': typeof LibraryIndexRoute
+  '/places': typeof PlacesIndexRoute
   '/$lang/library/$slug': typeof LangLibrarySlugRoute
+  '/$lang/places/$place': typeof LangPlacesPlaceRoute
   '/$lang/library': typeof LangLibraryIndexRoute
+  '/$lang/places': typeof LangPlacesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/archive': typeof ArchiveRoute
+  '/census': typeof CensusRoute
   '/contribute': typeof ContributeRoute
   '/credits': typeof CreditsRoute
   '/culture': typeof CultureRoute
@@ -368,12 +449,15 @@ export interface FileRoutesById {
   '/language': typeof LanguageRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
+  '/reading-list': typeof ReadingListRoute
+  '/recently-reviewed': typeof RecentlyReviewedRoute
   '/search': typeof SearchRoute
   '/sources': typeof SourcesRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/archive': typeof LangArchiveRoute
+  '/$lang/census': typeof LangCensusRoute
   '/$lang/contribute': typeof LangContributeRoute
   '/$lang/credits': typeof LangCreditsRoute
   '/$lang/culture': typeof LangCultureRoute
@@ -386,15 +470,21 @@ export interface FileRoutesById {
   '/$lang/language': typeof LangLanguageRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
+  '/$lang/reading-list': typeof LangReadingListRoute
+  '/$lang/recently-reviewed': typeof LangRecentlyReviewedRoute
   '/$lang/search': typeof LangSearchRoute
   '/$lang/sources': typeof LangSourcesRoute
   '/$lang/terms': typeof LangTermsRoute
   '/$lang/timeline': typeof LangTimelineRoute
   '/library/$slug': typeof LibrarySlugRoute
+  '/places/$place': typeof PlacesPlaceRoute
   '/$lang/': typeof LangIndexRoute
   '/library/': typeof LibraryIndexRoute
+  '/places/': typeof PlacesIndexRoute
   '/$lang/library/$slug': typeof LangLibrarySlugRoute
+  '/$lang/places/$place': typeof LangPlacesPlaceRoute
   '/$lang/library/': typeof LangLibraryIndexRoute
+  '/$lang/places/': typeof LangPlacesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -402,6 +492,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/archive'
+    | '/census'
     | '/contribute'
     | '/credits'
     | '/culture'
@@ -414,12 +505,15 @@ export interface FileRouteTypes {
     | '/language'
     | '/oral-history'
     | '/privacy'
+    | '/reading-list'
+    | '/recently-reviewed'
     | '/search'
     | '/sources'
     | '/terms'
     | '/timeline'
     | '/$lang/about'
     | '/$lang/archive'
+    | '/$lang/census'
     | '/$lang/contribute'
     | '/$lang/credits'
     | '/$lang/culture'
@@ -432,20 +526,27 @@ export interface FileRouteTypes {
     | '/$lang/language'
     | '/$lang/oral-history'
     | '/$lang/privacy'
+    | '/$lang/reading-list'
+    | '/$lang/recently-reviewed'
     | '/$lang/search'
     | '/$lang/sources'
     | '/$lang/terms'
     | '/$lang/timeline'
     | '/library/$slug'
+    | '/places/$place'
     | '/$lang/'
     | '/library/'
+    | '/places/'
     | '/$lang/library/$slug'
+    | '/$lang/places/$place'
     | '/$lang/library/'
+    | '/$lang/places/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
     | '/archive'
+    | '/census'
     | '/contribute'
     | '/credits'
     | '/culture'
@@ -458,12 +559,15 @@ export interface FileRouteTypes {
     | '/language'
     | '/oral-history'
     | '/privacy'
+    | '/reading-list'
+    | '/recently-reviewed'
     | '/search'
     | '/sources'
     | '/terms'
     | '/timeline'
     | '/$lang/about'
     | '/$lang/archive'
+    | '/$lang/census'
     | '/$lang/contribute'
     | '/$lang/credits'
     | '/$lang/culture'
@@ -476,20 +580,27 @@ export interface FileRouteTypes {
     | '/$lang/language'
     | '/$lang/oral-history'
     | '/$lang/privacy'
+    | '/$lang/reading-list'
+    | '/$lang/recently-reviewed'
     | '/$lang/search'
     | '/$lang/sources'
     | '/$lang/terms'
     | '/$lang/timeline'
     | '/library/$slug'
+    | '/places/$place'
     | '/$lang'
     | '/library'
+    | '/places'
     | '/$lang/library/$slug'
+    | '/$lang/places/$place'
     | '/$lang/library'
+    | '/$lang/places'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/archive'
+    | '/census'
     | '/contribute'
     | '/credits'
     | '/culture'
@@ -502,12 +613,15 @@ export interface FileRouteTypes {
     | '/language'
     | '/oral-history'
     | '/privacy'
+    | '/reading-list'
+    | '/recently-reviewed'
     | '/search'
     | '/sources'
     | '/terms'
     | '/timeline'
     | '/$lang/about'
     | '/$lang/archive'
+    | '/$lang/census'
     | '/$lang/contribute'
     | '/$lang/credits'
     | '/$lang/culture'
@@ -520,21 +634,28 @@ export interface FileRouteTypes {
     | '/$lang/language'
     | '/$lang/oral-history'
     | '/$lang/privacy'
+    | '/$lang/reading-list'
+    | '/$lang/recently-reviewed'
     | '/$lang/search'
     | '/$lang/sources'
     | '/$lang/terms'
     | '/$lang/timeline'
     | '/library/$slug'
+    | '/places/$place'
     | '/$lang/'
     | '/library/'
+    | '/places/'
     | '/$lang/library/$slug'
+    | '/$lang/places/$place'
     | '/$lang/library/'
+    | '/$lang/places/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ArchiveRoute: typeof ArchiveRoute
+  CensusRoute: typeof CensusRoute
   ContributeRoute: typeof ContributeRoute
   CreditsRoute: typeof CreditsRoute
   CultureRoute: typeof CultureRoute
@@ -547,12 +668,15 @@ export interface RootRouteChildren {
   LanguageRoute: typeof LanguageRoute
   OralHistoryRoute: typeof OralHistoryRoute
   PrivacyRoute: typeof PrivacyRoute
+  ReadingListRoute: typeof ReadingListRoute
+  RecentlyReviewedRoute: typeof RecentlyReviewedRoute
   SearchRoute: typeof SearchRoute
   SourcesRoute: typeof SourcesRoute
   TermsRoute: typeof TermsRoute
   TimelineRoute: typeof TimelineRoute
   LangAboutRoute: typeof LangAboutRoute
   LangArchiveRoute: typeof LangArchiveRoute
+  LangCensusRoute: typeof LangCensusRoute
   LangContributeRoute: typeof LangContributeRoute
   LangCreditsRoute: typeof LangCreditsRoute
   LangCultureRoute: typeof LangCultureRoute
@@ -565,15 +689,21 @@ export interface RootRouteChildren {
   LangLanguageRoute: typeof LangLanguageRoute
   LangOralHistoryRoute: typeof LangOralHistoryRoute
   LangPrivacyRoute: typeof LangPrivacyRoute
+  LangReadingListRoute: typeof LangReadingListRoute
+  LangRecentlyReviewedRoute: typeof LangRecentlyReviewedRoute
   LangSearchRoute: typeof LangSearchRoute
   LangSourcesRoute: typeof LangSourcesRoute
   LangTermsRoute: typeof LangTermsRoute
   LangTimelineRoute: typeof LangTimelineRoute
   LibrarySlugRoute: typeof LibrarySlugRoute
+  PlacesPlaceRoute: typeof PlacesPlaceRoute
   LangIndexRoute: typeof LangIndexRoute
   LibraryIndexRoute: typeof LibraryIndexRoute
+  PlacesIndexRoute: typeof PlacesIndexRoute
   LangLibrarySlugRoute: typeof LangLibrarySlugRoute
+  LangPlacesPlaceRoute: typeof LangPlacesPlaceRoute
   LangLibraryIndexRoute: typeof LangLibraryIndexRoute
+  LangPlacesIndexRoute: typeof LangPlacesIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -597,6 +727,13 @@ declare module '@tanstack/react-router' {
       path: '/archive'
       fullPath: '/archive'
       preLoaderRoute: typeof ArchiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/census': {
+      id: '/census'
+      path: '/census'
+      fullPath: '/census'
+      preLoaderRoute: typeof CensusRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contribute': {
@@ -683,6 +820,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/reading-list': {
+      id: '/reading-list'
+      path: '/reading-list'
+      fullPath: '/reading-list'
+      preLoaderRoute: typeof ReadingListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/recently-reviewed': {
+      id: '/recently-reviewed'
+      path: '/recently-reviewed'
+      fullPath: '/recently-reviewed'
+      preLoaderRoute: typeof RecentlyReviewedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/search': {
       id: '/search'
       path: '/search'
@@ -730,6 +881,13 @@ declare module '@tanstack/react-router' {
       path: '/$lang/archive'
       fullPath: '/$lang/archive'
       preLoaderRoute: typeof LangArchiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/census': {
+      id: '/$lang/census'
+      path: '/$lang/census'
+      fullPath: '/$lang/census'
+      preLoaderRoute: typeof LangCensusRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$lang/contribute': {
@@ -816,6 +974,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangPrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/reading-list': {
+      id: '/$lang/reading-list'
+      path: '/$lang/reading-list'
+      fullPath: '/$lang/reading-list'
+      preLoaderRoute: typeof LangReadingListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/recently-reviewed': {
+      id: '/$lang/recently-reviewed'
+      path: '/$lang/recently-reviewed'
+      fullPath: '/$lang/recently-reviewed'
+      preLoaderRoute: typeof LangRecentlyReviewedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$lang/search': {
       id: '/$lang/search'
       path: '/$lang/search'
@@ -858,6 +1030,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LibrarySlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/places/': {
+      id: '/places/'
+      path: '/places'
+      fullPath: '/places/'
+      preLoaderRoute: typeof PlacesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/places/$place': {
+      id: '/places/$place'
+      path: '/places/$place'
+      fullPath: '/places/$place'
+      preLoaderRoute: typeof PlacesPlaceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$lang/library/': {
       id: '/$lang/library/'
       path: '/$lang/library'
@@ -872,6 +1058,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangLibrarySlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/places/': {
+      id: '/$lang/places/'
+      path: '/$lang/places'
+      fullPath: '/$lang/places/'
+      preLoaderRoute: typeof LangPlacesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/places/$place': {
+      id: '/$lang/places/$place'
+      path: '/$lang/places/$place'
+      fullPath: '/$lang/places/$place'
+      preLoaderRoute: typeof LangPlacesPlaceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -879,6 +1079,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ArchiveRoute: ArchiveRoute,
+  CensusRoute: CensusRoute,
   ContributeRoute: ContributeRoute,
   CreditsRoute: CreditsRoute,
   CultureRoute: CultureRoute,
@@ -891,12 +1092,15 @@ const rootRouteChildren: RootRouteChildren = {
   LanguageRoute: LanguageRoute,
   OralHistoryRoute: OralHistoryRoute,
   PrivacyRoute: PrivacyRoute,
+  ReadingListRoute: ReadingListRoute,
+  RecentlyReviewedRoute: RecentlyReviewedRoute,
   SearchRoute: SearchRoute,
   SourcesRoute: SourcesRoute,
   TermsRoute: TermsRoute,
   TimelineRoute: TimelineRoute,
   LangAboutRoute: LangAboutRoute,
   LangArchiveRoute: LangArchiveRoute,
+  LangCensusRoute: LangCensusRoute,
   LangContributeRoute: LangContributeRoute,
   LangCreditsRoute: LangCreditsRoute,
   LangCultureRoute: LangCultureRoute,
@@ -909,15 +1113,21 @@ const rootRouteChildren: RootRouteChildren = {
   LangLanguageRoute: LangLanguageRoute,
   LangOralHistoryRoute: LangOralHistoryRoute,
   LangPrivacyRoute: LangPrivacyRoute,
+  LangReadingListRoute: LangReadingListRoute,
+  LangRecentlyReviewedRoute: LangRecentlyReviewedRoute,
   LangSearchRoute: LangSearchRoute,
   LangSourcesRoute: LangSourcesRoute,
   LangTermsRoute: LangTermsRoute,
   LangTimelineRoute: LangTimelineRoute,
   LibrarySlugRoute: LibrarySlugRoute,
+  PlacesPlaceRoute: PlacesPlaceRoute,
   LangIndexRoute: LangIndexRoute,
   LibraryIndexRoute: LibraryIndexRoute,
+  PlacesIndexRoute: PlacesIndexRoute,
   LangLibrarySlugRoute: LangLibrarySlugRoute,
+  LangPlacesPlaceRoute: LangPlacesPlaceRoute,
   LangLibraryIndexRoute: LangLibraryIndexRoute,
+  LangPlacesIndexRoute: LangPlacesIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

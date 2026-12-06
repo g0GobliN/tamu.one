@@ -22,6 +22,16 @@ export const en = {
     open: "Open navigation",
     close: "Close navigation",
   },
+  palette: {
+    open: "Search the library",
+    title: "Search the library",
+    placeholder: "A name, a place, a festival, a word…",
+    hint: "Type to search every chapter in this language. Results open at the passage that matched.",
+    emptyTitle: "Nothing matches that yet",
+    emptyText: "Try another spelling, or open the full search page below.",
+    fullSearch: "Open the full search page",
+    resultCount: "results",
+  },
   lang: {
     label: "Language",
     switchTo: "Read this page in",
@@ -43,6 +53,10 @@ export const en = {
     journey: "The book",
     timeline: "Timeline",
     library: "Knowledge library",
+    recentlyReviewed: "Recently reviewed",
+    places: "Places",
+    population: "Census figures",
+    readingList: "Reading list",
     glossary: "Glossary",
     archive: "The Archive",
     about: "About TAMU",
@@ -180,6 +194,18 @@ export const en = {
     share: "Share",
     copied: "Link copied",
     print: "Print",
+    cite: "Cite",
+    citeTitle: "Cite this chapter",
+    citeCopy: "Copy citation",
+    citeCopied: "Citation copied",
+    citeClose: "Close citation",
+    citeArchive: "The living history of the Gurung people",
+    citeAccessed: "Accessed",
+    textSize: "Text size",
+    textSmaller: "Smaller text",
+    textLarger: "Larger text",
+    textDefault: "Default text size",
+    termsTitle: "Terms in this chapter",
     inThis: "IN THIS CHAPTER",
     contents: "CONTENTS",
     chapter: "Chapter",
@@ -223,6 +249,18 @@ export const en = {
     openPage: "Open as its own page",
     published: "Published introduction",
     communityReview: "Not yet community reviewed",
+  },
+  a11y: {
+    skipToContent: "Skip to content",
+  },
+  recent: {
+    eyebrow: "TAMU · WHAT'S NEW",
+    title: "Recently reviewed",
+    intro:
+      "The chapters most recently checked against their sources, newest first. Every chapter carries the date it was last reviewed.",
+    note: "This page reads the review date stored with each chapter. Nothing here is a new claim — it is the existing library, ordered by when it was last checked.",
+    feed: "Follow updates with the RSS feed",
+    empty: "No chapters have been reviewed yet.",
   },
   timeline: {
     eyebrow: "EXPLORE BY DATE",
@@ -809,6 +847,25 @@ Anything else:
       description:
         "The Tamu Kyi and Nepali terms used across the archive, each defined and linked to the chapter that treats it in full.",
     },
+    recent: {
+      title: "Recently reviewed",
+      description: "The TAMU chapters most recently checked against their sources, newest first.",
+    },
+    places: {
+      title: "Places",
+      description:
+        "Villages, valleys and pastures of the Gurung homeland, each gathered with its chapters, timeline and photograph.",
+    },
+    census: {
+      title: "Census figures",
+      description:
+        "Gurung population and mother-tongue speakers in Nepal's 2011 and 2021 censuses, with the retention series and its sources.",
+    },
+    readingList: {
+      title: "Your reading list",
+      description:
+        "Chapters you have saved in this browser, kept on this device without an account.",
+    },
     sources: {
       title: "Sources & credits",
       description:
@@ -850,6 +907,56 @@ Anything else:
         "How TAMU's content can be read, quoted and reused, and what the project promises — and does not promise — about accuracy.",
     },
     articleNotFound: "Article not found",
+  },
+  readingList: {
+    eyebrow: "TAMU · YOUR SHELF",
+    title: "Your reading list",
+    intro:
+      "Chapters you have saved in this browser. They stay on this device; there is no account and nothing is sent anywhere.",
+    save: "Save",
+    saved: "Saved",
+    savedOn: "Saved",
+    remove: "Remove",
+    empty: "Nothing saved yet",
+    emptyText: "Save a chapter from any article and it will wait for you here.",
+    emptyCta: "Browse the library",
+    note: "This list is stored in your browser only. Clearing site data, or using a different device, will leave it empty.",
+  },
+  places: {
+    eyebrow: "TAMU · PLACES",
+    title: "Places in the archive",
+    intro:
+      "Villages, valleys and pastures of the Gurung homeland. Each hub gathers the chapters, dated moments and photograph connected to one place.",
+    chapters: "Chapters about this place",
+    chapterCount: "chapters",
+    timeline: "Moments in the timeline",
+    allMoments: "Full timeline",
+    otherPlaces: "Other places",
+    note: "A hub does not add new claims. It collects what is already written and sourced in the library.",
+  },
+  census: {
+    eyebrow: "TAMU · THE NUMBERS",
+    title: "The Gurung population in census figures",
+    intro:
+      "What Nepal's national census actually counted, for the two most recent censuses, with the language figures beside them.",
+    population: "Gurung population, Nepal",
+    speakers: "Gurung mother tongue",
+    change: "Change since 2011",
+    retention: "Mother-tongue retention",
+    chartTitle: "Mother-tongue retention, 1991–2021",
+    chartNote:
+      "The share of people who identify as Gurung and report Gurung as their mother tongue.",
+    tableCaption: "Gurung population and mother tongue, 2011 and 2021",
+    year: "Census",
+    tablePopulation: "Population",
+    tableSpeakers: "Mother-tongue speakers",
+    share: "Share of Nepal's population",
+    note: "Counts are not the whole story. The population chapter explains why the same figure can move for reasons that have nothing to do with births and deaths.",
+    readChapter: "Read how to read these numbers",
+    sourcesTitle: "Where these figures come from",
+    source2011: "Census 2011, Table 12: population by caste/ethnic group",
+    source2021: "Census 2021: caste/ethnicity, language and religion",
+    sourceLanguage: "Language in Nepal (NPHC 2021): mother-tongue retention",
   },
   labels: {
     categories: {

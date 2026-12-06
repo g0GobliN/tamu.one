@@ -8,8 +8,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build && bun scripts/generate-sitemap.ts",
+    "build": "vite build && bun scripts/generate-sitemap.ts && bun scripts/generate-feed.ts",
     "sitemap": "bun scripts/generate-sitemap.ts",
+    "feed": "bun scripts/generate-feed.ts",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "deploy": "bun run build && wrangler deploy",
