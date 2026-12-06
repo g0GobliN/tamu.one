@@ -350,5 +350,157 @@
     "year": "1976",
     "url": "https://search.worldcat.org/search?q=Messerschmidt+Gurungs+of+Nepal",
     "kind": "Ethnography"
+  },
+  {
+    "id": "census-2011",
+    "author": "Central Bureau of Statistics, Nepal",
+    "title": "National Population and Housing Census 2011: caste/ethnicity and mother tongue",
+    "year": "2014",
+    "url": "https://docs.censusnepal.cbs.gov.np/Documents/96e38252-de5e-4ed2-a4c8-9091c37f172a__Volume05Part02.pdf",
+    "kind": "Government census"
+  },
+  {
+    "id": "nepal-labour-migration-2024",
+    "author": "Ministry of Labour, Employment and Social Security, Nepal",
+    "title": "Nepal Labour Migration Report 2024",
+    "year": "2025",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/Nepal%20Labour%20Migration%202024_Final-Version%20for%20Approval%20(1)_peesvxa.pdf",
+    "kind": "Government labour migration report"
+  },
+  {
+    "id": "nso-migration-2021",
+    "author": "National Statistics Office, Nepal",
+    "title": "NPHC 2021 Thematic Report VI: International Migration in Nepal",
+    "year": "2025",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/VI-International%20Migrationin%20Nepal-Updated%20final%20Web%20Version-26-03-25_hwoglp5.pdf",
+    "kind": "Government census thematic report"
+  },
+  {
+    "id": "iom-status-2014",
+    "author": "Government of Nepal & IOM",
+    "title": "Labour Migration for Employment: A Status Report for Nepal 2013/14",
+    "year": "2014",
+    "url": "https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/LabourMigration%2520ReportEnglish_2013-14.pdf",
+    "kind": "Government and IOM status report"
+  },
+  {
+    "id": "worldbank-remittances",
+    "author": "World Bank",
+    "title": "Migration and Development Brief 40",
+    "year": "2024",
+    "url": "https://documents1.worldbank.org/curated/en/099714008132436612/pdf/IDU-a9cf73b5-fcad-425a-a0dd-cc8f2f3331ce.pdf",
+    "kind": "World Bank briefing"
+  },
+  {
+    "id": "ilo-recruitment-cost",
+    "author": "ILO & National Statistics Office, Nepal",
+    "title": "The cost of labour migration in Nepal: Evidence from the 2023 recruitment cost survey",
+    "year": "2026",
+    "url": "https://www.ilo.org/sites/default/files/2026-07/Recruitment%20Cost%20Survey%20Report%202026-Final_0.pdf",
+    "kind": "Survey report"
+  },
+  {
+    "id": "sg101-gurkha",
+    "author": "Singapore Government",
+    "title": "On This Day: Gurkha Contingent in Singapore",
+    "year": "2022",
+    "url": "https://www.sg101.gov.sg/resources/archives/onthisday-gurka-contingent-in-singapore",
+    "kind": "Government heritage portal"
+  },
+  {
+    "id": "spf-history",
+    "author": "Singapore Police Force",
+    "title": "Safeguarding Every Day: 200 Years of the Singapore Police Force",
+    "year": "2020",
+    "url": "https://www.police.gov.sg/-/media/SPF/Files/Publications/PDF/SPF200-Safeguarding-Every-Day_web.pdf",
+    "kind": "Official police history"
+  },
+  {
+    "id": "mha-gurkha-role",
+    "author": "Ministry of Home Affairs, Singapore",
+    "title": "Written reply on changes to the role of the Gurkha Contingent",
+    "year": "2019",
+    "url": "https://www.mha.gov.sg/media-room/newsroom/written-reply-to-parliamentary-question-on-changes-to-the-role-of-the-gurkha-contingent-by-mr-k-shanmugam-minister-for-home-affairs-and-minister-for-law",
+    "kind": "Parliamentary record"
+  },
+  {
+    "id": "sg-parliament-1996",
+    "author": "Parliament of Singapore",
+    "title": "Gurkha Contingent strength and budget, 1996",
+    "year": "1996",
+    "url": "https://telescope.gov.sg/transcript/25384",
+    "kind": "Parliamentary record"
+  },
+  {
+    "id": "brunei-gsu",
+    "author": "Ministry of Defence, Brunei Darussalam",
+    "title": "Gurkha Security Unit: history",
+    "year": "2024",
+    "url": "https://gsu.mindef.gov.bn/history-2",
+    "kind": "Official unit history"
+  },
+  {
+    "id": "army-nepal-recruitment",
+    "author": "British Army",
+    "title": "British Gurkhas Nepal: recruitment",
+    "year": "accessed 2026",
+    "url": "https://www.army.mod.uk/who-we-are/corps-regiments-and-units/brigade-of-gurkhas/british-gurkhas-nepal",
+    "kind": "Official recruitment information"
+  },
+  {
+    "id": "gwt-regiments",
+    "author": "Gurkha Welfare Trust",
+    "title": "Gurkha regiments",
+    "year": "2019",
+    "url": "https://www.gwt.org.uk/news/gurkha-regiments",
+    "kind": "Regimental summary"
+  },
+  {
+    "id": "hansard-1947",
+    "author": "UK Parliament",
+    "title": "Gurkha Troops (Agreement), 1 December 1947",
+    "year": "1947",
+    "url": "https://hansard.parliament.uk/Commons/1947-12-01/debates/312dc77c-2ae6-47de-9c48-d2f799bb9de6/GurkhaTroops(Agreement)",
+    "kind": "Parliamentary record"
+  },
+  {
+    "id": "salute-11gr",
+    "author": "Salute",
+    "title": "11 GR: turn it up to eleven",
+    "year": "2015",
+    "url": "https://salute.co.in/11-gr-turn-it-up-to-eleven",
+    "kind": "Regimental history"
+  },
+  {
+    "id": "pib-gorkha-2017",
+    "author": "Press Information Bureau, India",
+    "title": "Gorkha soldiers in the Indian Army",
+    "year": "2017",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1485280",
+    "kind": "Government press release"
+  },
+  {
+    "id": "indemb-defence",
+    "author": "Embassy of India, Kathmandu",
+    "title": "About Defence: pensions and welfare in Nepal",
+    "year": "accessed 2026",
+    "url": "https://indembkathmandu.gov.in/about-defence",
+    "kind": "Embassy information"
+  },
+  {
+    "id": "bbc-gorkha-2023",
+    "author": "BBC News",
+    "title": "Why Nepal's Gorkhas are angry about India's army recruitment",
+    "year": "2023",
+    "url": "https://www.bbc.co.uk/news/world-asia-india-66603133",
+    "kind": "News report"
+  },
+  {
+    "id": "language-nepal",
+    "author": "National Statistics Office, Nepal",
+    "title": "Language in Nepal: mother-tongue retention, NPHC 2021",
+    "year": "2025",
+    "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Language%20in%20Nepal.pdf",
+    "kind": "Government census report"
   }
 ]
