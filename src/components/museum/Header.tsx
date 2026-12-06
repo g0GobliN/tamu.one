@@ -1,8 +1,9 @@
 import { useLocation } from "@tanstack/react-router";
 import { useState, type MouseEvent } from "react";
-import { Search, Menu, X, ArrowUpRight, Mountain } from "lucide-react";
+import { Menu, X, ArrowUpRight, Mountain } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { AppLink } from "./AppLink";
+import { SearchPalette } from "./SearchPalette";
 import { localeMeta, locales, pathFor, stripLocale, useLocale, useUi } from "@/i18n";
 
 const READING_PLACE_KEY = "tamu:lang-scroll";
@@ -121,11 +122,7 @@ export function Header() {
         <div className="header-tools">
           <LanguageSwitcher />
           <span className="header-divider" />
-          <Button asChild variant="ghost" size="icon" aria-label={ui.nav.search}>
-            <AppLink to="/search">
-              <Search size={19} />
-            </AppLink>
-          </Button>
+          <SearchPalette />
           <span className="header-divider" />
           <Button variant="ghost" asChild className="contribute-link">
             <AppLink to="/contribute">
