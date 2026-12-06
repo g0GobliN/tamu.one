@@ -72,7 +72,7 @@ export function Home({ heroOrder }: { heroOrder?: readonly HeroPhotoId[] }) {
     .filter((a) => a !== undefined);
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className="home-hero">
         <div className="hero-media">
           {shownIndexes.map((index) => {

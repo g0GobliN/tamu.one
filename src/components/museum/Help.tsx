@@ -20,7 +20,7 @@ const cardTargets = ["/journey", "/library", "/sources", "/contribute"] as const
 export function Help() {
   const ui = useUi();
   return (
-    <main className="help-page">
+    <main id="main-content" tabIndex={-1} className="help-page">
       <header className="help-hero">
         <span className="eyebrow">
           <span aria-hidden="true" /> {ui.help.eyebrow}

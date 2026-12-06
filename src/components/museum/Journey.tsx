@@ -26,7 +26,7 @@ export function Journey() {
   const cover = localizeMedia(getMedia("windowView"), locale);
 
   return (
-    <main className="book-cover">
+    <main id="main-content" tabIndex={-1} className="book-cover">
       <section className="page-heading book-heading heading-split">
         <div>
           <span className="eyebrow">{ui.book.eyebrow}</span>

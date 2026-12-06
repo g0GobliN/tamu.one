@@ -11,7 +11,7 @@ export function Credits() {
   const photos = media.map((item) => localizeMedia(item, locale));
   const clips = recordings.map((item) => localizeRecording(item, locale));
   return (
-    <main className="credits-page">
+    <main id="main-content" tabIndex={-1} className="credits-page">
       <header className="credits-hero">
         <span className="eyebrow">
           <span aria-hidden="true" /> {ui.credits.eyebrow}

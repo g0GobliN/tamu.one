@@ -5,7 +5,7 @@ import { AppLink } from "./AppLink";
 export function OralHistory() {
   const ui = useUi();
   return (
-    <main className="prose-page">
+    <main id="main-content" tabIndex={-1} className="prose-page">
       <span className="eyebrow">{ui.oral.eyebrow}</span>
       <h1>{ui.oral.title}</h1>
       <p>{ui.oral.p1}</p>

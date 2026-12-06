@@ -45,7 +45,7 @@ export function Contribute() {
   }
 
   return (
-    <main className="contribute-page">
+    <main id="main-content" tabIndex={-1} className="contribute-page">
       <header className="contribute-hero">
         <span className="eyebrow">
           <span aria-hidden="true" /> {ui.contribute.eyebrow}

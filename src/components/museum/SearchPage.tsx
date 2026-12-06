@@ -20,7 +20,7 @@ export function SearchPage() {
   const results = needle ? list.filter((article) => articleMatches(article, needle, locale)) : [];
 
   return (
-    <main className="library-page search-page">
+    <main id="main-content" tabIndex={-1} className="library-page search-page">
       <section className="page-heading">
         <span className="eyebrow">{ui.search.eyebrow}</span>
         <h1>{ui.search.title}</h1>

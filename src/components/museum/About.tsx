@@ -20,7 +20,7 @@ const stakeIcons = [Users, Languages, BookOpenCheck, Mountain] as const;
 export function About() {
   const ui = useUi();
   return (
-    <main className="about-page">
+    <main id="main-content" tabIndex={-1} className="about-page">
       <section className="about-hero">
         <span className="eyebrow">
           <span aria-hidden="true" /> {ui.about.eyebrow}

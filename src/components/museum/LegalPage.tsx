@@ -9,7 +9,7 @@ type LegalPageProps = LegalPageContent;
 export function LegalPage({ eyebrow, title, updated, intro, sections }: LegalPageProps) {
   const ui = useUi();
   return (
-    <main className="legal-page">
+    <main id="main-content" tabIndex={-1} className="legal-page">
       <header className="legal-head">
         <span className="eyebrow">{eyebrow}</span>
         <h1>{title}</h1>

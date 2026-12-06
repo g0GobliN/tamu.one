@@ -38,7 +38,7 @@ export function TopicPage({ topicKey }: { topicKey: TopicKey }) {
   const offBook = chapters.filter((a) => !bookSlugs.includes(a.slug));
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className={`topic-hero ${photo ? "" : "topic-plain"}`}>
         {photo && (
           <>

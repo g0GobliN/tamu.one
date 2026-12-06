@@ -8,7 +8,7 @@ export function Sources() {
   const locale = useLocale();
   const photos = media.map((item) => localizeMedia(item, locale));
   return (
-    <main className="prose-page">
+    <main id="main-content" tabIndex={-1} className="prose-page">
       <span className="eyebrow">{ui.sources.eyebrow}</span>
       <h1 style={{ fontSize: "clamp(2.8rem,7vw,5rem)", margin: "1rem 0" }}>{ui.sources.title}</h1>
       <h2>{ui.sources.research}</h2>

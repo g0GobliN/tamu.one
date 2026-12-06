@@ -19,7 +19,7 @@ export function Timeline() {
   const headingPhoto = localizeMedia(getMedia("gurkhaPlate"), locale);
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className="page-heading heading-split">
         <div>
           <span className="eyebrow">{ui.timeline.eyebrow}</span>

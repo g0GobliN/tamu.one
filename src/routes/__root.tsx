@@ -13,7 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import { Header } from "@/components/museum/Header";
 import { Footer } from "@/components/museum/Footer";
 import { AppLink } from "@/components/museum/AppLink";
-import { localeFromPath, stripLocale, useUi } from "@/i18n";
+import { getUi, localeFromPath, stripLocale, useUi } from "@/i18n";
 import { analyticsHeadScripts } from "@/lib/analytics";
 import mediaControlsScript from "@/lib/media-controls.js?raw";
 import appCss from "../styles.css?url";
@@ -162,6 +162,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon", sizes: "256x256" },
       { rel: "apple-touch-icon", href: "/favicon.png" },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "TAMU — latest chapters",
+        href: "/feed.xml",
+      },
     ],
     // Cloudflare Web Analytics, only when a beacon token is configured.
     scripts: analyticsHeadScripts(),
@@ -194,9 +200,16 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  // The shell sits above the router's params, so the skip link's language is
+  // read from the path, exactly as the html lang is.
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const ui = getUi(localeFromPath(pathname));
 
   return (
     <QueryClientProvider client={queryClient}>
+      <a className="skip-link" href="#main-content">
+        {ui.a11y.skipToContent}
+      </a>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Header />
       <Outlet />

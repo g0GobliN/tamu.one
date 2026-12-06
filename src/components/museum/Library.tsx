@@ -51,7 +51,7 @@ export function Library({ variant = "library" }: { variant?: "library" | "archiv
   const openingChapter = startChapters[0];
 
   return (
-    <main className="library-page">
+    <main id="main-content" tabIndex={-1} className="library-page">
       <section className="page-heading heading-split">
         <div>
           <span className="eyebrow">{ui.library.eyebrow}</span>
