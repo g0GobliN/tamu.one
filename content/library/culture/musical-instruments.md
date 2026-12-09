@@ -101,15 +101,11 @@ Charitra belongs to more than one community. In central Nepal, pangdure names a 
 
 The clip below shows that shared form. Sane Nepali of Jyamrung, in Dhading, sings the episode of Rama's exile — “Rama banabasa” — in Nepali, and the English subtitles are burned into the picture. The singer is recorded under his own name, and the catalogue does not claim him for any one community: the clip is here as the shared form of the genre, not as a Gurung example. It is a field video of one singer, not a staged dance by a troupe, and the Tamu-language Charitra above shows what Gurung troupes do with the same dance-drama.
 
-[[media:charitra-rama-banabasa]]
-
 ## [ne] चरित्र र साझा पाङ्दुरे मञ्च
 
 चरित्र एउटै समुदायको होइन। मध्य नेपालमा “पाङ्दुरे” भन्नाले बहुजातीय टोलीले देखाउने नाचहरूको समूह बुझिन्छ: सोरठी र चरित्र, एकल नाच झ्याउरे, ख्याली र चुड्का, र तिनसँगै चल्ने सङ्गीत र शब्द। टोली मिसिएका हुन्छन्। अगुवा नर्तक, कम्मरमा मादल बाँधेर नाच्ने, र महिला भूमिका नाच्ने मारुनी फरक जात र समुदायबाट आउँछन्, र नेपाली भाषाको चरित्र तिनको साझा रूप हो। गुरुङ गाउँको आफ्नै टोली हुन सक्छ, मगर वा क्षेत्री गाउँको पनि; एउटै प्रसंग सबैले नाच्न सक्छन्।
 
 तलको क्लिप त्यही साझा रूप देखाउँछ। धादिङको ज्याम्रुङका साने नेपालीले रामको बनबासको प्रसंग “राम बनबास” नेपालीमा गाउनुहुन्छ, र अंग्रेजी उपशीर्षक तस्बिरमै लेखिएका छन्। गायक आफ्नै नामले अभिलेख गरिएका छन्, र अभिलेखले उनलाई कुनै एउटा समुदायको दाबी गर्दैन: यो क्लिप यहाँ साझा रूपको उदाहरणका रूपमा छ, गुरुङ उदाहरणका रूपमा होइन। यो एउटा गायकको फिल्ड भिडियो हो, टोलीको मञ्च-प्रस्तुति होइन, र माथिको तामु-भाषी चरित्रले गुरुङ टोलीले त्यही नृत्य-नाटकसँग के गर्छ भन्ने देखाउँछ।
-
-[[media:charitra-rama-banabasa]]
 
 ## [en] Tungna, chhetu baja and the shepherd’s kit
 

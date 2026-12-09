@@ -134,11 +134,14 @@ the file and silences playback). The only script involved is `src/lib/media-cont
 inlined into the page head: it moves playback past a silent lead-in the first time the
 reader presses the browser's own play control.
 
-`content/listening.json` is a different catalogue: recordings of Tamu speech and
-Gurung song that belong to other archives. Each entry keeps the holder, place, year,
-rights line and a link to the holding archive's own page, so the Listening room
-(`/listening`) can point at a recording without copying a file this project has no
-right to re-host. Nothing in it is played inline; the link does the work.
+`content/listening.json` holds the Listening room. `recordings` lists the ids from
+`media.json` that play on `/listening`, in order. `archive` describes the 1917
+Berlin discs in both languages (a title, an introduction and a note on access),
+and `archiveItems` has one entry per disc: inventory number, label in both
+languages, speaker, place, running time and the catalogue link. Those discs are
+not played here: the Lautarchiv releases its sound only under a signed use
+agreement, so the room lists what exists and links to the archive's own record
+for each disc.
 
 The notes carry the honest limits of the clip: where it was recorded, what kind of
 performance it is, and what it is not. A marker pointing at an id that does not exist

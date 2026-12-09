@@ -1721,6 +1721,62 @@ section {
   text-decoration: underline;
 }
 
+/* the 1917 discs: a list of material held by another archive */
+.archive-room {
+  margin-top: 4rem;
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+  max-width: 60rem;
+}
+.archive-room h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 1rem;
+}
+.archive-note {
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  border-left: 2px solid var(--border);
+  padding-left: 0.75rem;
+}
+.archive-list {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+.archive-list li {
+  display: grid;
+  grid-template-columns: 6.5rem 11rem 1fr 3.5rem auto;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+.archive-disc {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.archive-label,
+.archive-credit,
+.archive-duration {
+  color: var(--muted-foreground);
+}
+.archive-duration {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 700px) {
+  .archive-list li {
+    grid-template-columns: 1fr auto;
+    row-gap: 0.15rem;
+  }
+  .archive-label,
+  .archive-credit {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 900px) {
   .contribute-page {
     gap: 3.5rem;
