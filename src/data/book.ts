@@ -30,7 +30,7 @@ export const bookParts: BookPart[] = [
   },
   { key: "who", slugs: ["gurung-and-tamu", "clans", "population"] },
   { key: "origins", slugs: ["ancient-origins", "migrations", "khola-sothar"] },
-  { key: "homeland", slugs: ["ghandruk", "manang"] },
+  { key: "homeland", slugs: ["ghandruk", "manang", "the-old-gurung-house"] },
   {
     key: "culture",
     slugs: [
@@ -40,9 +40,11 @@ export const bookParts: BookPart[] = [
       "pae-arghun",
       "ghatu",
       "rodhi",
+      "gurung-wedding",
+      "gurung-songs",
     ],
   },
-  { key: "language", slugs: ["tamu-kyi", "tamu-kyi-and-kinship"] },
+  { key: "language", slugs: ["tamu-kyi", "tamu-kyi-and-kinship", "hearing-tamu-kyi"] },
   { key: "beyond", slugs: ["hill-economy-and-service", "gurkha-history", "united-kingdom"] },
 ];
 
