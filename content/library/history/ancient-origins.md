@@ -24,9 +24,9 @@ Open a language map of Nepal and Gurung sits inside the Sino-Tibetan family — 
 
 It is not. A language family says that these languages descend from a common ancestor at some depth of time, and that the speakers of the ancestor languages were in contact, or were the same people, at some point long before anyone wrote anything down. It does not say where those speakers lived, when they separated, or that anyone today is the direct descendant of the people who spoke the ancestor. Languages can spread across a population without replacing it, and populations can change language without moving at all.
 
-The map invites exactly that mistake, which is why the first thing this chapter has to do is refuse it. A Gurung reader looking for origins will find a family tree, and the tree is real; what is not real is the straight line from a branch on the tree to a village in Lamjung. The next question is therefore not "where on the tree" but "what kind of evidence could say more".
+The map invites exactly that mistake, and the first thing to do is refuse it. A Gurung family tree is real; what is not real is the straight line from a branch on the tree to a village in Lamjung. The next question is therefore not "where on the tree" but "what kind of evidence could say more".
 
-The misreading is common enough to have a shape. A reader sees Gurung placed beside Tamang and Thakali, concludes that the three were once one people, and then looks for the valley where that people lived. Nepal's linguistic surveys encourage the mistake by presenting families as trees with branches, which is accurate for languages and misleading for communities, since a community can change its language and a language can outlive the community that named it.
+The misreading has a shape. Gurung placed beside Tamang and Thakali invites the conclusion that the three were once one people, and then a search for the valley where that people lived. Nepal's linguistic surveys encourage the mistake by presenting families as trees with branches, which is accurate for languages and misleading for communities, since a community can change its language and a language can outlive the community that named it.
 
 ## [ne] भाषा जनसङ्ख्या होइन
 
@@ -46,9 +46,9 @@ Each kind of evidence answers a different question. Archaeology can date a wall 
 
 Each also has its own characteristic error. A radiocarbon date can come from a disturbed layer. A loanword can have been borrowed twice, or borrowed back. A genealogy can be polished for prestige, or shortened to hide a servile origin. A genetic sample can be too small, or drawn from a group that is not representative. None of these errors is a reason to discard the evidence; each is a reason to keep the kinds apart and to say which one is speaking.
 
-What would a good origin claim look like? It would need a dated site, a reconstructed vocabulary with a plausible homeland, a genetic sample large enough to mean something, and an oral tradition recorded independently in several places. Those four would have to agree. Nothing in the current literature assembles them, which is why this chapter describes the state of the question rather than answering it.
+What would a good origin claim look like? It would need a dated site, a reconstructed vocabulary with a plausible homeland, a genetic sample large enough to mean something, and an oral tradition recorded independently in several places. Those four would have to agree. Nothing in the current literature assembles them, so the question stays open.
 
-The distinction between a hypothesis and a finding is what a reader needs to carry away. A hypothesis can be interesting, useful and wrong; a finding has survived an attempt to disprove it. Most of what circulates about Gurung origins is hypothesis presented as finding, and the correction is not to replace it with a different certainty but to restore the label.
+A hypothesis can be interesting, useful and wrong; a finding has survived an attempt to disprove it. Most of what circulates about Gurung origins is hypothesis presented as finding, and the correction is not to replace it with a different certainty but to restore the label.
 
 ## [ne] फरक प्रमाणका किसिम
 
@@ -70,7 +70,7 @@ Claims of a Yellow River connection, a Tibetan Plateau origin or descent from th
 
 The temptation to settle it is strong, because a community that has been told for two centuries that it came from somewhere else wants to know where. There is also a political edge to the question, since origin claims are used to argue about who is indigenous to which land. The honest answer is that the question is open, and the reason is not caution but the state of the ground — which is the next thing to look at.
 
-Absence of evidence is not evidence of absence, and this chapter does not claim that the Gurung have no ancient history. It claims something narrower and more useful: that the specific propositions in circulation — a named homeland, a single migration, descent from a named ancient population — have not been demonstrated. A reader is free to believe them; a reader is not free to call them established.
+Absence of evidence is not evidence of absence. The Gurung have an ancient history; what the record does not show is narrower: that the specific propositions in circulation — a named homeland, a single migration, descent from a named ancient population — have not been demonstrated. A reader is free to believe them; a reader is not free to call them established.
 
 ## [ne] के अनिर्णीत छ
 
@@ -138,7 +138,7 @@ The useful question is therefore not when the Gurung reached Nepal but how the g
 
 Relative and absolute dating answer different questions. A sequence can tell you that a wall is older than a floor without telling you what year either was built; a single radiocarbon date can anchor a sequence but only if the sample is clean. The Gurung past has plenty of sequence and almost no anchors, which is why the dating question keeps returning and why the next chapter turns to movement instead.
 
-The distinction matters for how the rest of the book is read. Chapters that follow describe clans, villages and rituals that can be dated in decades; this one describes a depth of time that can only be dated in centuries, and the two should not be confused when a reader puts the book down and repeats what it says.
+Clans, villages and rituals can be dated in decades; the depth of time described here can only be dated in centuries, and the two should not be confused.
 
 ## [ne] दस्तावेजबिना बसाइँसराइको मिति
 

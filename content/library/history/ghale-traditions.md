@@ -36,7 +36,7 @@ Evans को कोह्ला अनुसन्धानले पुर्�
 
 ## [en] A collection still to deepen
 
-Local lineage accounts, historical documents and settlement evidence should remain distinguishable. This archive does not invent a list of rulers or turn variations in community tradition into one universal chronology.
+Local lineage accounts, historical documents and settlement evidence stay distinguishable. No list of rulers is invented, and variations in community tradition are not flattened into one universal chronology.
 
 ## [ne] अझ गहिरो गर्न बाँकी सङ्ग्रह
 

@@ -28,7 +28,7 @@ Ask a Gurung family where they are from and the answer often arrives as a clan n
 
 A clan is a group of families who trace descent through the father's line to a shared ancestor, and that membership has traditionally decided who may marry whom, which ritual duties a family carries and how people introduce themselves to one another. It is not a club you join or a label you choose. Membership is inherited, it arrives with obligations, and it follows a person from birth through marriage to the funeral rites that place them back among their ancestors.
 
-That is why the clan is the right place for this book to begin its account of Gurung society. A village is a place people live; a clan is a set of people who owe each other things across villages, across districts and now across countries. Everything else in this chapter follows from that single fact.
+The clan is the right place to begin an account of Gurung society. A village is a place people live; a clan is a set of people who owe each other things across villages, across districts and now across countries. Everything else in this chapter follows from that single fact.
 
 ## [ne] क्ले भनेको के हो
 
@@ -50,7 +50,7 @@ A third list, in the vamshavalis Macfarlane examined, gives exactly sixteen name
 
 Three lists, then, and none of them quite agrees with the others. The four and the sixteen are not a tidy taxonomy that everyone remembers the same way; they are accounts recorded at different times, in different valleys, from people with different reasons for telling them. That disagreement is not a defect in the record. It is the record.
 
-The lists are also a reminder of how much of this knowledge was recorded by outsiders. Bista was a Nepali anthropologist writing in the twentieth century; Pignède was a French ethnographer in the 1950s; Macfarlane worked in the 1970s with Indrabahadur Gurung, whose own knowledge of the vamshavalis shaped what could be read. The names in the lists therefore passed through several languages before reaching this page, and each passage left its mark on the spelling.
+The lists are also a reminder of how much of this knowledge was recorded by outsiders. Bista was a Nepali anthropologist writing in the twentieth century; Pignède was a French ethnographer in the 1950s; Macfarlane worked in the 1970s with Indrabahadur Gurung, whose own knowledge of the vamshavalis shaped what could be read. The names in the lists therefore passed through several languages before reaching print, and each passage left its mark on the spelling.
 
 ## [ne] चार जात र सोर्ह जात
 
@@ -70,7 +70,7 @@ Later writers tried to arrange those lists into an order, and in the twentieth c
 
 Researchers and many Gurungs have questioned it. Some argue that the ranking was shaped by the Hindu caste ideas of the Nepali state rather than by any older Tamu custom — that a society which regulated marriage by clan, not by caste, was given a hierarchy it had never needed. Others observe that the ranking appears in colonial and Nepali administrative writing before it appears in village practice. Macfarlane and Gurung's guide treats the issue as local history and ongoing discussion rather than settled fact, which is the right register for a question this old and this close to people's standing.
 
-A ranking built from outside ideas is still a ranking people live with, and that is why the argument has not gone away. What matters for a reader coming to this cold is that the lists and their order are evidence of a debate, not a table of social rank that can be trusted at a glance. And the next question is not what the list says but what these names do today.
+A ranking built from outside ideas is still a ranking people live with, and that is why the argument has not gone away. The lists and their order are evidence of a debate, not a table of social rank that can be trusted at a glance. And the next question is not what the list says but what these names do today.
 
 ## [ne] विवादित श्रेणी
 

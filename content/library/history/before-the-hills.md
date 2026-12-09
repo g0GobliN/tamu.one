@@ -81,7 +81,7 @@ Genetic studies of Himalayan populations are beginning to describe deep connecti
 
 ## [en] How to hold the two together
 
-This library does not ask readers to choose between the pye and the laboratory. It asks them to notice what each is for. The pye carries names, places and obligations; it tells a family which ancestors it belongs to and which duties it inherits. Archaeology, linguistics and genetics describe materials, words and bodies, and they are strongest when they are modest about their limits. Where the two meet — a remembered settlement that turns out to have real ruins, a loanword that matches a trade route, a genealogy that matches a pattern of kinship — the convergence is worth recording. Where they do not meet, the gap should stay visible rather than being filled with confident invention.
+The pye and the laboratory answer different questions, and neither replaces the other. The pye carries names, places and obligations; it tells a family which ancestors it belongs to and which duties it inherits. Archaeology, linguistics and genetics describe materials, words and bodies, and they are strongest when they are modest about their limits. Where the two meet — a remembered settlement that turns out to have real ruins, a loanword that matches a trade route, a genealogy that matches a pattern of kinship — the convergence is worth recording. Where they do not meet, the gap should stay visible rather than being filled with confident invention.
 
 ## [ne] दुवैलाई सँगै कसरी राख्ने
 

@@ -62,7 +62,7 @@ That makes the 1947 agreement a live document rather than a historical one. Its 
 
 There is no official breakdown of the Indian Army's Gorkha regiments by caste or ethnicity. The best ethnic figures in the public record come from British Army selection in 2009–10, where Gurungs were about 18 per cent of applicants and 22 per cent of those passing central selection. Those numbers describe British recruitment, not Indian, and the two systems have separate selection, separate regiments and separate pension arrangements.
 
-So this chapter cannot say how many Gurungs serve in the Indian Army today. It can say that the regiments Gurungs joined in the nineteenth century are the same regiments, with the same battle honours, that recruit their great-grandsons; that the pension line runs through Pokhara and Dharan; and that the 1947 agreement, drafted in a year of partition, is still the document that decides whether a young man from a hill village can enlist at all.
+No published figure gives the number of Gurungs in the Indian Army today. What can be said is that the regiments Gurungs joined in the nineteenth century are the same regiments, with the same battle honours, that recruit their great-grandsons; that the pension line runs through Pokhara and Dharan; and that the 1947 agreement, drafted in a year of partition, is still the document that decides whether a young man from a hill village can enlist at all.
 
 ## [ne] सन् १९४७ को सम्झौता
 

@@ -72,11 +72,11 @@ Pettigrew ले एउटा कर्मकाण्डी आत्मा-य
 
 No map in this collection plots a definitive migration line. The exact starting points, dates and path of ancient population movements remain unresolved.
 
-That is a modest conclusion for a chapter about migration, and it is the right one. A map with an arrow on it would be a claim about evidence that does not exist, and arrows have a way of becoming facts once they are printed. The rule this archive follows is that a route may only be drawn where there is an attributed source, a proposed period and an explicit statement of uncertainty, so that a reader can see what is being claimed and by whom.
+That is a modest conclusion for a chapter about migration, and it is the right one. A map with an arrow on it would be a claim about evidence that does not exist, and arrows have a way of becoming facts once they are printed. The rule is that a route may only be drawn where there is an attributed source, a proposed period and an explicit statement of uncertainty, so that what is claimed, and by whom, stays visible.
 
 What can be described with confidence is not the route but the country it crossed, and that country explains a great deal about how the movement happened. Terrain sets the options. People move along valleys, through passes, to pastures, and towards markets, and the shape of the hills decides which of those is possible in a given generation.
 
-Maps of migration are politically loaded in Nepal, because a group's claim to a place can rest on having arrived first. A published arrow is treated as proof of priority, and priority is treated as proof of right. That is precisely why this archive declines to draw one: the absence of an arrow is not a statement that nobody moved, but a refusal to manufacture a claim that would then be used in an argument it cannot settle.
+Maps of migration are politically loaded in Nepal, because a group's claim to a place can rest on having arrived first. A published arrow is treated as proof of priority, and priority is treated as proof of right. That is precisely why no arrow is drawn: its absence is not a statement that nobody moved, but a refusal to manufacture a claim that would then be used in an argument it cannot settle.
 
 ## [ne] अनिश्चितताको नक्सा
 
@@ -126,7 +126,7 @@ Land ran out as households divided inheritances: each generation split the field
 
 Each of these has a different rhythm: the slow pressure of inheritance, the sudden shock of disaster, the planned move of a soldier's family. The community's history is the sum of them. The same family may have moved four times in a century for four different reasons, and the story it tells about itself usually picks the most dignified one — the famine becomes "the year the land failed", the flight from a tax becomes "the year we came to this valley".
 
-That is not dishonesty. It is how families make a history usable, and a reader who wants the reasons rather than the story has to look at the records.
+That is not dishonesty. It is how families make a history usable, and the reasons lie in the records rather than in the story.
 
 Inheritance is the quietest of the pressures and the most relentless. A holding that feeds one family feeds four poorly when divided among four sons, and the fourth son has to leave or starve. Multiply that by two generations and a village's land is fragmented into strips too small to plough, which is why emigration from the hills is not a recent response to modern life but an old response to arithmetic.
 
