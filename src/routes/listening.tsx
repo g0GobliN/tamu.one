@@ -7,7 +7,7 @@ export const Route = createFileRoute("/listening")({
   head: () =>
     pageHead(
       "Listening room",
-      "Recordings of Tamu Kyi speech and Gurung song, held by the archives that made them, with the rights of each stated plainly.",
+      "Six recordings of Tamu Kyi speech, Gurung song and drumming that play on this site, each with its performer, place, date and licence.",
       "/listening",
     ),
   component: Listening,
