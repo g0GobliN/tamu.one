@@ -34,7 +34,7 @@ A klepri is not elected, appointed or licensed. The role is usually inherited wi
 
 ## [en] Knowledge kept in a lineage
 
-The knowledge is not public. Some recitations are regarded as sacred and are not to be performed outside their proper context; some names and sequences are kept within a specialist family; and the authority to perform a rite is tied to the lineage that holds it. This has protected the tradition from casual appropriation, but it has also made it vulnerable: when a lineage dies out or a specialist emigrates, the knowledge can go with them. Documentation projects face a genuine ethical problem here, because recording a text can preserve it and also remove it from the control of the people who own it. The approach taken by this library is to describe the role and the practice without publishing ritual formulas.
+The knowledge is not public. Some recitations are regarded as sacred and are not to be performed outside their proper context; some names and sequences are kept within a specialist family; and the authority to perform a rite is tied to the lineage that holds it. This has protected the tradition from casual appropriation, but it has also made it vulnerable: when a lineage dies out or a specialist emigrates, the knowledge can go with them. Documentation projects face a genuine ethical problem here, because recording a text can preserve it and also remove it from the control of the people who own it. This account describes the role and the practice without publishing ritual formulas.
 
 ## [ne] वंश-लहरमा राखिएको ज्ञान
 

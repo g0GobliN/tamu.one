@@ -58,7 +58,7 @@ In some places Buddhist lamas take part or perform the rite instead, and Stan Mu
 
 That is the practical logic behind what looks like duplication. When the cost of failure is a wandering soul, a family does not ask which ritual is the correct one; it asks whether any has been left out. The answer, in many households, is that the shaman's chant and the lama's reading are not alternatives but two halves of a single duty.
 
-Who exactly performs which part varies by place and by the specialists available, which is why the next section is about the gathering rather than about a fixed liturgy.
+Who exactly performs which part varies by place and by the specialists available, which is why the gathering matters more than a fixed liturgy.
 
 The drum carries the chant, and it also allows the audience to follow. Listeners who know the sequence can hear where the specialist has reached, and a mistake is audible to them before it is visible to a visitor.
 

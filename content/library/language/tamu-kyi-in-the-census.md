@@ -54,7 +54,7 @@ Neither census measures proficiency. The question asks which language a person r
 
 This is not a technicality. A man who grew up hearing Tamu Kyi, understands most of what his grandmother says and answers her in Nepali is a speaker by one measure and not by another. A child who learns the language at home and loses it at school is counted once, at the age of whatever answer the household gave that year. The census produces a snapshot of reported identity; it cannot produce a map of ability.
 
-That is why the chapters on schooling and on language use in the community matter alongside these figures. They ask different questions — who speaks to whom, in which room, about what — and the answers cannot be derived from a national total. The census tells you how many people claim the language. It cannot tell you how many could use it tomorrow.
+That is why schooling and everyday language use matter alongside these figures. They ask different questions — who speaks to whom, in which room, about what — and the answers cannot be derived from a national total. The census tells you how many people claim the language. It cannot tell you how many could use it tomorrow.
 
 ## [en] How to quote these figures
 
@@ -92,7 +92,7 @@ Do not divide the speaker count by the population count and call the result a pe
 
 यो प्राविधिक कुरा मात्र होइन। तामु क्यि सुनेर हुर्केको, हजुरआमाले भनेको धेरै बुझ्ने तर उहाँलाई नेपालीमा जवाफ दिने मानिस एउटा मापनले बोल्ने र अर्कोले नबोल्ने ठहर्छ। घरमा भाषा सिकेर विद्यालयमा गुमाउने बच्चा त्यो वर्ष घरले दिएको जवाफअनुसार एक पटक गनिन्छ। जनगणनाले बताइएको पहिचानको तस्बिर दिन्छ; क्षमताको नक्सा दिन सक्दैन।
 
-त्यसैले विद्यालय र समुदायमा भाषा-प्रयोगबारेका अध्याय यी अङ्कसँगै महत्त्वपूर्ण हुन्छन्। तिनले फरक प्रश्न सोध्छन् — कसले कससँग, कुन कोठामा, केबारे बोल्छ — र तिनका जवाफ राष्ट्रिय जोडबाट निकाल्न सकिँदैन। जनगणनाले कति मानिसले भाषाको दाबी गर्छ भन्ने बताउँछ। भोलि कति मानिसले यो प्रयोग गर्न सक्छन् भन्ने बताउन सक्दैन।
+त्यसैले विद्यालय र समुदायमा भाषा-प्रयोग यी अङ्कसँगै महत्त्वपूर्ण हुन्छन्। तिनले फरक प्रश्न सोध्छन् — कसले कससँग, कुन कोठामा, केबारे बोल्छ — र तिनका जवाफ राष्ट्रिय जोडबाट निकाल्न सकिँदैन। जनगणनाले कति मानिसले भाषाको दाबी गर्छ भन्ने बताउँछ। भोलि कति मानिसले यो प्रयोग गर्न सक्छन् भन्ने बताउन सक्दैन।
 
 ## [ne] यी अङ्क कसरी उद्धृत गर्ने
 

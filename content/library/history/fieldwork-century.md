@@ -83,7 +83,7 @@ One of the distinctive strengths of Gurung research is its duration. Sarah Harri
 
 ## [en] Who writes now
 
-The most important change of the last generation is that Gurungs increasingly write their own history. Mani Raj Gurung’s work on power, knowledge and identity, Shanti Gurung’s research on death rituals, Tek Bahadur Gurung’s comparative study of Tamu and Naxi origins, and a growing body of Nepali-language community history are reshaping the field. These writers have access that outsiders lack: family memory, ritual knowledge, language and the trust of elders. They also face pressures that outsiders do not, including community expectations about what should and should not be published. The best scholarship now treats them as colleagues rather than informants, and this library’s community-review line exists for the same reason.
+The most important change of the last generation is that Gurungs increasingly write their own history. Mani Raj Gurung’s work on power, knowledge and identity, Shanti Gurung’s research on death rituals, Tek Bahadur Gurung’s comparative study of Tamu and Naxi origins, and a growing body of Nepali-language community history are reshaping the field. These writers have access that outsiders lack: family memory, ritual knowledge, language and the trust of elders. They also face pressures that outsiders do not, including community expectations about what should and should not be published. The best scholarship now treats them as colleagues rather than informants, and a community review of what is published serves the same end.
 
 ## [ne] अहिले कसले लेख्छ
 

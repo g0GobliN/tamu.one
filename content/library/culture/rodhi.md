@@ -160,7 +160,7 @@ The older guide discusses criticism of Rodhi and the effect of young people leav
 
 Neither source proves that Rodhi has disappeared everywhere or that one cause explains change in every place. A tradition can flourish in one valley and be finished in another, and a particular place needs its own study rather than a national verdict.
 
-What the sources do show is a pattern met elsewhere in Gurung history: an institution embedded in work, housing and neighbourliness struggles when all three change at once, and adapts by becoming something more deliberate and less ordinary.
+What the sources do show is a pattern met across Gurung history: an institution embedded in work, housing and neighbourliness struggles when all three change at once, and adapts by becoming something more deliberate and less ordinary.
 
 Which raises the question of how it should be remembered.
 
@@ -178,7 +178,7 @@ A study of one ward in one district is also a corrective to the assumption that 
 
 कुनै पनि स्रोतले रोधी सबैतिर हरायो वा एउटै कारणले सबै ठाउँमा परिवर्तन भयो भन्ने प्रमाण दिँदैन। त्यो संयम निष्क्रियता होइन। परम्परा एउटा उपत्यकामा फस्टाइरहेको र अर्कोमा सकिएको हुन सक्छ, र कुनै ठाउँबारे जान्न चाहनेलाई त्यही स्थानीय अध्ययन चाहिन्छ, राष्ट्रिय फैसला होइन।
 
-स्रोतले देखाउने ढाँचा यही पुस्तकका अरू अध्यायमा परिचित छ: काम, आवास र छिमेकसँग बाँधिएको संस्था तीनै एकैचोटि बदलिँदा सङ्घर्ष गर्छ, र अझ जानाजान र अझ कम साधारण बनेर मिलाउँछ।
+स्रोतले देखाउने ढाँचा गुरुङ इतिहासभर परिचित छ: काम, आवास र छिमेकसँग बाँधिएको संस्था तीनै एकैचोटि बदलिँदा सङ्घर्ष गर्छ, र अझ जानाजान र अझ कम साधारण बनेर मिलाउँछ।
 
 यसले यो प्रश्न उठाउँछ: यसलाई कसरी सम्झिने।
 

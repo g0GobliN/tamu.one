@@ -176,9 +176,9 @@ Ritual knowledge is property as well as vocation, and the two are hard to separa
 
 That creates a genuine tension for archives, and it is worth naming rather than resolving. Publishing a text can preserve it and can also remove it from the control of the people who hold it. The interests are real on both sides: a scholar wants the record to exist, a specialist wants the knowledge to remain his, and a community may want both at once.
 
-The position this library takes is to describe the existence and purpose of the rites, to name the specialists and their roles, and not to reproduce ritual formulae or step-by-step instructions. Anyone who wants the knowledge itself should seek out a specialist, with the respect and reciprocity the relationship requires — which includes being prepared to pay, to wait, and to be told no.
+This account describes the existence and purpose of the rites, to name the specialists and their roles, and not to reproduce ritual formulae or step-by-step instructions. Anyone who wants the knowledge itself should seek out a specialist, with the respect and reciprocity the relationship requires — which includes being prepared to pay, to wait, and to be told no.
 
-The largest of those rites, the one staged for a death and lasting for days, has a chapter of its own.
+The largest of those rites is staged for a death and lasts for days.
 
 ## [ne] पारिश्रमिक, गोपनीयता र सम्मान
 
@@ -188,7 +188,7 @@ The largest of those rites, the one staged for a death and lasting for days, has
 
 यहाँको अडान: विधिको अस्तित्व र उद्देश्य वर्णन गर्ने, विशेषज्ञ र तिनका भूमिकाको नाम लिने, तर कर्मकाण्डी सूत्र वा चरण-दर-चरण निर्देशन नदोहोर्‍याउने। ज्ञान आफैँ चाहिनेले सम्बन्धले माग्ने सम्मान र पारस्परिकतासहित विशेषज्ञ खोज्नुपर्छ — जसमा तिर्न तयार हुनु, पर्खन तयार हुनु, र "अहिले दिइँदैन" भन्ने जवाफ सुन्न तयार हुनु पर्छ।
 
-तीमध्ये सबैभन्दा ठूलो विधि, मृत्युपछि दिनौँ चल्ने, को आफ्नै अध्याय छ।
+तीमध्ये सबैभन्दा ठूलो विधि मृत्युपछि दिनौँ चल्छ।
 
 पारिश्रमिकको एक हिस्सा कपडा वा अन्नमा तिरिन्छ, र त्यो पनि अभिलेख हो: कुन घरले के दियो भन्ने कुरा सम्बन्धको हिसाबकिताबमा लेखिन्छ। ज्ञानको मोल नगदमा कम, सम्बन्धमा बढी हुन्छ, र त्यही असमानता नै यो पेसा टिकाउने वा घटाउने कुरा हो।
 

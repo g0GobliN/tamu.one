@@ -23,7 +23,7 @@ summaryNe: पुर्ख्यौली बस्तीदेखि आजस�
 
 ## [en] How to read this timeline
 
-Early Gurung history comes mostly from oral tradition (pye), place memory and archaeology, so early dates are approximate. From the eighteenth century onward, written records of the Nepali state and later scholarly research give firmer dates. Each period below links to a deeper article in this library.
+Early Gurung history comes mostly from oral tradition (pye), place memory and archaeology, so early dates are approximate. From the eighteenth century onward, written records of the Nepali state and later scholarly research give firmer dates.
 
 ## [ne] यो समयरेखा कसरी पढ्ने
 

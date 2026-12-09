@@ -55,7 +55,7 @@ The recitation is also a geography. Versions name a northern country, passes, ri
 
 ## [en] What a genealogy cannot prove
 
-The opening genealogy cannot date the Gurung, locate a single homeland or demonstrate descent from a named ancient population. It can show how the community understands itself, which relationships it treats as fundamental and which obligations it expects to survive death. That is not a lesser kind of knowledge; it is a different kind, and it is the kind that the rest of this library has to keep in view when it uses archaeological dates, Chinese and Tibetan records, or colonial ethnography. The pye is the community's own account of itself, and it deserves to be quoted as that rather than mined for a date it never claimed to contain.
+The opening genealogy cannot date the Gurung, locate a single homeland or demonstrate descent from a named ancient population. It can show how the community understands itself, which relationships it treats as fundamental and which obligations it expects to survive death. That is not a lesser kind of knowledge; it is a different kind, and it is the kind that the rest of this history has to keep in view when it uses archaeological dates, Chinese and Tibetan records, or colonial ethnography. The pye is the community's own account of itself, and it deserves to be quoted as that rather than mined for a date it never claimed to contain.
 
 ## [ne] वंशावलीले के प्रमाणित गर्न सक्दैन
 
