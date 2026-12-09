@@ -1,5 +1,25 @@
 [
   {
+    "id": "gurung-speech-sample-grn",
+    "kind": "audio",
+    "src": "/media/gurung-speech-sample-grn.mp3",
+    "duration": "0:32",
+    "titleEn": "Gurung speech: an excerpt from “The Two Roads”",
+    "titleNe": "गुरुङ बोली: “दुई बाटो”को अंश",
+    "summaryEn": "Thirty-two seconds of spoken Gurung, Lamjung variety, from a recording made in Nepal.",
+    "summaryNe": "नेपालमा गरिएको रेकर्डिङबाट लामजुङ बोलीको बत्तीस सेकेन्ड बोलिने गुरुङ।",
+    "performer": "Unnamed speakers of Gurung (Lamjung)",
+    "place": "Lamjung, Nepal",
+    "date": "Undated",
+    "rightsHolder": "Global Recordings Network",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://globalrecordings.net/en/language/4159",
+    "sourceLabel": "Global Recordings Network, Gurung: Lamjung language recordings",
+    "noteEn": "An excerpt cut from a two minute thirty second programme, not the whole recording, and shortened here to a sample. The words are a Bible story translated into Gurung for evangelism, not a traditional Tamu text, and the speakers are not named. It is here as plain evidence of how the language sounds. The file is re-encoded to a smaller size; the sound is otherwise unaltered.",
+    "noteNe": "दुई मिनेट तीस सेकेन्डको कार्यक्रमबाट काटिएको अंश, पूरा रेकर्डिङ होइन, र यहाँ नमुनाका रूपमा छोटो पारिएको। शब्द गुरुङमा अनुवाद गरिएको बाइबलको कथा हो, परम्परागत तामु पाठ होइन, र बोल्नेहरूको नाम छैन। भाषा कस्तो सुनिन्छ भन्ने सीधा प्रमाणका रूपमा यहाँ राखिएको। फाइल सानो आकारमा पुनः इन्कोड गरिएको छ; आवाज अरू बदलिएको छैन।"
+  },
+  {
     "id": "charitra-tamu-song",
     "kind": "audio",
     "src": "/media/charitra-tamu-raksha-gare-saraswati.mp3",
