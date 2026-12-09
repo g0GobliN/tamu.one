@@ -25,7 +25,7 @@ sources:
   - world
   - ghale
 titleEn: What the ethnographers actually argued
-summaryEn: Bista, Pignède, Höfer, Messerschmidt and Mumford are cited everywhere in writing about Gurungs, often for conclusions they did not reach. This chapter sets out what each of them studied, what they claimed, where they disagreed and why it still matters.
+summaryEn: Bista, Pignède, Höfer, Messerschmidt and Mumford are cited everywhere in writing about Gurungs, often for conclusions they did not reach. What each studied, what each claimed, where they disagreed, and why it still matters.
 titleNe: नृवंशविद्हरूले वास्तवमा के तर्क गरे
 summaryNe: बिष्ट, पिग्नेड, हेफर, मेसर्समिट र ममफोर्डलाई गुरुङबारेको लेखाइमा जताततै उद्धृत गरिन्छ — प्रायः तिनले नपुर्‍याएको निष्कर्षका लागि। तिनले के अध्ययन गरे, के दाबी गरे र कहाँ असहमत भए भन्ने जान्नु अझै महत्त्वपूर्ण छ।
 ---
@@ -34,17 +34,17 @@ summaryNe: बिष्ट, पिग्नेड, हेफर, मेसर्
 
 In 1958 a young French anthropologist stepped off the bus at the western end of the Gurung homeland, walked up to a village called Mohoriya, and stayed for five months. He was twenty-six. He died before he could revise what he wrote, and the book he left behind is still the one every later writer on Gurungs has to argue with.
 
-His name was Bernard Pignède. Between 1958 and the present the Gurungs have been studied by a French structuralist, a Nepali national surveyor, an Austrian-born legal historian, an American ecological anthropologist, a reflexive ethnographer of religion, a Cambridge demographer and a Finnish musicologist, among others. That density is a gift: a reader can compare accounts, set one against another, and watch interpretations change.
+His name was Bernard Pignède. Between 1958 and the present the Gurungs have been studied by a French structuralist, a Nepali national surveyor, an Austrian-born legal historian, an American ecological anthropologist, a reflexive ethnographer of religion, a Cambridge demographer and a Finnish musicologist, among others. That density is a gift: accounts can be compared, set against one another, and interpretations watched as they change.
 
 It is also a hazard. Writers on Gurungs routinely cite Pignède for the four-jat model, Bista for the clan lists, Höfer for caste and Messerschmidt for village change, often without noticing that these authors were answering different questions, working in different places and disagreeing with one another. A quotation lifted from its argument becomes a fact; a fact repeated often enough becomes a tradition. The arguments are worth putting back.
 
-The writers are taken in rough chronological order, and each is asked the same question: what did they set out to explain, what did they find, and what did they get wrong or leave out? The answer is not a scorecard. Every one of these works is still useful, and every one has to be read with its limits in view. The first is the book most readers met first, the one that gave them the names.
+Roughly chronological, the writers answer the same question: what did they set out to explain, what did they find, and what did they get wrong or leave out? The answer is not a scorecard. Every one of these works is still useful, and every one has to be read with its limits in view. The first gave most readers the names.
 
 ## [en] Bista, 1967: the book everyone borrowed from
 
 Dor Bahadur Bista's _People of Nepal_, first published in 1967, was the first book to describe Nepal's ethnic groups for a general readership, and for decades it was the most accessible source in English on Gurungs. Bista was a Nepali anthropologist writing for a national and international audience, and his book is a compendium: each chapter introduces a group, its language, its home area, its clans, its festivals and its customs. Many later writers, foreign scholars included, took their basic facts from it.
 
-For Gurungs his importance is specific. He printed the four clan names and a list of eighteen sora-jat names introduced by the word "include"; he described the Ghale pads (the chiefly houses), the chiva head houses and the role of the headmen; and he gave the ethnographic detail that made the four/sixteen scheme visible to readers who had never been to the hills. Much of the vocabulary of later discussion — pad, chiva, the names of the groupings — comes through him.
+For Gurungs his importance is specific. He printed the four clan names and a list of eighteen sora-jat names introduced by the word "include"; he described the Ghale pads (the chiefly houses), the chiva head houses and the role of the headmen; and he gave the ethnographic detail that made the four/sixteen scheme visible to people who had never been to the hills. Much of the vocabulary of later discussion — pad, chiva, the names of the groupings — comes through him.
 
 His limits are the limits of the genre. A national compendium cannot do justice to local variation, and Bista generalised from a limited number of informants and locations. He hedged on the sixteen, noting that the category now contained more than sixteen clans, but the list he printed was treated by later writers as definitive. He was also writing at a moment when the Nepali state's categories were being standardised, so his descriptions sometimes reflect the official view of who a group was as much as the community's own account. None of this makes the book dispensable. It makes it a starting point that has to be checked — which is exactly what the next researcher did, in one village, with a notebook and a question Bista never asked.
 
@@ -108,23 +108,23 @@ They disagree on three questions that still matter. The first is whether the fou
 
 A few rules follow from all this, and they are the real reason to know these books. Cite Bista for what Bista reported, not for what he is assumed to have proved. Cite Pignède for the model and for his doubts about it. Cite Höfer for the legal construction of caste, not for village life. Cite Messerschmidt for practice and change, and for the negative evidence about the char/sora duality. Cite Mumford for the northern religious dialogue and for a method, not for the whole homeland. Cite Macfarlane and Gurung for demography and the long view, and Harrison and Macfarlane for change over time. Cite Kuroda, Pettigrew and Moisala for religion, gender and performance. Cite Strickland and Turin for the Pe.
 
-And cite Gurung scholars as scholars, not as native informants. Mani Raj Gurung's study of power, knowledge and identity is a critique of the whole tradition of writing about Gurungs, including the assumption that the community is a stable object to be described. That critique is now part of the record, and any honest history has to answer it — which is what the next chapters try to do.
+And cite Gurung scholars as scholars, not as native informants. Mani Raj Gurung's study of power, knowledge and identity is a critique of the whole tradition of writing about Gurungs, including the assumption that the community is a stable object to be described. That critique is now part of the record, and any honest history has to answer it.
 
 ## [ne] लेखकहरूबारे अध्याय किन
 
 सन् १९५८ मा एक कान्छा फ्रेन्च नृवंशविद् मातृभूमिको पश्चिमी छेउमा बसबाट ओर्लिए, मोहोरिया भन्ने गाउँसम्म हिँडे, र पाँच महिना बसे। उनी छब्बीस वर्षका थिए। आफूले लेखेको कुरा सुधार्न नपाई उनको मृत्यु भयो, र उनले छोडेको पुस्तक अझै त्यही हो जससँग पछिका हरेक गुरुङ-लेखकले बहस गर्नुपर्छ।
 
-उनको नाम बर्नार्ड पिग्नेड थियो। सन् १९५८ देखि आजसम्म गुरुङको अध्ययन एक फ्रेन्च संरचनावादी, एक नेपाली राष्ट्रिय सर्वेक्षक, अस्ट्रियामा जन्मेका कानुन-इतिहासकार, एक अमेरिकी पारिस्थितिक नृवंशविद्, धर्मका आत्मचिन्तक नृवंशविद्, क्याम्ब्रिजका जनसाङ्ख्यिकविद् र फिनल्यान्डकी सङ्गीतविद्ले गरेका छन्। त्यो घनत्व वरदान हो: पाठकले विवरण तुलना गर्न, एकलाई अर्कोसँग जाँच्न र व्याख्या कसरी बदलियो देख्न सक्छ।
+उनको नाम बर्नार्ड पिग्नेड थियो। सन् १९५८ देखि आजसम्म गुरुङको अध्ययन एक फ्रेन्च संरचनावादी, एक नेपाली राष्ट्रिय सर्वेक्षक, अस्ट्रियामा जन्मेका कानुन-इतिहासकार, एक अमेरिकी पारिस्थितिक नृवंशविद्, धर्मका आत्मचिन्तक नृवंशविद्, क्याम्ब्रिजका जनसाङ्ख्यिकविद् र फिनल्यान्डकी सङ्गीतविद्ले गरेका छन्। त्यो घनत्व वरदान हो: विवरण तुलना गर्न, एकलाई अर्कोसँग जाँच्न र व्याख्या कसरी बदलियो देख्न सकिन्छ।
 
-यो जोखिम पनि हो। गुरुङबारे लेख्नेहरूले पिग्नेडलाई चार जात मोडेलका लागि, बिष्टलाई क्ले-सूचीका लागि, हेफरलाई जातका लागि र मेसर्समिटलाई गाउँ-परिवर्तनका लागि नियमित उद्धृत गर्छन्, प्रायः यी लेखक फरक प्रश्नको उत्तर दिँदै थिए, फरक ठाउँमा काम गर्दै थिए र एक-अर्कासँग असहमत थिए भन्ने नदेखी। सन्दर्भबाट झिकिएको उद्धरण तथ्य बन्छ, र धेरै दोहोरिएको तथ्य परम्परा बन्छ। यो अध्याय तर्क फर्काउन खोज्छ।
+यो जोखिम पनि हो। गुरुङबारे लेख्नेहरूले पिग्नेडलाई चार जात मोडेलका लागि, बिष्टलाई क्ले-सूचीका लागि, हेफरलाई जातका लागि र मेसर्समिटलाई गाउँ-परिवर्तनका लागि नियमित उद्धृत गर्छन्, प्रायः यी लेखक फरक प्रश्नको उत्तर दिँदै थिए, फरक ठाउँमा काम गर्दै थिए र एक-अर्कासँग असहमत थिए भन्ने नदेखी। सन्दर्भबाट झिकिएको उद्धरण तथ्य बन्छ, र धेरै दोहोरिएको तथ्य परम्परा बन्छ। तर्क फर्काउनु आवश्यक छ।
 
-क्रम मोटामोटी कालक्रमिक छ, र हरेक लेखकका लागि सोध्ने प्रश्न एउटै छ: उनले के व्याख्या गर्न खोजे, के भेटे, र के गलत गरे वा छाडे? उत्तर अङ्कतालिका होइन। यी सबै काम उपयोगी छन्, र सबैलाई तिनका सीमासहित पढ्नुपर्छ। पहिलो त्यो पुस्तक हो जो धेरै पाठकले पहिले भेटे, र जसले तिनलाई नाम दियो।
+मोटामोटी कालक्रमिक क्रममा हरेक लेखकलाई एउटै प्रश्न सोधिन्छ: उनले के व्याख्या गर्न खोजे, के भेटे, र के गलत गरे वा छाडे? उत्तर अङ्कतालिका होइन। यी सबै काम उपयोगी छन्, र सबैलाई तिनका सीमासहित पढ्नुपर्छ। पहिलो त्यो पुस्तक हो जो धेरै पाठकले पहिले भेटे, र जसले तिनलाई नाम दियो।
 
 ## [ne] बिष्ट, १९६७: राष्ट्रिय सङ्ग्रह
 
 दोरबहादुर बिष्टको _People of Nepal_, पहिलो पटक सन् १९६७ मा प्रकाशित, नेपालका जातीय समूहबारे सामान्य पाठकका लागि लेखिएको पहिलो पुस्तक थियो, र दशकौँसम्म गुरुङबारे अङ्ग्रेजीमा सबैभन्दा सुलभ स्रोत रह्यो। बिष्ट राष्ट्रिय तथा अन्तर्राष्ट्रिय पाठकका लागि लेख्ने नेपाली नृवंशविद् थिए, र उनको पुस्तक सङ्ग्रह हो: हरेक अध्यायले एउटा समूह, त्यसको भाषा, बसोबास, क्ले, चाड र चलन चिनाउँछ। धेरै पछिका लेखक, विदेशी विद्वान्समेत, आधारभूत तथ्य यहीँबाट लिए।
 
-गुरुङका लागि बिष्टको महत्त्व खास छ। उनले चार क्लेका नाम र "समावेश छन्" भन्ने शब्दसहित अठार सोर्ह जातका नाम छापे; घले पड (मुखियाका घर), चिभा मुखिया-घर र मुखियाको भूमिका वर्णन गरे; र पहाड नपुगेका पाठकलाई चार/सोर्ह योजना देखिने नृवंश-विवरण दिए। पछिको बहसको धेरै शब्दावली — पड, चिभा, समूहका नाम — उनैबाट आएको हो।
+गुरुङका लागि बिष्टको महत्त्व खास छ। उनले चार क्लेका नाम र "समावेश छन्" भन्ने शब्दसहित अठार सोर्ह जातका नाम छापे; घले पड (मुखियाका घर), चिभा मुखिया-घर र मुखियाको भूमिका वर्णन गरे; र पहाड नपुगेकालाई चार/सोर्ह योजना देखिने नृवंश-विवरण दिए। पछिको बहसको धेरै शब्दावली — पड, चिभा, समूहका नाम — उनैबाट आएको हो।
 
 उनका सीमा विधाका सीमा हुन्। राष्ट्रिय सङ्ग्रहले स्थानीय भिन्नतालाई न्याय गर्न सक्दैन, र बिष्टले सीमित सूचनादाता र ठाउँबाट सामान्यीकरण गरे। सोर्हबारे उनले सावधानी राखे — वर्ग अहिले सोर्हभन्दा बढी क्ले भएको भनी — तर उनले छापेको सूचीलाई पछिका लेखकले अन्तिम माने। उनी पनि त्यस्तो बेला लेख्दै थिए जब नेपाली राज्यका वर्ग मानकीकरण हुँदै थिए, र उनका वर्णन कहिलेकाहीँ समुदायको आफ्नै भनाइजत्तिकै आधिकारिक दृष्टि झल्काउँछन्। यसले पुस्तकलाई अनावश्यक बनाउँदैन; यसले यसलाई जाँच्नुपर्ने सुरुवाती बिन्दु बनाउँछ — र त्यही जाँच अर्को अनुसन्धानकर्ताले एउटै गाउँमा, बिष्टले नसोधेको प्रश्न लिएर गरे।
 
@@ -134,7 +134,7 @@ And cite Gurung scholars as scholars, not as native informants. Mani Raj Gurung'
 
 पुस्तक गुरुङ समाजको पहिलो विस्तृत अध्ययन हो, र यसले पछिको सबै कामको एजेन्डा तय गर्‍यो। उनले क्ले-व्यवस्था, साइनो, विवाह, कर्मकाण्डी विशेषज्ञ, वार्षिक चक्र र गाउँको भौतिक जीवन वर्णन गरे। चार जात योजनालाई गम्भीरता लिएर उनले त्यसमाथि संरचनागत तर्क बनाए — संरचनागत भन्नाले सरल अर्थमा चलनमुनिको ढाँचा खोज्ने: दुई पुरोहित क्ले, लामा र लामेछाने, दुई मुखिया क्ले, घले र घोटानेसँग विरोधाभासमा। त्यो मोडेलको सुडौलपन एउटा कारण हो यो यति फैलियो।
 
-अर्को कारण यो हो कि पिग्नेडले आफैँविरुद्धको प्रमाण अभिलेख गरे। मध्य र पूर्वी क्षेत्रका विवाह-नियम मिलेनन्, पाइ क्लेको अस्तित्वले चारभन्दा बढी क्लेको सङ्केत गर्थ्यो, कुनै सूचनादाताले सोर्हको पूरा सूची दिन सकेनन्, र कसैले सोर्हको सट्टा कु-गी, नौ, दिए। पिग्नेडलाई चार-खण्ड संरचनाका लागि उद्धृत गरेर उनका शङ्का नउद्धृत गर्ने पाठकले पुस्तकको आधा मात्र उद्धृत गर्छ। उनको काम आफ्नै कठिनाइबारे असाधारण इमानदारी देखाउने संरचनागत परिकल्पना हो, र त्यही इमानदारीले यसलाई उपयोगी बनाउँछ। यसले अर्को लेखकको आपत्ति पनि तयार पार्छ: मोडेल चलन होइन, ढाँचा हो भने गाउँमा विवाह मिलाउँदा के देखिन्छ?
+अर्को कारण यो हो कि पिग्नेडले आफैँविरुद्धको प्रमाण अभिलेख गरे। मध्य र पूर्वी क्षेत्रका विवाह-नियम मिलेनन्, पाइ क्लेको अस्तित्वले चारभन्दा बढी क्लेको सङ्केत गर्थ्यो, कुनै सूचनादाताले सोर्हको पूरा सूची दिन सकेनन्, र कसैले सोर्हको सट्टा कु-गी, नौ, दिए। पिग्नेडलाई चार-खण्ड संरचनाका लागि उद्धृत गरेर उनका शङ्का नउद्धृत गर्नु पुस्तकको आधा मात्र उद्धृत गर्नु हो। उनको काम आफ्नै कठिनाइबारे असाधारण इमानदारी देखाउने संरचनागत परिकल्पना हो, र त्यही इमानदारीले यसलाई उपयोगी बनाउँछ। यसले अर्को लेखकको आपत्ति पनि तयार पार्छ: मोडेल चलन होइन, ढाँचा हो भने गाउँमा विवाह मिलाउँदा के देखिन्छ?
 
 ## [ne] हेफर, १९७९: जात, कानुन र राज्य
 
@@ -158,7 +158,7 @@ And cite Gurung scholars as scholars, not as native informants. Mani Raj Gurung'
 
 पुस्तकले गुरुङ धर्मको अध्ययन तीन किसिमले बदल्यो। यसले बौद्ध धर्म र पुरानो ढामी परम्पराबीचको सम्बन्धलाई फुटनोट होइन, केन्द्रीय प्रश्न बनायो। यसले दक्षिणमा काम गर्ने अनुसन्धानकर्ताले लामो समय बेवास्ता गरेका उत्तरी गाउँको छुट्टै धार्मिक इतिहास देखायो। र यसले हिमाली समुदायबारे समुदायलाई वस्तु नबनाई आत्मचिन्तक, संवादात्मक नृवंश-लेखन लेख्न सकिन्छ भनी देखायो। सहोदर पुस्तक _Spirit Possession and Soul Guidance in a Gurung Death Rite_ (१९८९) ले ठूलो पुस्तकले व्याख्या गरेको कर्मकाण्डी क्रमको नजिकको वर्णन दिन्छ।
 
-ममफोर्डका सीमा उनको विधि र स्थानका सीमा हुन्। ग्यासुम्दो पूरै मातृभूमिको प्रतिनिधि होइन, र उनले अभिलेख गरेको संवाद उत्तरी कोरिडोरको खास इतिहासले आकार दिएको छ। पाठकले लामा–ढामी सम्बन्धबारे उनको विवरण कास्की वा लमजुङका गाउँमा जाँच नगरी सामान्यीकरण गर्नु हुँदैन। तर उनले क्षेत्रलाई अघि नसोधेको एउटा प्रश्न छाडे, जसको उत्तर अर्को किसिमको अनुसन्धानकर्ताले संवाद होइन, सङ्ख्याले दिन सक्थे: यो जीवन कति बदलिइसकेको थियो, र कहिले?
+ममफोर्डका सीमा उनको विधि र स्थानका सीमा हुन्। ग्यासुम्दो पूरै मातृभूमिको प्रतिनिधि होइन, र उनले अभिलेख गरेको संवाद उत्तरी कोरिडोरको खास इतिहासले आकार दिएको छ। लामा–ढामी सम्बन्धबारे उनको विवरण कास्की वा लमजुङका गाउँमा जाँच नगरी सामान्यीकरण गर्नु हुँदैन। तर उनले क्षेत्रलाई अघि नसोधेको एउटा प्रश्न छाडे, जसको उत्तर अर्को किसिमको अनुसन्धानकर्ताले संवाद होइन, सङ्ख्याले दिन सक्थे: यो जीवन कति बदलिइसकेको थियो, र कहिले?
 
 ## [ne] क्याम्ब्रिज परियोजना र लामो दृष्टि
 

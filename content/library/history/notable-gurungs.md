@@ -27,11 +27,11 @@ summaryNe: नेपाल, बेलायत र भारतको फरा�
 
 ## [en] Why a list of names matters
 
-Most Gurung history is the history of ordinary families: farmers, herders, mothers, soldiers and ritual specialists whose names are remembered only in their villages. A few people became known far beyond the hills. Their stories show how Tamu lives connect to the history of Nepal, Britain, India and beyond — and which kinds of achievement the wider world chose to notice. Soldiers were decorated and written about; women who held households together for decades of separation were not. This page names both where the record allows, and it says plainly where the record is thin.
+Most Gurung history is the history of ordinary families: farmers, herders, mothers, soldiers and ritual specialists whose names are remembered only in their villages. A few people became known far beyond the hills. Their stories show how Tamu lives connect to the history of Nepal, Britain, India and beyond — and which kinds of achievement the wider world chose to notice. Soldiers were decorated and written about; women who held households together for decades of separation were not. Both are named where the record allows, and the thin places are marked.
 
 ## [ne] नामको सूची किन महत्त्वपूर्ण छ
 
-अधिकांश गुरुङ इतिहास साधारण परिवारको इतिहास हो: किसान, गोठाला, आमा, सिपाही र कर्मकाण्डी विशेषज्ञ, जसका नाम गाउँमै मात्र सम्झिन्छन्। केही व्यक्ति पहाडभन्दा धेरै टाढा चिनिए। तिनका कथाले तामु जीवन नेपाल, बेलायत, भारत र अन्यत्रको इतिहाससँग कसरी जोडिन्छ देखाउन सघाउँछन् — र फराकिलो संसारले कुन किसिमको उपलब्धि देख्न रोज्यो पनि देखाउँछन्। सिपाहीलाई पदक र लेखाइ मिल्यो; दशकौँको वियोगमा घर धान्ने महिलालाई मिलेन। यो पृष्ठले अभिलेख जति अनुमति दिन्छ दुवैको नाम लिन्छ, र अभिलेख कहाँ पातलो छ स्पष्ट भन्छ।
+अधिकांश गुरुङ इतिहास साधारण परिवारको इतिहास हो: किसान, गोठाला, आमा, सिपाही र कर्मकाण्डी विशेषज्ञ, जसका नाम गाउँमै मात्र सम्झिन्छन्। केही व्यक्ति पहाडभन्दा धेरै टाढा चिनिए। तिनका कथाले तामु जीवन नेपाल, बेलायत, भारत र अन्यत्रको इतिहाससँग कसरी जोडिन्छ देखाउन सघाउँछन् — र फराकिलो संसारले कुन किसिमको उपलब्धि देख्न रोज्यो पनि देखाउँछन्। सिपाहीलाई पदक र लेखाइ मिल्यो; दशकौँको वियोगमा घर धान्ने महिलालाई मिलेन। अभिलेखले अनुमति दिएसम्म दुवैको नाम लिइन्छ, र पातलो ठाउँ स्पष्ट भनिन्छ।
 
 ## [en] Victoria Cross holders
 
@@ -87,8 +87,8 @@ Gurung teachers, social workers, politicians and organisers built schools, villa
 
 ## [en] A list still being written
 
-This page names only a few people. Families and communities hold many more stories of leaders, healers, singers, soldiers, traders and pioneers, especially women whose work was rarely written down: the wives who ran households through decades of military separation, the mothers who sent sons to Bombay and the Gulf, the teachers who kept weekend language classes alive in Aldershot and Hong Kong. These are the stories that remain to be collected, and the standard is the one Dilmaya Gurung's record sets: a life does not have to be famous to be worth documenting in full.
+Only a few people can be named. Families and communities hold many more stories of leaders, healers, singers, soldiers, traders and pioneers, especially women whose work was rarely written down: the wives who ran households through decades of military separation, the mothers who sent sons to Bombay and the Gulf, the teachers who kept weekend language classes alive in Aldershot and Hong Kong. These are the stories that remain to be collected, and the standard is the one Dilmaya Gurung's record sets: a life does not have to be famous to be worth documenting in full.
 
 ## [ne] अझ लेखिँदै गरेको सूची
 
-यो पृष्ठले थोरै व्यक्तिका नाम मात्र दिन्छ। परिवार र समुदायसँग नेता, वैद्य, गायक, सिपाही, व्यापारी र अग्रजका धेरै कथा छन्, विशेषगरी महिलाका जसको काम विरलै लेखियो: दशकौँ सैन्य वियोगमा घर धान्ने श्रीमती, छोरालाई बम्बई र खाडी पठाउने आमा, एल्डरशट र हङकङमा सप्ताहन्त भाषा-कक्षा जोगाउने शिक्षक। यी नै कथा अभिलेखले सङ्कलन गर्न चाहेको छ, र मापदण्ड त्यही हो जो Dilmaya Gurung को अभिलेखले राख्छ: जीवन प्रसिद्ध हुनु पर्दैन, पूरै अभिलेख हुन योग्य हुन।
+थोरै व्यक्तिका नाम मात्र दिन सकिन्छ। परिवार र समुदायसँग नेता, वैद्य, गायक, सिपाही, व्यापारी र अग्रजका धेरै कथा छन्, विशेषगरी महिलाका जसको काम विरलै लेखियो: दशकौँ सैन्य वियोगमा घर धान्ने श्रीमती, छोरालाई बम्बई र खाडी पठाउने आमा, एल्डरशट र हङकङमा सप्ताहन्त भाषा-कक्षा जोगाउने शिक्षक। यी नै कथा अभिलेखले सङ्कलन गर्न चाहेको छ, र मापदण्ड त्यही हो जो Dilmaya Gurung को अभिलेखले राख्छ: जीवन प्रसिद्ध हुनु पर्दैन, पूरै अभिलेख हुन योग्य हुन।

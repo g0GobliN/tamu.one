@@ -56,7 +56,7 @@ Translation Commons reports that Mark Jamra and Neil Patel worked on Unicode-bas
 
 ## [en] Literacy is more than a technical achievement
 
-A font preserves the shapes of letters; speakers, families and teachers preserve meaningful use. Digital support can reduce barriers to publishing, but it cannot by itself ensure that children hear and speak Tamu Kyi. A useful language collection therefore brings writing resources into conversation with recordings, regional speech and opportunities to learn from speakers. This article describes the documented developments without presenting an unverified alphabet lesson or treating one organisation’s orthography as the only legitimate practice.
+A font preserves the shapes of letters; speakers, families and teachers preserve meaningful use. Digital support can reduce barriers to publishing, but it cannot by itself ensure that children hear and speak Tamu Kyi. A useful language collection therefore brings writing resources into conversation with recordings, regional speech and opportunities to learn from speakers. The documented developments are described without presenting an unverified alphabet lesson or treating one organisation’s orthography as the only legitimate practice.
 
 ## [ne] साक्षरता प्राविधिक उपलब्धिभन्दा बढी
 

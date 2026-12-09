@@ -58,7 +58,7 @@ A hypothesis can be interesting, useful and wrong; a finding has survived an att
 
 हरेकका आफ्नै किसिमका त्रुटि पनि छन्। रेडियोकार्बन मिति बिग्रिएको तहबाट आउन सक्छ। सापटी शब्द दुईचोटि सापटी लिइएको हुन सक्छ, वा फर्काएर लिइएको। वंशावली प्रतिष्ठाका लागि चम्काइएको वा दास-उत्पत्ति लुकाउन छोट्याइएको हुन सक्छ। आनुवंशिक नमुना सानो वा प्रतिनिधित्व नगर्ने समूहबाट लिइएको हुन सक्छ। यीमध्ये कुनै पनि त्रुटि प्रमाण फाल्ने कारण होइन; हरेक किसिम अलग राख्ने र कुन बोलिरहेको छ भन्ने कारण हो।
 
-राम्रो उत्पत्ति-दाबी कस्तो देखिन्थ्यो? त्यसलाई मिति भएको स्थल, सम्भाव्य मातृभूमिसहित पुनर्निर्मित शब्दभण्डार, अर्थपूर्ण हुने गरी ठूलो आनुवंशिक नमुना, र धेरै ठाउँमा स्वतन्त्र रूपमा रेकर्ड भएको मौखिक परम्परा चाहिन्थ्यो। ती चारै मिल्नुपर्थ्यो। अहिलेको साहित्यमा कुनैले पनि तिनलाई जोड्दैन, त्यसैले यो अध्याय प्रश्नको जवाफ होइन, प्रश्नको अवस्था वर्णन गर्छ।
+राम्रो उत्पत्ति-दाबी कस्तो देखिन्थ्यो? त्यसलाई मिति भएको स्थल, सम्भाव्य मातृभूमिसहित पुनर्निर्मित शब्दभण्डार, अर्थपूर्ण हुने गरी ठूलो आनुवंशिक नमुना, र धेरै ठाउँमा स्वतन्त्र रूपमा रेकर्ड भएको मौखिक परम्परा चाहिन्थ्यो। ती चारै मिल्नुपर्थ्यो। अहिलेको साहित्यमा कुनैले पनि तिनलाई जोड्दैन, त्यसैले प्रश्न खुलै रहन्छ।
 
 परिकल्पना रोचक, उपयोगी र गलत हुन सक्छ; निष्कर्ष खण्डन गर्ने प्रयासबाट बाँचेको हुन्छ। गुरुङ उत्पत्तिबारे घुम्ने धेरै कुरा निष्कर्षका रूपमा प्रस्तुत परिकल्पना हो, र सुधार भनेको अर्को निश्चितता राख्नु होइन, लेबल फर्काउनु हो।
 
@@ -70,7 +70,7 @@ Claims of a Yellow River connection, a Tibetan Plateau origin or descent from th
 
 The temptation to settle it is strong, because a community that has been told for two centuries that it came from somewhere else wants to know where. There is also a political edge to the question, since origin claims are used to argue about who is indigenous to which land. The honest answer is that the question is open, and the reason is not caution but the state of the ground — which is the next thing to look at.
 
-Absence of evidence is not evidence of absence. The Gurung have an ancient history; what the record does not show is narrower: that the specific propositions in circulation — a named homeland, a single migration, descent from a named ancient population — have not been demonstrated. A reader is free to believe them; a reader is not free to call them established.
+Absence of evidence is not evidence of absence. The Gurung have an ancient history; what the record does not show is narrower: that the specific propositions in circulation — a named homeland, a single migration, descent from a named ancient population — have not been demonstrated. They can be believed; they cannot be called established.
 
 ## [ne] के अनिर्णीत छ
 
@@ -80,7 +80,7 @@ Absence of evidence is not evidence of absence. The Gurung have an ancient histo
 
 टुङ्ग्याउने प्रलोभन बलियो छ, किनकि दुई शताब्दीदेखि अन्त कतैबाट आएको भनिएको समुदाय जान्न चाहन्छ — कहाँबाट। प्रश्नमा राजनीतिक धार पनि छ, किनकि उत्पत्ति-दाबी कुन जनता कुन जमिनका आदिवासी हुन् भन्ने बहसमा प्रयोग हुन्छन्। इमानदार जवाफ यो हो: प्रश्न खुला छ, र कारण सतर्कता होइन, जमिनको अवस्था हो — जो अब हेर्नुपर्ने कुरा हो।
 
-प्रमाणको अभाव अभावको प्रमाण होइन। गुरुङको प्राचीन इतिहास छ; अभिलेखले नदेखाएको कुरा अझ साँघुरो छ: घुमिरहेका खास दाबी — नाम खुलेको मातृभूमि, एउटै बसाइँसराइ, नाम खुलेको प्राचीन जनसमूहबाट सिधा वंश — प्रमाणित भएका छैनन्। पाठक स्वतन्त्र छ ती मान्न, तर तिनलाई स्थापित भन्न स्वतन्त्र छैन।
+प्रमाणको अभाव अभावको प्रमाण होइन। गुरुङको प्राचीन इतिहास छ; अभिलेखले नदेखाएको कुरा अझ साँघुरो छ: घुमिरहेका खास दाबी — नाम खुलेको मातृभूमि, एउटै बसाइँसराइ, नाम खुलेको प्राचीन जनसमूहबाट सिधा वंश — प्रमाणित भएका छैनन्। ती मान्न सकिन्छ, तर स्थापित भन्न सकिँदैन।
 
 ## [en] The archaeological silence
 
@@ -100,7 +100,7 @@ There is also a quieter reason for the silence: nobody has looked very hard. The
 
 जो छ, छरिएको र सङ्केत गर्ने छ: मिति अनिश्चित ढुङ्गाका संरचना र आँगन, पुरानो बस्तीको ढाँचा जोगाउन सक्ने ठाउँका नाम, र बढी काम भएका छिमेकी क्षेत्रसँगको तुलना, जहाँ एउटा उपत्यकामा स्थापित क्रम अर्कोलाई होसियारीसाथ बुझ्न प्रयोग गर्न सकिन्छ। यसले स्थापना-मिति दिँदैन।
 
-मौनता केही भएन भन्ने प्रमाण होइन। यसले अनुसन्धानको पैसा र पुरातात्त्विक ध्यान कहाँ गयो देखाउँछ, र पहाडी बस्ती खन्न गाह्रो र बिगार्न सजिलो हुन्छ भन्ने पनि: सीढीदार भिरालो शताब्दीदेखि खनिएको छ, ढुङ्गा फेरि प्रयोग भएको छ, र सबैभन्दा पुराना तह कसैले हेर्नुअघि नै प्रायः गइसकेका हुन्छन्। निश्चितता दाबी गर्ने कुनै पनि उत्पत्ति-कथा बढी दाबी गरिरहेको हुन्छ, र पाठकले त्यसलाई त्यसै गरी लिनुपर्छ। जमिन मौन हुँदा समुदायको आफ्नै वाचन बोल्छ।
+मौनता केही भएन भन्ने प्रमाण होइन। यसले अनुसन्धानको पैसा र पुरातात्त्विक ध्यान कहाँ गयो देखाउँछ, र पहाडी बस्ती खन्न गाह्रो र बिगार्न सजिलो हुन्छ भन्ने पनि: सीढीदार भिरालो शताब्दीदेखि खनिएको छ, ढुङ्गा फेरि प्रयोग भएको छ, र सबैभन्दा पुराना तह कसैले हेर्नुअघि नै प्रायः गइसकेका हुन्छन्। निश्चितता दाबी गर्ने कुनै पनि उत्पत्ति-कथा आफ्नो दाबीभन्दा बढी बोल्छ। जमिन मौन हुँदा समुदायको आफ्नै वाचन बोल्छ।
 
 पहाडको पुरातत्त्व महँगो छ, एउटा खास तरिकाले। स्थलसम्म पुग्नुपर्छ, जसको अर्थ दिनौँको हिँडाइ वा हेलिकप्टर; खुला रहँदा सुरक्षा चाहिन्छ; र खाडल पुर्सकेपछि प्रकाशन गर्न वर्षौँ लाग्छ। सीढी बनाउने, ढुङ्गा लैजाने र शताब्दीको मलले प्रश्नको जवाफ दिने तह हटाइसकेका छन्। त्यसैले अभिलेख पातलो छ, र त्यो पातलोपन विगतभन्दा अनुसन्धानबारे बढी भन्छ।
 
@@ -134,9 +134,9 @@ Glottochronology — the attempt to date the split between related languages by 
 
 None of them yields a date for "the Gurung arrival", because there was probably no single arrival. The community formed through a long process of movement, intermarriage and political incorporation, and a process has no birthday. Asking for one is like asking when a river became a river.
 
-The useful question is therefore not when the Gurung reached Nepal but how the groups that became Gurung came to share a language, a set of clans and a story about themselves. That question can be answered in parts, and the next chapter follows one of those parts: the movement itself, as the community remembers it and as the landscape records it.
+The useful question is therefore not when the Gurung reached Nepal but how the groups that became Gurung came to share a language, a set of clans and a story about themselves. That question can be answered in parts. One of them is the movement itself, as the community remembers it and as the landscape records it.
 
-Relative and absolute dating answer different questions. A sequence can tell you that a wall is older than a floor without telling you what year either was built; a single radiocarbon date can anchor a sequence but only if the sample is clean. The Gurung past has plenty of sequence and almost no anchors, which is why the dating question keeps returning and why the next chapter turns to movement instead.
+Relative and absolute dating answer different questions. A sequence can tell you that a wall is older than a floor without telling you what year either was built; a single radiocarbon date can anchor a sequence but only if the sample is clean. The Gurung past has plenty of sequence and almost no anchors, which is why the dating question keeps returning.
 
 Clans, villages and rituals can be dated in decades; the depth of time described here can only be dated in centuries, and the two should not be confused.
 
@@ -148,8 +148,8 @@ Clans, villages and rituals can be dated in decades; the depth of time described
 
 यीमध्ये कुनैले "गुरुङ आगमन" को मिति दिँदैन, किनकि एउटै आगमन थिएन होला। समुदाय आवागमन, अन्तरविवाह र राजनीतिक समावेशीकरणको लामो प्रक्रियाबाट बन्यो, र प्रक्रियाको जन्मदिन हुँदैन। त्यसो सोध्नु नदी कहिले नदी भयो भनेर सोध्नुजस्तो हो।
 
-त्यसैले उपयोगी प्रश्न — गुरुङ नेपाल कहिले आए होइन, गुरुङ बनेका समूहले भाषा, क्ले-समूह र आफूबारेको कथा कसरी साझा गर्न थाले भन्ने हो। त्यो प्रश्न भागमा जवाफ दिन सकिन्छ, र अर्को अध्याय तीमध्ये एउटा भाग पछ्याउँछ: आवागमन, जसरी समुदायले सम्झिन्छ र भूदृश्यले अभिलेख गर्छ।
+त्यसैले उपयोगी प्रश्न — गुरुङ नेपाल कहिले आए होइन, गुरुङ बनेका समूहले भाषा, क्ले-समूह र आफूबारेको कथा कसरी साझा गर्न थाले भन्ने हो। त्यो प्रश्न भागमा जवाफ दिन सकिन्छ, तीमध्ये एउटा भाग हो आवागमन, जसरी समुदायले सम्झिन्छ र भूदृश्यले अभिलेख गर्छ।
 
-सापेक्ष र निरपेक्ष मिति फरक प्रश्नको जवाफ दिन्छन्। क्रमले पर्खाल भुइँभन्दा पुरानो हो भन्न सक्छ, कुनै वर्ष कहिले बने भन्न नसकी; एउटै रेडियोकार्बन मितिले क्रम बाँध्न सक्छ, तर नमुना सफा भए मात्र। गुरुङ विगतमा क्रम प्रशस्त छ र बाँध्ने खम्बा लगभग छैन, त्यसैले मितिको प्रश्न फर्किरहन्छ र अर्को अध्याय आवागमनतिर फर्कन्छ।
+सापेक्ष र निरपेक्ष मिति फरक प्रश्नको जवाफ दिन्छन्। क्रमले पर्खाल भुइँभन्दा पुरानो हो भन्न सक्छ, कुनै वर्ष कहिले बने भन्न नसकी; एउटै रेडियोकार्बन मितिले क्रम बाँध्न सक्छ, तर नमुना सफा भए मात्र। गुरुङ विगतमा क्रम प्रशस्त छ र बाँध्ने खम्बा लगभग छैन, त्यसैले मितिको प्रश्न फर्किरहन्छ।
 
 क्ले, गाउँ र कर्म दशकमा मिति तोक्न सकिन्छ; यहाँ वर्णन गरिएको समय-गहिराइ शताब्दीमा मात्र तोकिन्छ, र दुईलाई मिसाउनु हुँदैन।

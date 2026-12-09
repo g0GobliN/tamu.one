@@ -28,7 +28,7 @@ Ask a Gurung family where they are from and the answer often arrives as a clan n
 
 A clan is a group of families who trace descent through the father's line to a shared ancestor, and that membership has traditionally decided who may marry whom, which ritual duties a family carries and how people introduce themselves to one another. It is not a club you join or a label you choose. Membership is inherited, it arrives with obligations, and it follows a person from birth through marriage to the funeral rites that place them back among their ancestors.
 
-The clan is the right place to begin an account of Gurung society. A village is a place people live; a clan is a set of people who owe each other things across villages, across districts and now across countries. Everything else in this chapter follows from that single fact.
+The clan is the right place to begin an account of Gurung society. A village is a place people live; a clan is a set of people who owe each other things across villages, across districts and now across countries. Everything else in Gurung society follows from that single fact.
 
 ## [ne] क्ले भनेको के हो
 

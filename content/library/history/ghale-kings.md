@@ -25,7 +25,7 @@ summaryNe: कास्की र लमजुङ शाह शासकको �
 
 ## [en] Who is a Ghale?
 
-The word Ghale carries several meanings, and they are often confused. It is the name of a clan within Gurung society, one of the four Char Jat; it is a title meaning “king” or “chief”, remembered in stories of the rulers who preceded the Shahs in Kaski and Lamjung; and it is the name of a distinct Tibeto-Burman language, also called Ghale, spoken by communities in northern Gorkha who are not necessarily Gurung by census. A Ghale chief in a Gurung village, a Ghale clan member in a Gurung family and a Ghale-speaker from the northern valleys may have quite different histories. Careful writing keeps these meanings apart, and this article uses Ghale for the chiefly tradition unless it says otherwise.
+The word Ghale carries several meanings, and they are often confused. It is the name of a clan within Gurung society, one of the four Char Jat; it is a title meaning “king” or “chief”, remembered in stories of the rulers who preceded the Shahs in Kaski and Lamjung; and it is the name of a distinct Tibeto-Burman language, also called Ghale, spoken by communities in northern Gorkha who are not necessarily Gurung by census. A Ghale chief in a Gurung village, a Ghale clan member in a Gurung family and a Ghale-speaker from the northern valleys may have quite different histories. Careful writing keeps these meanings apart; Ghale here means the chiefly tradition unless stated otherwise.
 
 ## [ne] घले को हो?
 
