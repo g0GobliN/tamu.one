@@ -107,6 +107,8 @@ An older account that gives the queen as Satyawati is not necessarily later or w
 
 तीन नाम भेट्दा अलमल हुनु स्वाभाविक हो, र अलमल नै सही अवस्था हो: एउटै कथाका धेरै नाम हुनु भनेको कथा धेरै ठाउँमा बाँचेको प्रमाण हो।
 
+रानीलाई सत्यवती भन्ने पुरानो विवरण पछिको वा कम जानकार भन्ने कुरा होइन; त्यो सायद त्यही विवाहको फरक संस्करण राख्ने परिवार वा गाउँबाट आएको हो।
+
 ## [en] Everyday life within the narrative
 
 Within the royal narrative sit episodes of ordinary work: flowers, rice cultivation, hunting, fishing, marriage, battle and a hermit's life. The sequence is not a pageant of kingship. It is a set of scenes in which the audience recognises its own labour, and the recognition is part of the pleasure.
