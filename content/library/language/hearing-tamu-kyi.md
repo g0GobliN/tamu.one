@@ -35,7 +35,7 @@ sourceNote.ronkos: the Sikles inventory, its two registers and its length minima
 sourceNote.unicode-khema: the origin and encoding of the Khema script
 sourceNote.khema: the script as the Language Commission and its teachers use it
 sourceNote.tamu-pariwar: the missing words for "please" and "thank you", and the Nepali loans that fill them
-sourceNote.grn: the thirty-two second spoken sample that plays in this chapter
+sourceNote.grn: the thirty-two second spoken sample heard above
 sourceNote.ela: the New York community and its language loss
 sourceNote.glottolog: the classification and the reported decline in transmission
 titleEn: Tamu Kyi: a language of tone and breath

@@ -82,7 +82,7 @@ Maps of migration are politically loaded in Nepal, because a group's claim to a 
 
 यो सङ्ग्रहको कुनै नक्साले निश्चित बसाइँसराइ-रेखा कोर्दैन। प्राचीन जनसङ्ख्या-आवागमनका ठ्याक्कै सुरुबिन्दु, मिति र बाटो अनिर्णीत छन्।
 
-बसाइँसराइको अध्यायका लागि त्यो सानो निष्कर्ष हो, र त्यही ठीक हो। तीर भएको नक्सा नभएको प्रमाणबारेको दाबी हुन्थ्यो, र तीर एकचोटि छापिएपछि तथ्य बन्ने बानी गर्छ। यो सङ्ग्रहले पछ्याउने नियम यो हो: बाटो तब मात्र कोर्न सकिन्छ जब श्रेय दिइएको स्रोत, प्रस्तावित अवधि र अनिश्चितताको स्पष्ट भनाइ होस्, ताकि पाठकले के दाबी गरिँदै छ र कसले भन्ने देखोस्।
+बसाइँसराइको अध्यायका लागि त्यो सानो निष्कर्ष हो, र त्यही ठीक हो। तीर भएको नक्सा नभएको प्रमाणबारेको दाबी हुन्थ्यो, र तीर एकचोटि छापिएपछि तथ्य बन्ने बानी गर्छ। नियम यो हो: बाटो तब मात्र कोर्न सकिन्छ जब श्रेय दिइएको स्रोत, प्रस्तावित अवधि र अनिश्चितताको स्पष्ट भनाइ होस्, ताकि के दाबी गरिँदै छ र कसले भन्ने देखियोस्।
 
 विश्वाससाथ वर्णन गर्न सकिने कुरा बाटो होइन, त्यसले पार गरेको देश हो, र त्यो देशले आवागमन कसरी भयो भन्ने धेरै व्याख्या गर्छ। भू-स्वरूपले विकल्प तोक्छ। मानिस उपत्यका हुँदै, भञ्ज्याङ पार गर्दै, चरनतिर र बजारतिर सर्छ, र पहाडको आकारले कुनै पुस्तामा तीमध्ये के सम्भव छ तय गर्छ।
 
@@ -140,7 +140,7 @@ The hills also had a way of absorbing a family that left. A household arriving i
 
 हरेकको आफ्नै लय छ: उत्तराधिकारको सुस्त दबाब, विपत्तिको अचानक धक्का, सिपाही परिवारको योजनाबद्ध सराइ। समुदायको इतिहास तिनैको जोड हो। एउटै परिवार शताब्दीमा चार फेर सरेको हुन सक्छ, चार फरक कारणले, र आफूबारे सुनाउने कथाले प्रायः सबैभन्दा इज्जतदार कारण छान्छ — अनिकाल "जमिन फस्टाएको वर्ष" बन्छ, करबाट भागाइ "यो उपत्यकामा आएको वर्ष" बन्छ।
 
-त्यो बेइमानी होइन। परिवारले इतिहासलाई काम लाग्ने बनाउने तरिका त्यही हो, र कथा होइन कारण खोज्ने पाठकले अभिलेख हेर्नुपर्छ।
+त्यो बेइमानी होइन। परिवारले इतिहासलाई काम लाग्ने बनाउने तरिका त्यही हो, र कारण कथामा होइन, अभिलेखमा छ।
 
 उत्तराधिकार सबैभन्दा शान्त र सबैभन्दा निरन्तर दबाब हो। एउटा परिवार धान्ने जग्गाले चार छोरामा बाँडिँदा चार परिवार नराम्रोसँग धान्छ, र चौथो छोराले जानुपर्छ वा भोकै बस्नुपर्छ। त्यसलाई दुई पुस्ताले गुणन गर्दा गाउँको जग्गा जोत्नै नमिल्ने साना पट्टीमा फुट्छ, त्यसैले पहाडबाट बसाइँसराइ आधुनिक जीवनको नयाँ प्रतिक्रिया होइन, गणितको पुरानो प्रतिक्रिया हो।
 
@@ -154,7 +154,7 @@ Census data records where people are, not where they came from. Remittance figur
 
 Historians therefore triangulate. Land records show who held fields in which village, and a change of holder can date a departure. Military records show recruitment by district, which tells you where young men were and when. Missionary and travel accounts describe settlements at particular moments, with the prejudices of their authors. Family genealogies, checked against each other, suggest when a branch left and who stayed.
 
-The picture that emerges is of continuous, local, often circular movement rather than a single migration, and of a community that has been mobile for as long as it has been settled. That is a less dramatic story than the epic, and it is the one the records support. One family's version of that movement — and the village where it settled — is the subject of the next chapter.
+The picture that emerges is of continuous, local, often circular movement rather than a single migration, and of a community that has been mobile for as long as it has been settled. That is a less dramatic story than the epic, and it is the one the records support. One family's version of that movement — and the village where it settled — belongs to a family's own history.
 
 Triangulation works because the sources fail in different directions. A land record can be wrong about who actually farmed the field; a military record can be wrong about a recruit's age; a genealogy can be wrong about a generation. When three of them agree on a date, the agreement is worth something, and when they disagree the disagreement tells you which one is being polished.
 
@@ -168,7 +168,7 @@ A single example shows how the triangulation works in practice. A land record sh
 
 त्यसैले इतिहासकारले त्रिभुजीकरण गर्छन्। जग्गा-अभिलेखले कुन गाउँमा कसले बारी राख्यो देखाउँछ, र धनी फेरिनुले प्रस्थानको मिति तोक्न सक्छ। सैनिक अभिलेखले जिल्लाअनुसार भर्ती देखाउँछ, जसले युवा कहाँ र कहिले थिए बताउँछ। मिसनरी र यात्रा-विवरणले खास क्षणका बस्ती वर्णन गर्छन्, लेखकका पूर्वाग्रहसहित। पारिवारिक वंशावली एकअर्कासँग भिडाउँदा कुन हाँगा कहिले गयो र को रह्यो भन्ने सङ्केत दिन्छ।
 
-निस्कने चित्र एउटै बसाइँसराइको होइन, निरन्तर, स्थानीय र प्रायः फर्कंदो आवागमनको हो, र बसेजति नै समयदेखि चलायमान रहेको समुदायको। त्यो महाकाव्यभन्दा कम नाटकीय कथा हो, र अभिलेखले समर्थन गर्ने कथा त्यही हो। त्यो आवागमनको एउटा परिवारको संस्करण — र जहाँ त्यो बस्यो त्यो गाउँ — अर्को अध्यायको विषय हो।
+निस्कने चित्र एउटै बसाइँसराइको होइन, निरन्तर, स्थानीय र प्रायः फर्कंदो आवागमनको हो, र बसेजति नै समयदेखि चलायमान रहेको समुदायको। त्यो महाकाव्यभन्दा कम नाटकीय कथा हो, र अभिलेखले समर्थन गर्ने कथा त्यही हो। त्यो आवागमनको एउटा परिवारको संस्करण — र जहाँ त्यो बस्यो त्यो गाउँ — छुट्टै कथा हो।
 
 त्रिभुजीकरण चल्छ किनकि स्रोतहरू फरक दिशामा गल्ती गर्छन्। जग्गा-अभिलेखले बारी वास्तवमा कसले जोते भन्नेमा गलत हुन सक्छ; सैनिक अभिलेखले भर्तीको उमेरमा; वंशावलीले पुस्तामा। तीनले एउटै मितिमा मिल्दा त्यो मिलाइको मूल्य हुन्छ, र नमिल्दा त्यो असहमतिले कुन कागज चम्काइँदै छ भन्ने बताउँछ।
 

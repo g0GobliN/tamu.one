@@ -15,7 +15,7 @@ sources:
   - kaski-state
   - hamilton
 titleEn: Gurungs in the hill kingdoms of Kaski and Lamjung
-summaryEn: Before Nepal was unified, Gurung villages lay inside small mountain kingdoms. This article explains who ruled, how villages related to rulers, and why memories of this time still matter.
+summaryEn: Before Nepal was unified, Gurung villages lay inside small mountain kingdoms. Who ruled, how villages related to rulers, and why memories of this time still matter.
 titleNe: कास्की र लमजुङका पहाडी राज्यमा गुरुङ
 summaryNe: नेपाल एकीकरण हुनुअघि गुरुङ गाउँ साना हिमाली राज्यभित्र थिए — कसले शासन गर्‍यो, गाउँको सम्बन्ध शासकसँग कस्तो थियो, र त्यो सम्झना किन अझै महत्त्वपूर्ण छ।
 ---
