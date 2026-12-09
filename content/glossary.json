@@ -250,5 +250,23 @@
     "definitionNe": "कास्कीको गाउँ, भाषा-अभिलेखन र जीवनचक्रका कर्मकाण्डको विस्तृत स्थानीय अध्ययनसँग जोडिएको। यो अर्को स्रोतमा वर्णित कोह्लासँग अदलबदल गर्न मिल्ने ठाउँ होइन।",
     "article": "sikles",
     "section": 0
+  },
+  {
+    "id": "dhi",
+    "term": "Dhi (di)",
+    "termNe": "धि (दि)",
+    "definitionEn": "The Gurung word for a house, written as dhi or di in the sources. It survives in the name of the Rodhi and in shur di, the old round thatched house that elders remembered in the 1960s. Spellings differ between villages and writers.",
+    "definitionNe": "घरका लागि गुरुङ शब्द, स्रोतमा धि वा दि लेखिने। रोदीको नाममा र सन् १९६० को दशकमा ज्येष्ठले सम्झेको पुरानो गोलो परालको घर शुर दिमा यो शब्द बाँकी छ। हिज्जे गाउँ र लेखकअनुसार फरक पर्छ।",
+    "article": "the-old-gurung-house",
+    "section": 6
+  },
+  {
+    "id": "nasa",
+    "term": "Nasa",
+    "termNe": "नासा",
+    "definitionEn": "A village or hamlet. Pignède records it for settlements of a few houses and for large villages of several hundred, and links the word to a Tibetan term for a place.",
+    "definitionNe": "गाउँ वा टोल। पिन्येदले केही घर भएको बस्तीदेखि सयौँ घर भएको ठूलो गाउँसम्मका लागि यो शब्द लेख्छन्, र यसलाई ठाउँ बुझाउने तिब्बती शब्दसँग जोड्छन्।",
+    "article": "the-old-gurung-house",
+    "section": 2
   }
 ]

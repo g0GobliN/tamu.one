@@ -13,7 +13,8 @@
       "stone-houses",
       "annapurna-conservation",
       "ghale-forts",
-      "land-and-inheritance"
+      "land-and-inheritance",
+      "the-old-gurung-house"
     ]
   },
   {
@@ -29,7 +30,8 @@
       "sikles-initiation",
       "tamu-kyi-in-schools",
       "seasonal-herding",
-      "communal-labour"
+      "communal-labour",
+      "the-old-gurung-house"
     ]
   },
   {
@@ -40,7 +42,12 @@
     "regionNe": "मनाङ, गण्डकी",
     "article": "manang",
     "image": "manang",
-    "slugs": ["manang", "kyirong-and-the-north", "salt-and-wool", "seasonal-herding"]
+    "slugs": [
+      "manang",
+      "kyirong-and-the-north",
+      "salt-and-wool",
+      "seasonal-herding"
+    ]
   },
   {
     "id": "lamjung",
@@ -50,7 +57,12 @@
     "regionNe": "लमजुङ, गण्डकी",
     "article": "lamjung",
     "image": "gurungKid",
-    "slugs": ["lamjung", "hill-kingdoms", "gurkha-history", "land-and-inheritance"]
+    "slugs": [
+      "lamjung",
+      "hill-kingdoms",
+      "gurkha-history",
+      "land-and-inheritance"
+    ]
   },
   {
     "id": "kohla",
@@ -60,7 +72,12 @@
     "regionNe": "कास्की–लमजुङ उच्च पहाड",
     "article": "khola-sothar",
     "image": "siklesStream",
-    "slugs": ["khola-sothar", "migrations", "ghale-kings", "before-the-hills"]
+    "slugs": [
+      "khola-sothar",
+      "migrations",
+      "ghale-kings",
+      "before-the-hills"
+    ]
   },
   {
     "id": "dhorpatan",
@@ -70,6 +87,10 @@
     "regionNe": "बागलुङ, रुकुम र म्याग्दी",
     "article": "dhorpatan-herding",
     "image": "sheepDhorpatan",
-    "slugs": ["dhorpatan-herding", "seasonal-herding", "herding-and-trade"]
+    "slugs": [
+      "dhorpatan-herding",
+      "seasonal-herding",
+      "herding-and-trade"
+    ]
   }
 ]
