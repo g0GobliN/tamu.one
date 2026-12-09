@@ -22,7 +22,7 @@ summaryNe: पाच्यु र घ्याब्रे (क्ल्ये�
 
 Say the word for a ritual specialist aloud in three villages and you may hear three different words. The first difficulty in writing about Tamu ritual specialists is their names, and it is where any account of Tamu ritual life has to begin. Pettigrew writes pachyu and klehbri. Mumford writes Ghyabre and Paju. A third spelling appears in community publications, a fourth in an older ethnography, and each is correct in the place it comes from, among the people who use it.
 
-Terminology varies between publications and between communities, and this chapter keeps these spellings with the sources that use them rather than combining them into an invented standard vocabulary. The caution is not fussiness. A standardised spelling looks authoritative, and it can quietly erase the fact that these are regional traditions with regional names — that a specialist in one valley is not simply a misspelled version of a specialist in another.
+Terminology varies between publications and between communities, and these spellings are kept with the sources that use them rather than combined into an invented standard vocabulary. The caution is not fussiness. A standardised spelling looks authoritative, and it can quietly erase the fact that these are regional traditions with regional names — that a specialist in one valley is not simply a misspelled version of a specialist in another.
 
 The differences explain why descriptions of Gurung ritual life so often seem to disagree. They are not disagreeing about the work. They are naming it from different places. Different names, but the work described is the same kind of work: someone who knows the texts, holds the drum, and is authorised to speak to what cannot be seen.
 
@@ -78,7 +78,7 @@ A description in a scholarly publication is not a licence. That a researcher wro
 
 The distinction matters in both directions, and it is worth stating plainly because archives usually get it wrong in one of two ways. An archive that reproduces everything it can find may preserve a text and take it away from the people who hold it, turning a specialist's inheritance into a document anyone can read. An archive that publishes nothing leaves the knowledge undocumented and vulnerable to being lost with its last practitioner, which is how a corpus of ritual language disappears without anyone deciding that it should.
 
-This book's position is to describe what the rites are for, who performs them and how they work, and to leave the words themselves with the specialists. That is a limit, and it costs the reader something: you will not find a chant here, and you will not find a step-by-step procedure that could be followed without a teacher. What you will find is enough to understand what happens at a death, and enough respect to know why the rest is not printed.
+The rites are described by what they are for, who performs them and how they work; the words stay with the specialists. That limit costs something: no chant appears here, and no step-by-step procedure that could be followed without a teacher. What appears is enough to understand what happens at a death, and enough respect to know why the rest is not printed.
 
 What can be described is the people who hold that knowledge — how they are chosen, what they learn, and what they are asked to do.
 

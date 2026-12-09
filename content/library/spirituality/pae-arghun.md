@@ -110,13 +110,13 @@ Shanti Gurung ले अर्घुनलाई मृतकका नामम
 
 ## [en] A note on respect
 
-The chants and objects used in pae are sacred knowledge held by trained specialists, and this page is a general introduction that does not reproduce ritual texts.
+The chants and objects used in pae are sacred knowledge held by trained specialists; no ritual text is reproduced.
 
 The restraint is deliberate, and it is not squeamishness about religion. A chant that guides a soul is not a poem to be anthologised; it is property, authority and, in the specialists' understanding, a working instrument. Publishing a version would create a text that looks authoritative and has never been performed, misleading and taking from the people whose livelihood and standing depend on keeping it.
 
 There is a further reason, which has to do with what a text can carry. A route chant is tied to a landscape and to a lineage: the places named are places this family's dead must pass, and the sequence belongs to the specialist who learned it from his teacher. Printed without that context it becomes a list of names, and a list of names is not a rite.
 
-What can be described is what the rite does, who stages it and what it costs, which is the rest of this chapter.
+What can be described is what the rite does, who stages it and what it costs.
 
 Consent here is not a formality. A specialist may permit a description and refuse a recording, and the two answers are consistent: one says what the rite is, the other hands over the instrument.
 

@@ -42,11 +42,11 @@ The review identifies master po-ju Padam Sing Gurung and master ɬew-ri Bir Baha
 
 ## [en] The scale of the documented collection
 
-According to Turin’s review, Strickland’s two 2018 volumes contain approximately 13,000 lines of annotated transcription for ninety-two pe, with synopses of forty-nine additional items amounting to roughly 4,000 more lines. They include an analytical introduction, maps, photographs, indexes and recordings on an accompanying DVD. These figures describe that published corpus; they are not a count of every recitation known in every Tamu village. The archive has consulted the review rather than claiming to have analysed all the original volumes.
+According to Turin’s review, Strickland’s two 2018 volumes contain approximately 13,000 lines of annotated transcription for ninety-two pe, with synopses of forty-nine additional items amounting to roughly 4,000 more lines. They include an analytical introduction, maps, photographs, indexes and recordings on an accompanying DVD. These figures describe that published corpus; they are not a count of every recitation known in every Tamu village. The review has been consulted; the original volumes have not all been analysed.
 
 ## [ne] अभिलेखित सङ्ग्रहको आकार
 
-Turin को समीक्षाअनुसार Strickland का सन् २०१८ का दुई खण्डमा बयानब्बे पेका लागि करिब १३,००० लाइन टिप्पणीसहितको ट्रान्सक्रिप्शन छ, साथै उनन्चास थप सामग्रीको सारांश करिब ४,००० लाइन। तिनमा विश्लेषणात्मक परिचय, नक्सा, तस्बिर, अनुक्रमणिका र साथको डिभिडीमा रेकर्डिङ पर्छ। यी सङ्ख्या त्यो प्रकाशित सङ्ग्रहको वर्णन हुन्; हरेक तामु गाउँमा जानिएका सबै पाठको गणना होइन। यो अभिलेखले समीक्षा पढेको हो, सबै मूल खण्डको विश्लेषण गरेको दाबी गर्दैन।
+Turin को समीक्षाअनुसार Strickland का सन् २०१८ का दुई खण्डमा बयानब्बे पेका लागि करिब १३,००० लाइन टिप्पणीसहितको ट्रान्सक्रिप्शन छ, साथै उनन्चास थप सामग्रीको सारांश करिब ४,००० लाइन। तिनमा विश्लेषणात्मक परिचय, नक्सा, तस्बिर, अनुक्रमणिका र साथको डिभिडीमा रेकर्डिङ पर्छ। यी सङ्ख्या त्यो प्रकाशित सङ्ग्रहको वर्णन हुन्; हरेक तामु गाउँमा जानिएका सबै पाठको गणना होइन। समीक्षा पढिएको हो, सबै मूल खण्डको विश्लेषण गरिएको छैन।
 
 ## [en] Landscape and remembered journeys
 
