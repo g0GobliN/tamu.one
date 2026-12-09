@@ -128,16 +128,13 @@ export const en = {
     chaptersTitle: "Chapters in this collection",
     bookChaptersTitle: "Chapters of the book",
     moreInLibrary: "More from the library",
-    bookNote:
-      "Numbered chapters appear in the book, in reading order. The rest are library articles you can read on their own.",
+    bookNote: "The numbered chapters follow the book's order. The rest stand alone.",
   },
   search: {
     eyebrow: "TAMU · CONNECTED KNOWLEDGE",
     title: "Search the whole library",
-    intro:
-      "Every article in the collection, in this language. A result opens at the passage it matched.",
-    prompt:
-      "Type a name, a place, a festival or a word — the search reads every chapter, not only the page you are on.",
+    intro: "Every article, in this language. A result opens at the passage it matched.",
+    prompt: "Type a name, a place, a festival or a word — the search reads every chapter.",
   },
   glossary: {
     eyebrow: "TAMU · WORDS AND NAMES",
@@ -184,9 +181,9 @@ export const en = {
     categoriesLabel: "Article categories",
     sortLabel: "Sort articles",
     startEyebrow: "NEW HERE? START HERE",
-    startTitle: "Read the archive as one story",
+    startTitle: "The book, as one story",
     startIntro:
-      "The archive is a shelf; the book is the path. These opening chapters follow the Tamu story from the first written records to the villages and festivals of the present, and each one picks up where the last left off.",
+      "These opening chapters follow the Tamu story from the first written records to the villages and festivals of the present, and each one picks up where the last left off.",
     startCta: "Begin with the first chapter",
     foundIn: "Found in",
   },
@@ -248,7 +245,7 @@ export const en = {
     title: "Recently reviewed",
     intro:
       "The chapters most recently checked against their sources, newest first. Every chapter carries the date it was last reviewed.",
-    note: "This page reads the review date stored with each chapter. Nothing here is a new claim — it is the existing library, ordered by when it was last checked.",
+    note: "Each chapter carries the date it was last checked. Nothing here is a new claim; the library is ordered by that date.",
     feed: "Follow updates with the RSS feed",
     empty: "No chapters have been reviewed yet.",
   },
@@ -271,7 +268,7 @@ export const en = {
     partWord: "Part",
     chaptersWord: "chapters",
     partNote: "Each chapter picks up where the last one stopped.",
-    browseNote: "Prefer to wander? Browse the library",
+    browseNote: "The whole library, in any order",
     parts: {
       record: {
         title: "Before the record",
@@ -333,7 +330,7 @@ export const en = {
     recordingsLede:
       "The audio and video played in the library, each with its performers, place, rights holder and licence.",
     recordingsNote:
-      "These are externally produced recordings, credited in full and used non-commercially. They play from this site rather than a third-party player, so pressing play loads no tracker. If you hold rights to a recording and want it changed or removed, write to us.",
+      "These are externally produced recordings, credited in full and used non-commercially. They play from our own files rather than a third-party player, so pressing play loads no tracker. If you hold rights to a recording and want it changed or removed, write to us.",
   },
   media: {
     listen: "Listen",
@@ -397,14 +394,14 @@ export const en = {
     letterParagraphs: [
       "My name is Vishal Gurung. I am a Gurung — a Tamu — and I build and maintain this site. TAMU began with a small, uncomfortable realisation: the things I grew up hearing were no longer being passed on, and the generation after mine was arriving at adulthood with questions nobody had a written answer to.",
       "In many Gurung homes the past arrives in fragments — a village that no longer appears on a map, a song sung only at funerals, a genealogy nobody under thirty can read. Language is the clearest measure of what is being lost: Tamu Kyi is giving way to Nepali and English, and with it go the words for kinship, ritual and landscape that translation cannot carry.",
-      "So this site gathers the record in one place, in both languages, and shows its working. It is independent and self-funded — no advertising, no paywalls, no tracking cookies. What is written here is not mine. It belongs to the people who lived it, and it is being kept for the people who come next.",
+      "So TAMU gathers the record in one place, in both languages, and shows its working. It is independent and self-funded — no advertising, no paywalls, no tracking cookies. What is written here is not mine. It belongs to the people who lived it, and it is being kept for the people who come next.",
     ],
     founderName: "Vishal Gurung",
     founderRole: "Founder and maintainer of TAMU",
     founderLinks: "Find me here",
     buildNotesLink: "Read how TAMU was built",
     stakesEyebrow: "WHY IT MATTERS NOW",
-    stakesTitle: "Four things this archive is trying to hold",
+    stakesTitle: "Four things worth holding",
     stakes: [
       {
         title: "A generation is asking",
@@ -420,7 +417,7 @@ export const en = {
       },
       {
         title: "Memory needs a place",
-        text: "Oral accounts survive only while someone records them, names them and credits the person who told them. This site is a place where a family can put what it knows before it is lost.",
+        text: "Oral accounts survive only while someone records them, names them and credits the person who told them. A family can put what it knows here before it is lost.",
       },
     ],
     recordEyebrow: "THE RECORD",
@@ -816,7 +813,7 @@ Anything else:
     timeline: {
       title: "Timeline",
       description:
-        "Explore Gurung history by date, from ancestral journeys to the worldwide Tamu community today.",
+        "Gurung history by date, from ancestral journeys to the worldwide Tamu community today.",
     },
     library: {
       title: "Knowledge library",
@@ -830,7 +827,7 @@ Anything else:
     listening: {
       title: "Listening room",
       description:
-        "Six recordings of Tamu Kyi speech, Gurung song and drumming that play on this site, each with its performer, place, date and licence.",
+        "Six recordings of Tamu Kyi speech, Gurung song and drumming, each with its performer, place, date and licence.",
     },
     search: {
       title: "Search the library",
@@ -849,7 +846,7 @@ Anything else:
     places: {
       title: "Places",
       description:
-        "Villages, valleys and pastures of the Gurung homeland, each gathered with its chapters, timeline and photograph.",
+        "Villages, valleys and pastures of the Gurung homeland, with the chapters, dated moments and photograph that belong to each.",
     },
     census: {
       title: "Census figures",
@@ -921,13 +918,13 @@ Anything else:
     eyebrow: "TAMU · PLACES",
     title: "Places in the archive",
     intro:
-      "Villages, valleys and pastures of the Gurung homeland. Each hub gathers the chapters, dated moments and photograph connected to one place.",
+      "Villages, valleys and pastures of the Gurung homeland. Each place holds the chapters, dated moments and photograph connected to it.",
     chapters: "Chapters about this place",
     chapterCount: "chapters",
     timeline: "Moments in the timeline",
     allMoments: "Full timeline",
     otherPlaces: "Other places",
-    note: "A hub does not add new claims. It collects what is already written and sourced in the library.",
+    note: "A place page adds no new claim. It holds what is written and sourced.",
   },
   census: {
     eyebrow: "TAMU · THE NUMBERS",
@@ -947,7 +944,7 @@ Anything else:
     tableSpeakers: "Mother-tongue speakers",
     share: "Share of Nepal's population",
     note: "Counts are not the whole story. The population chapter explains why the same figure can move for reasons that have nothing to do with births and deaths.",
-    readChapter: "Read how to read these numbers",
+    readChapter: "How these numbers were counted",
     sourcesTitle: "Where these figures come from",
     source2011: "Census 2011, Table 12: population by caste/ethnic group",
     source2021: "Census 2021: caste/ethnicity, language and religion",
