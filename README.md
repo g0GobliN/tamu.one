@@ -101,6 +101,7 @@ The museum is built from its own content and code.
 | [`/library`](https://tamu.one/library)       | Articles searchable by topic, region and evidence                          |
 | [`/timeline`](https://tamu.one/timeline)     | Dated events connected to their sources                                    |
 | [`/archive`](https://tamu.one/archive)       | A photographic collection with full credits                                |
+| [`/listening`](https://tamu.one/listening)   | Recordings of Tamu Kyi speech and Gurung song, with their rights           |
 | [`/sources`](https://tamu.one/sources)       | The references behind the museum                                           |
 | [`/contribute`](https://tamu.one/contribute) | A place to share knowledge and stories                                     |
 | [`/about`](https://tamu.one/about)           | How the project handles evidence                                           |
@@ -180,6 +181,7 @@ content/               # All of the words, outside the application code
 │   ├── spirituality/  homeland/  diaspora/
 ├── collections/       # Collection-page intros and theme lists (JSON)
 ├── timeline.json      # Dated events, both languages
+├── listening.json     # Recordings held by other archives, with their rights
 ├── sources.json       # Bibliography cited by the articles
 └── README.md          # How to edit, add and reuse the content
 
