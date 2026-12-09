@@ -91,6 +91,11 @@
         "title": "Wedding rites",
         "text": "Betrothal in a wooden cup, the feast as a ledger, and the bride's journey to another village.",
         "slug": "gurung-wedding"
+      },
+      {
+        "title": "Songs and sung speech",
+        "text": "Dohori, jhyaure, charitra, Sorathi and the laments — and the words people use for them.",
+        "slug": "gurung-songs"
       }
     ]
   },
@@ -180,6 +185,11 @@
         "title": "विवाहका विधि",
         "text": "काठको कुपामा हुने पुङ, हिसाबकिताब बन्ने भोज, र अर्को गाउँतिर दुलहीको यात्रा।",
         "slug": "gurung-wedding"
+      },
+      {
+        "title": "गीत र गाइने बोली",
+        "text": "दोहोरी, झ्याउरे, चरित्र, सोरठी र विलाप — र तिनलाई भनिने शब्दहरू।",
+        "slug": "gurung-songs"
       }
     ]
   }
