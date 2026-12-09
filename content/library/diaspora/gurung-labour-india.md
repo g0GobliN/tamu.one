@@ -54,8 +54,8 @@ The book records the family’s return to Thak in 2008 for the memorial ritual o
 
 ## [en] The limits of one family narrative
 
-This chapter is valuable because it is dated, personal and followed over several decades. It does not establish a single experience of Gurung migration to India or a current description of the family. The archive summarises published history without adding private contact details, inferred legal status or an invented conclusion to the story. Broader Indian Gurung profiles would require sources specific to the region, settlement history and community being described.
+The study is valuable because it is dated, personal and followed over several decades. It does not establish a single experience of Gurung migration to India, nor a current description of the family. The published history is summarised here without private contact details, inferred legal status or an invented ending. A broader Indian Gurung profile needs sources specific to the region, the settlement history and the community.
 
 ## [ne] एउटा परिवार-कथाको सीमा
 
-यो अध्याय मिति भएको, व्यक्तिगत र दशकौँसम्म पछ्याइएको हुनाले मूल्यवान् छ। यसले भारततिर गुरुङ बसाइँसराइको एउटै अनुभव वा परिवारको आजको विवरण स्थापित गर्दैन। अभिलेखले प्रकाशित इतिहास सारांश गर्छ, निजी सम्पर्क विवरण, अनुमानित कानुनी हैसियत वा कथाको बनावटी अन्त्य थप्दैन। भारतका फराकिलो गुरुङ परिचयका लागि वर्णन गरिएको क्षेत्र, बस्ती-इतिहास र समुदाय-विशेष स्रोत चाहिन्छ।
+अध्ययन मिति भएको, व्यक्तिगत र दशकौँसम्म पछ्याइएको हुनाले मूल्यवान् छ। यसले भारततिर गुरुङ बसाइँसराइको एउटै अनुभव वा परिवारको आजको विवरण स्थापित गर्दैन। प्रकाशित इतिहास यहाँ निजी सम्पर्क विवरण, अनुमानित कानुनी हैसियत वा बनावटी अन्त्य थप्न नगरी सारांश गरिएको छ। भारतका फराकिलो गुरुङ परिचयका लागि क्षेत्र, बस्ती-इतिहास र समुदाय-विशेष स्रोत चाहिन्छ।
