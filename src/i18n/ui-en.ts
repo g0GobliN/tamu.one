@@ -337,11 +337,6 @@ export const en = {
     listen: "Listen",
     watch: "Watch",
     source: "Source record",
-    playAudio: "Play the recording",
-    playVideo: "Play the video",
-    stop: "Stop",
-    openAudio: "Open the audio file",
-    openVideo: "Open the video file",
     silentLead:
       "The first few seconds of this source recording are silent; playback begins just after them.",
   },

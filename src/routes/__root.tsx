@@ -185,8 +185,8 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang={lang}>
       <head>
-        {/* Inlined rather than fetched: an inline recording's play button has to
-            work on the very first click, before any script could be downloaded. */}
+        {/* Inlined rather than fetched: a recording that opens with silence is
+            skipped past on the first play, before any script is downloaded. */}
         <script dangerouslySetInnerHTML={{ __html: mediaControlsScript }} />
         <HeadContent />
       </head>

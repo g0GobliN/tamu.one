@@ -18,13 +18,17 @@ function escapeHtml(value: string) {
  * presses play. Every item carries its performers, place, rights holder and
  * licence; an unknown id renders nothing rather than an empty player.
  *
- * The player and its button are written once, on the server, and are not
- * re-rendered on the client: React hydrating a media element reapplies its
- * attributes, which reloads the file and drops whatever the reader had started.
- * The plain script inlined into the document head owns the button instead — it
- * is live before the bundle downloads, so the very first click plays. It starts
- * the recording unmuted at full volume, skips a silent lead-in once, stops on a
- * second click, and keeps the label in step.
+ * The browser's own controls are the only controls: its play button, volume,
+ * scrubber and fullscreen are the ones a reader already knows, on a phone and
+ * on a desktop, and a second set beside them only repeated the work. The player
+ * is written once, on the server, and is not re-rendered on the client: React
+ * hydrating a media element reapplies its attributes, which reloads the file and
+ * drops whatever the reader had started.
+ *
+ * A recording whose file opens with silence carries its start time in
+ * `data-start-at`. The small script inlined into the document head reads it and
+ * moves the reader past the silence the first time playback begins, so the
+ * player itself needs no extra button.
  */
 export function MediaFigure({ id }: { id: string }) {
   const locale = useLocale();
@@ -34,39 +38,29 @@ export function MediaFigure({ id }: { id: string }) {
   const item = localizeRecording(record, locale);
   const Icon = item.kind === "video" ? Video : Headphones;
   const lead = item.startAtSeconds ?? 0;
-  const playLabel = item.kind === "video" ? ui.media.playVideo : ui.media.playAudio;
-  const fileLabel = item.kind === "video" ? ui.media.openVideo : ui.media.openAudio;
-
-  const button = [
-    `<button type="button" class="media-toggle" data-media-toggle`,
-    ` data-play-label="${escapeHtml(playLabel)}"`,
-    ` data-stop-label="${escapeHtml(ui.media.stop)}"`,
-    ` data-title="${escapeHtml(item.title)}"`,
-    lead > 0 ? ` data-start-at="${lead}"` : "",
-    ` aria-label="${escapeHtml(`${playLabel}: ${item.title}`)}"`,
-    ` aria-pressed="false">${escapeHtml(playLabel)}</button>`,
-    `<a class="media-file-link" href="${escapeHtml(item.src)}" target="_blank" rel="noreferrer"`,
-    ` aria-label="${escapeHtml(`${fileLabel}: ${item.title}`)}">${escapeHtml(fileLabel)}</a>`,
-  ].join("");
+  const leadAttr = lead > 0 ? ` data-start-at="${lead}"` : "";
 
   const player =
     item.kind === "video"
       ? [
           `<video controls preload="metadata" playsinline`,
           item.poster ? ` poster="${escapeHtml(item.poster)}"` : "",
+          leadAttr,
           ` src="${escapeHtml(item.src)}" aria-label="${escapeHtml(item.title)}">`,
           `<a href="${escapeHtml(item.src)}">${escapeHtml(item.title)}</a></video>`,
         ].join("")
       : [
-          `<audio controls preload="metadata" src="${escapeHtml(item.src)}"`,
+          `<audio controls preload="metadata"${leadAttr} src="${escapeHtml(item.src)}"`,
           ` aria-label="${escapeHtml(item.title)}">`,
           `<a href="${escapeHtml(item.src)}">${escapeHtml(item.title)}</a></audio>`,
         ].join("");
 
   return (
     <figure className="media-figure" id={`media-${item.id}`}>
-      <div className="media-controls" dangerouslySetInnerHTML={{ __html: button }} />
-      <div className="media-frame" dangerouslySetInnerHTML={{ __html: player }} />
+      <div
+        className={item.kind === "audio" ? "media-frame media-frame-audio" : "media-frame"}
+        dangerouslySetInnerHTML={{ __html: player }}
+      />
       <figcaption>
         <span className="media-kind">
           <Icon size={14} aria-hidden="true" />{" "}
