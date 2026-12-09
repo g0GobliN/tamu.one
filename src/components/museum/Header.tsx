@@ -43,6 +43,7 @@ export const navItems = [
   { to: "/geography", key: "homeland" },
   { to: "/diaspora", key: "diaspora" },
   { to: "/archive", key: "archive" },
+  { to: "/listening", key: "listening" },
   { to: "/help", key: "help" },
 ] as const;
 

@@ -12,6 +12,7 @@ export const ne: Ui = {
     homeland: "मातृभूमि",
     diaspora: "प्रवास",
     archive: "अभिलेख",
+    listening: "सुन्ने कोठा",
     help: "सहयोग",
     mainLabel: "मुख्य नेभिगेसन",
     mobileLabel: "मोबाइल नेभिगेसन",
@@ -41,6 +42,10 @@ export const ne: Ui = {
     allCollections: "सबै सङ्ग्रह",
     preparing: "यो सङ्ग्रहका लेखहरू तयार हुँदै छन्।",
   },
+  listening: {
+    audio: "अडियो",
+    video: "भिडियो",
+  },
   footer: {
     blurb:
       "हजारौँ वर्षका कथा। अनगिन्ती पुस्ता। एउटै जीवित सम्पदा — जो पढ्न चाहने जोकोहीका लागि खुला राखिएको छ।",
@@ -57,6 +62,7 @@ export const ne: Ui = {
     readingList: "पठन सूची",
     glossary: "शब्दावली",
     archive: "अभिलेख",
+    listening: "सुन्ने कोठा",
     about: "TAMU बारे",
     help: "सहयोग र कागजात",
     contribute: "योगदान",
@@ -804,6 +810,11 @@ export const ne: Ui = {
     archive: {
       title: "अभिलेख",
       description: "गुरुङ सम्पदासम्बन्धी स्रोतसहितका सबै लेखको पूर्ण TAMU अभिलेख खोज्नुहोस्।",
+    },
+    listening: {
+      title: "सुन्ने कोठा",
+      description:
+        "तामु क्यि बोली र गुरुङ गीतका रेकर्डिङ, ती बनाउने अभिलेखहरूमै राखिएका, र हरेकको अधिकार स्पष्ट लेखिएको।",
     },
     search: {
       title: "पुस्तकालय खोजी",

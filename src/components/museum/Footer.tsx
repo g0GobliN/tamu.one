@@ -13,6 +13,7 @@ export function Footer() {
     { to: "/places", label: ui.footer.places },
     { to: "/glossary", label: ui.footer.glossary },
     { to: "/archive", label: ui.footer.archive },
+    { to: "/listening", label: ui.footer.listening },
   ] as const;
 
   const projectLinks = [
