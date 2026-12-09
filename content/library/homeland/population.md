@@ -22,9 +22,9 @@ summaryNe: नेपालको २०२१ को जनगणनाले �
 
 ## [en] In Nepal
 
-The 2021 National Population and Housing Census counted 543,790 people who identified as Gurung. That number is the beginning of every count in this chapter, and it is worth pausing on what it actually is: a count of people inside Nepal, on a particular night, who chose one name from a list.
+The 2021 National Population and Housing Census counted 543,790 people who identified as Gurung. That number is the foundation of every other count, and its nature needs stating: a count of people inside Nepal, on one night, who chose one name from a list.
 
-Within those limits it is solid, and it is the figure to quote when a figure is needed. It is also the reason the rest of this chapter has to be careful, because a census counts categories and a community is not a category. The largest communities live in Gandaki Province, in Kaski, Lamjung, Syangja, Tanahun, Gorkha, Parbat and Manang, as well as in Kathmandu and Pokhara. Those districts are where the book's older chapters take place, and the census shows that the old homeland still holds the largest part of the population.
+Within those limits it is solid, and it is the figure to quote when a figure is needed. It is also why every later figure needs care, because a census counts categories and a community is not a category. The largest communities live in Gandaki Province, in Kaski, Lamjung, Syangja, Tanahun, Gorkha, Parbat and Manang, as well as in Kathmandu and Pokhara. Those districts are where the book's older chapters take place, and the census shows that the old homeland still holds the largest part of the population.
 
 That last point is worth holding on to, because the story told about hill communities is usually a story of emptying villages. The census says something more complicated: the homeland still holds most Gurungs, even though it no longer holds most of their children's ambitions.
 
@@ -34,9 +34,9 @@ The figure also carries a warning about growth and decline that no single census
 
 ## [ne] नेपालमा
 
-सन् २०२१ को राष्ट्रिय जनगणना तथा आवास सर्वेक्षणले ५,४३,७९० जनाले आफूलाई गुरुङ भनेको देखायो। त्यो सङ्ख्या यो अध्यायका हरेक गन्तीको सुरुवात हो, र यो के हो भन्नेमा अलि रोकिनु जरुरी छ: नेपालभित्रका, एक तोकिएको रात, सूचीबाट एउटा नाम छान्ने मानिसको गन्ती।
+सन् २०२१ को राष्ट्रिय जनगणना तथा आवास सर्वेक्षणले ५,४३,७९० जनाले आफूलाई गुरुङ भनेको देखायो। त्यो सङ्ख्या हरेक अन्य गन्तीको आधार हो, र त्यसको प्रकृति स्पष्ट हुनुपर्छ: नेपालभित्रका, एक तोकिएको रात, सूचीबाट एउटा नाम छान्ने मानिसको गन्ती।
 
-ती सीमाभित्र त्यो ठोस छ, र सङ्ख्या चाहिँदा उद्धृत गर्नुपर्ने अङ्क त्यही हो। त्यही कारण यो अध्यायको बाँकी भाग होसियार हुनुपर्छ, किनकि जनगणना कोटि गन्छ र समुदाय कोटि होइन। सबैभन्दा ठूलो जनसङ्ख्या गण्डकी प्रदेशका कास्की, लमजुङ, स्याङ्जा, तनहुँ, गोर्खा, पर्वत र मनाङ जिल्लामा, साथै काठमाडौँ र पोखरामा छ। ती जिल्ला नै यो पुस्तकका पुराना अध्यायका ठाउँ हुन्, र जनगणनाले देखाउँछ कि पुरानो मातृभूमिले अझै जनसङ्ख्याको सबैभन्दा ठूलो भाग राखेको छ।
+ती सीमाभित्र त्यो ठोस छ, र सङ्ख्या चाहिँदा उद्धृत गर्नुपर्ने अङ्क त्यही हो। त्यही कारण हरेक अर्को अङ्कमा होसियारी चाहिन्छ, किनकि जनगणना कोटि गन्छ र समुदाय कोटि होइन। सबैभन्दा ठूलो जनसङ्ख्या गण्डकी प्रदेशका कास्की, लमजुङ, स्याङ्जा, तनहुँ, गोर्खा, पर्वत र मनाङ जिल्लामा, साथै काठमाडौँ र पोखरामा छ। ती जिल्ला नै यो पुस्तकका पुराना अध्यायका ठाउँ हुन्, र जनगणनाले देखाउँछ कि पुरानो मातृभूमिले अझै जनसङ्ख्याको सबैभन्दा ठूलो भाग राखेको छ।
 
 त्यो अन्तिम कुरा समातेर राख्नु जरुरी छ, किनकि पहाडी समुदायबारे सुनाइने कथा प्रायः गाउँ खाली हुने कथा हो। जनगणना अझ जटिल कुरा भन्छ: मातृभूमिले अझै धेरै गुरुङ राख्छ, भले उसले उनीहरूका छोराछोरीको महत्त्वाकांक्षा राख्न छाडेको छ।
 
@@ -74,9 +74,9 @@ Outside Nepal the counting becomes guesswork. Large communities live in India, e
 
 Some count citizenship, some count language, some count membership of an association. A figure compiled from community estimates may count everyone who has ever attended a Lhosar; a figure from a national census may count only those who wrote the name on the form. Neither is wrong; they are answers to different questions, and the mistake is to put them in the same table and add them up.
 
-The consequence is that any global number for Gurungs is an estimate wearing the clothes of a statistic. A responsible account says "tens of thousands" and names the survey it came from. An irresponsible one says "one million" and names nothing, and then gets repeated until it looks like a fact. This chapter uses numbers where they are measured and refuses to invent them where they are not.
+The consequence is that any global number for Gurungs is an estimate wearing the clothes of a statistic. A responsible account says "tens of thousands" and names the survey it came from. An irresponsible one says "one million" and names nothing, and then gets repeated until it looks like a fact. Numbers appear here where they are measured, never where they are not.
 
-There is a further complication in India, where many Gurung families have been settled for generations in Sikkim, Darjeeling and the north-east and where community records, school registers and local association lists are often better than any national table. Those records count members of particular organisations, not members of a people, and the two are not the same. Reading them well means asking who kept the list and why, which is the same discipline the rest of this book applies to every source.
+There is a further complication in India, where many Gurung families have been settled for generations in Sikkim, Darjeeling and the north-east and where community records, school registers and local association lists are often better than any national table. Those records count members of particular organisations, not members of a people, and the two are not the same. Reading them well means asking who kept the list and why.
 
 The practical effect is that a Gurung reader looking for their own community's size will find three or four numbers and no way to reconcile them. The census figure is the most defensible for Nepal; the Indian figures are the least; the diaspora estimates are the most variable. A book that wants to be useful has to teach that distinction rather than pick the largest number and print it.
 
@@ -86,9 +86,9 @@ The practical effect is that a Gurung reader looking for their own community's s
 
 कसैले नागरिकता गन्छ, कसैले भाषा, कसैले संस्थाको सदस्यता। समुदायको अनुमानबाट बनेको अङ्कले कहिल्यै ल्होसारमा आएका सबैलाई गन्न सक्छ; राष्ट्रिय जनगणनाको अङ्कले फारममा नाम लेख्नेलाई मात्र। कुनै पनि गलत छैन; ती फरक प्रश्नका जवाफ हुन्, र गल्ती तिनलाई एउटै तालिकामा राखेर जोड्नु हो।
 
-परिणाम यो हो: गुरुङको कुनै पनि विश्वव्यापी सङ्ख्या तथ्याङ्कको लुगा लगाएको अनुमान हो। जिम्मेवार वर्णनले "दसौँ हजार" भन्छ र कुन सर्वेक्षणबाट आयो भन्ने नाम लिन्छ। अजिम्मेवार वर्णनले "दस लाख" भन्छ र केही नाम लिँदैन, र त्यसपछि त्यो दोहोरिँदै तथ्यजस्तो देखिन्छ। यो अध्याय जहाँ नापिएको छ त्यहाँ सङ्ख्या प्रयोग गर्छ, र जहाँ नापिएको छैन त्यहाँ बनाउन इन्कार गर्छ।
+परिणाम यो हो: गुरुङको कुनै पनि विश्वव्यापी सङ्ख्या तथ्याङ्कको लुगा लगाएको अनुमान हो। जिम्मेवार वर्णनले "दसौँ हजार" भन्छ र कुन सर्वेक्षणबाट आयो भन्ने नाम लिन्छ। अजिम्मेवार वर्णनले "दस लाख" भन्छ र केही नाम लिँदैन, र त्यसपछि त्यो दोहोरिँदै तथ्यजस्तो देखिन्छ। नापिएको ठाउँमा सङ्ख्या आउँछ, ननापिएको ठाउँमा कहिल्यै आउँदैन।
 
-भारतमा अझ एउटा जटिलता छ, जहाँ धेरै गुरुङ परिवार पुस्तौँदेखि सिक्किम, दार्जिलिङ र पूर्वोत्तरमा बसेका छन् र जहाँ सामुदायिक अभिलेख, विद्यालय-दर्ता र स्थानीय संस्थाका सूची कुनै राष्ट्रिय तालिकाभन्दा राम्रो हुन्छन्। ती अभिलेखले विशेष संस्थाका सदस्य गन्छन्, जनताका सदस्य होइन, र दुवै एउटै होइनन्। राम्रोसँग पढ्नु भनेको सूची कसले राख्यो र किन भन्ने सोध्नु हो, जो यो पुस्तकले हरेक स्रोतमा लगाउने अनुशासन हो।
+भारतमा अझ एउटा जटिलता छ, जहाँ धेरै गुरुङ परिवार पुस्तौँदेखि सिक्किम, दार्जिलिङ र पूर्वोत्तरमा बसेका छन् र जहाँ सामुदायिक अभिलेख, विद्यालय-दर्ता र स्थानीय संस्थाका सूची कुनै राष्ट्रिय तालिकाभन्दा राम्रो हुन्छन्। ती अभिलेखले विशेष संस्थाका सदस्य गन्छन्, जनताका सदस्य होइन, र दुवै एउटै होइनन्। राम्रोसँग पढ्नु भनेको सूची कसले राख्यो र किन भन्ने सोध्नु हो।
 
 व्यावहारिक असर यो हो: आफ्नै समुदायको आकार खोज्ने गुरुङ पाठकले तीन-चार सङ्ख्या भेट्छन् र मिलाउने बाटो भेट्दैनन्। नेपालका लागि जनगणनाको अङ्क सबैभन्दा रक्षायोग्य छ; भारतका अङ्क सबैभन्दा कम; प्रवासका अनुमान सबैभन्दा चञ्चल। उपयोगी हुन चाहने पुस्तकले सबैभन्दा ठूलो सङ्ख्या छानेर छाप्नुभन्दा त्यो भेद सिकाउनुपर्छ।
 
@@ -126,7 +126,7 @@ Community organisations produce estimates that range widely, inflated by enthusi
 
 What is not in doubt is what those people inherit. A language that fewer of them speak, a set of clans that still regulates who they may marry, and a ritual calendar that tells them when to come home. That inheritance is the subject of the chapters that follow, beginning with the question of where it came from.
 
-The word "diaspora" itself needs care here. It is used for communities that have been abroad for five generations, such as those in Sikkim and the Indian cantonments, and for communities formed in the last thirty years, such as those in Britain and the Gulf. Their relationships to Nepal differ: one may hold citizenship and land, the other may never have seen the village its grandparents left. Counting them together produces a number that describes nothing in particular, which is one more reason this chapter declines to produce one.
+The word "diaspora" itself needs care here. It is used for communities that have been abroad for five generations, such as those in Sikkim and the Indian cantonments, and for communities formed in the last thirty years, such as those in Britain and the Gulf. Their relationships to Nepal differ: one may hold citizenship and land, the other may never have seen the village its grandparents left. Counting them together produces a number that describes nothing in particular.
 
 Diaspora is a word that flatters some communities and misfiles others. A family in Sikkim whose ancestors arrived in the nineteenth century is not in the same situation as a family in Aldershot whose grandparents arrived in the 1980s, and neither is in the same situation as a labourer in the Gulf on a two-year contract who sends money home and intends to return. Any account that treats them as one population will get the numbers wrong and the experience wrong at the same time.
 
@@ -140,6 +140,6 @@ Diaspora is a word that flatters some communities and misfiles others. A family 
 
 शङ्का नभएको कुरा ती मानिसले के पाइन्छ भन्ने हो। भाषा, जो उनीहरूमध्ये थोरैले बोल्छन्; क्ले-समूह, जसले अझै कससँग विवाह गर्ने तय गर्छ; र कर्मकाण्डी पात्रो, जसले कहिले घर फर्कने बताउँछ। त्यो उत्तराधिकार अबका अध्यायको विषय हो, र त्यो कहाँबाट आयो भन्ने प्रश्नबाट सुरु हुन्छ।
 
-"प्रवास" शब्दलाई पनि यहाँ होसियारी चाहिन्छ। यो पाँच पुस्तादेखि विदेशमा भएका समुदायका लागि प्रयोग हुन्छ, जस्तै सिक्किम र भारतीय छाउनीका, र पछिल्लो तीस वर्षमा बनेका समुदायका लागि पनि, जस्तै बेलायत र खाडीका। नेपालसँग तिनको सम्बन्ध फरक छ: एउटासँग नागरिकता र जग्गा हुन सक्छ, अर्काले हजुरबुबाले छोडेको गाउँ कहिल्यै नदेखेको हुन सक्छ। तिनलाई सँगै गन्दा कुनै खास कुरा नबुझाउने सङ्ख्या बन्छ, जो यो अध्यायले सङ्ख्या नदिने अर्को कारण हो।
+"प्रवास" शब्दलाई पनि यहाँ होसियारी चाहिन्छ। यो पाँच पुस्तादेखि विदेशमा भएका समुदायका लागि प्रयोग हुन्छ, जस्तै सिक्किम र भारतीय छाउनीका, र पछिल्लो तीस वर्षमा बनेका समुदायका लागि पनि, जस्तै बेलायत र खाडीका। नेपालसँग तिनको सम्बन्ध फरक छ: एउटासँग नागरिकता र जग्गा हुन सक्छ, अर्काले हजुरबुबाले छोडेको गाउँ कहिल्यै नदेखेको हुन सक्छ। तिनलाई सँगै गन्दा कुनै खास कुरा नबुझाउने सङ्ख्या बन्छ।
 
 प्रवास शब्दले कुनै समुदायलाई चाप्लुसी गर्छ र कुनैलाई गलत फाइलमा राख्छ। सिक्किमको त्यो परिवार, जसका पुर्खा उन्नाइसौँ शताब्दीमा आए, Aldershot को त्यो परिवारसँग एउटै अवस्थामा छैन जसका हजुरबुबा १९८० को दशकमा आए, र दुवै खाडीमा दुई वर्षे करारमा गएर पैसा पठाउने र फर्कने मन गर्ने श्रमिकसँग एउटै अवस्थामा छैनन्। तिनलाई एउटै जनसङ्ख्या मान्ने कुनै पनि वर्णनले सङ्ख्या र अनुभव दुवै गलत गर्छ।

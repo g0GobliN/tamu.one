@@ -54,8 +54,8 @@ Earthen floors, roofs, firewood supplies and water access require repeated atten
 
 ## [en] Looking beyond picturesque villages
 
-Tourism photographs often foreground stone roofs and mountain views, but the sources also invite attention to storage, sanitation, household labour and changing income. A museum reconstruction can suggest an interior arrangement, yet it cannot replace a dated account from a particular home. This archive identifies reconstructed imagery accordingly. Architectural heritage is strongest when it records the builders, household and circumstances of change, rather than requiring a living village to remain visually unchanged for visitors.
+Tourism photographs often foreground stone roofs and mountain views, but the sources also invite attention to storage, sanitation, household labour and changing income. A museum reconstruction can suggest an interior arrangement, yet it cannot replace a dated account from a particular home. Reconstructed imagery is identified as such. Architectural heritage is strongest when it records the builders, household and circumstances of change, rather than requiring a living village to remain visually unchanged for visitors.
 
 ## [ne] रमणीय गाउँभन्दा पर हेर्ने
 
-पर्यटनका तस्बिरले प्रायः ढुङ्गाको छाना र हिमाली दृश्य अगाडि ल्याउँछन्, तर स्रोतले भण्डारण, सरसफाइ, घरेलु श्रम र बदलिँदो आयतिर पनि ध्यान दिन भन्छन्। सङ्ग्रहालयको पुनर्निर्माणले भित्री बनोट सङ्केत गर्न सक्छ, तर विशेष घरको मिति भएको विवरणको विकल्प हुन सक्दैन। यो अभिलेखले पुनर्निर्मित तस्बिरलाई त्यसैअनुसार चिनाउँछ। वास्तु-सम्पदा तब बलियो हुन्छ जब यसले निर्माता, घरपरिवार र परिवर्तनका परिस्थिति अभिलेख गर्छ, आगन्तुकका लागि जीवित गाउँ देखिने रूपमा अपरिवर्तित रहन बाध्य पार्दैन।
+पर्यटनका तस्बिरले प्रायः ढुङ्गाको छाना र हिमाली दृश्य अगाडि ल्याउँछन्, तर स्रोतले भण्डारण, सरसफाइ, घरेलु श्रम र बदलिँदो आयतिर पनि ध्यान दिन भन्छन्। सङ्ग्रहालयको पुनर्निर्माणले भित्री बनोट सङ्केत गर्न सक्छ, तर विशेष घरको मिति भएको विवरणको विकल्प हुन सक्दैन। पुनर्निर्मित तस्बिर त्यसैअनुसार चिनाइन्छ। वास्तु-सम्पदा तब बलियो हुन्छ जब यसले निर्माता, घरपरिवार र परिवर्तनका परिस्थिति अभिलेख गर्छ, आगन्तुकका लागि जीवित गाउँ देखिने रूपमा अपरिवर्तित रहन बाध्य पार्दैन।
