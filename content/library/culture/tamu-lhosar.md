@@ -26,7 +26,7 @@ Tamu Lhosar falls on the fifteenth day of that month, which usually lands at the
 
 The Nepal Tourism Board calls it the community's most vibrant cultural anchor, and Nepal observes it as a public holiday — which tells you how far a village new year has travelled. A date once kept by elders and lamas is now also a date on which offices close and ministers give speeches.
 
-Both of those things are true at once, and the chapter has to hold them together without preferring one. The date itself, though, is fixed by a calendar older than the holiday, and that is where the explanation starts.
+Both of those things are true at once, and neither cancels the other. The date itself, though, is fixed by a calendar older than the holiday, and that is where the explanation starts.
 
 The date also explains why the festival feels like a hinge. Poush is the middle of winter, the grain is in, the year's work is done and the next has not begun, and a community that lives by harvests has always needed a marker there. The Tamu calendar put its new year at exactly that point, which is one reason the date has survived every change of government.
 
@@ -40,7 +40,7 @@ A festival that falls in the dead of winter also has to be fed, and the feeding 
 
 नेपाल पर्यटन बोर्डले यसलाई समुदायको सबैभन्दा जीवन्त सांस्कृतिक आधार भन्छ, र नेपालले यसलाई सार्वजनिक बिदाका रूपमा मनाउँछ — जसले गाउँको नयाँ वर्ष कति टाढा पुग्यो भन्ने बताउँछ। एक समय वृद्ध र लामाले राख्ने मिति अब त्यो मिति पनि हो जुन दिन कार्यालय बन्द हुन्छन् र मन्त्री भाषण गर्छन्।
 
-ती दुवै कुरा एकैचोटि सत्य छन्, र अध्यायले कुनैलाई अगाडि नसारी दुवैलाई सँगै राख्नुपर्छ। मिति भने बिदाभन्दा पुरानो पात्रोले तोकेको छ, र व्याख्या त्यहीँबाट सुरु हुन्छ।
+ती दुवै कुरा एकैचोटि सत्य छन्, र एउटाले अर्कोलाई खारेज गर्दैन। मिति भने बिदाभन्दा पुरानो पात्रोले तोकेको छ, र व्याख्या त्यहीँबाट सुरु हुन्छ।
 
 मितिले यो चाड किन ढोका जस्तो लाग्छ पनि बुझाउँछ। पुष हिउँदको बीच हो, अन्न भित्र आइसकेको छ, वर्षको काम सकिएको छ र अर्को सुरु भएको छैन, र बालीमा बाँच्ने समुदायलाई त्यहाँ सधैँ एउटा चिनार चाहिएको छ। तामु पात्रोले नयाँ वर्ष ठ्याक्कै त्यही बिन्दुमा राख्यो, र त्यही एउटा कारणले हरेक सरकार-परिवर्तनपछि पनि मिति बाँच्यो।
 
@@ -128,7 +128,7 @@ The stage also created a new kind of expert. Someone has to choreograph, someone
 
 ती बीसौँ शताब्दीको उत्तरार्धदेखि आदिवासी-अधिकार र सामुदायिक आन्दोलनसँगै बढे, र अब गाउँका विधि र सहरका चाड सँगसँगै छन्, हरेक ठाउँले आफ्नै तरिकाले मनाउँदै। काठमाडौँको समितिले चौर भाडामा लिन्छ र कार्यक्रम छाप्छ; गाउँको परिवारले दियो बाल्छ र देवस्थान जान्छ।
 
-त्यो वृद्धि पुरानो विधिको भ्रष्टता होइन, न केवल पुनर्जीवन। सार्वजनिक चाडले घरायसी विधिले नगर्ने काम गर्छ: यसले समुदायलाई हलमा, अधिकारी र क्यामेराअगाडि राख्छ, र दोस्रो पुस्ताका छोराछोरीलाई नाच र भाषा सिक्ने कारण दिन्छ जो अन्यथा हराउन सक्थे। यसले नाम र मान्यताबारे अघिल्ला अध्यायमा वर्णन गरिएका राजनीतिक बहसको मञ्च पनि बनाउँछ।
+त्यो वृद्धि पुरानो विधिको भ्रष्टता होइन, न केवल पुनर्जीवन। सार्वजनिक चाडले घरायसी विधिले नगर्ने काम गर्छ: यसले समुदायलाई हलमा, अधिकारी र क्यामेराअगाडि राख्छ, र दोस्रो पुस्ताका छोराछोरीलाई नाच र भाषा सिक्ने कारण दिन्छ जो अन्यथा हराउन सक्थे। यसले नाम र मान्यताबारेको राजनीतिक बहसको मञ्च पनि बनाउँछ।
 
 यसले गर्न नसक्ने काम घरायसी विधिलाई प्रतिस्थापन गर्नु हो, जहाँ वास्तवमा वर्ष फर्कन्छ। आयोजकलाई त्यो थाहा छ, त्यसैले कार्यक्रममा भाषणअघि आशीर्वाद प्रायः पर्छ। पात्रोले दुवैभन्दा शान्त काम पनि गर्छ: यो मानिस गन्छ।
 

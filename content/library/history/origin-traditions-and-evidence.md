@@ -50,7 +50,7 @@ The migration narrative has a geography, and some of it can be visited. Traditio
 
 The results do not amount to a date for the migration. They amount to something more modest and more useful: evidence that the landscape was occupied and travelled over long before the kingdoms, that routes remembered in ritual correspond to routes that can be walked, and that the places named in tradition are not arbitrary. A ruin at a remembered settlement does not prove that the ancestors named in a pye lived there. It does show that the memory is attached to a real place with a real history, which is more than a purely literary origin story would give.
 
-The same caution applies to the lake. Traditions that place the origin of the lineage beside a lake in the north may preserve a memory of a real landscape, a metaphorical geography, or both. No source cited in this library dates the departure, names the lake with certainty, or identifies a single migration. The temptation to turn the story into a route on a modern map — with arrows and dates — should be resisted, because the sources do not support it.
+The same caution applies to the lake. Traditions that place the origin of the lineage beside a lake in the north may preserve a memory of a real landscape, a metaphorical geography, or both. No source cited here dates the departure, names the lake with certainty, or identifies a single migration. The temptation to turn the story into a route on a modern map — with arrows and dates — should be resisted, because the sources do not support it.
 
 The northern orientation of Gurung tradition, though, is not a mystery, and it does not need a single folk migration to explain it. The homeland sits below the Himalayan passes that lead to Kyirong, and for centuries those passes carried salt, wool, butter, grain, chillies and manufactured goods between Tibet, the Nepal hills and the Indian plains. Monasteries, traders and herders moved along the same corridors, and the Gurung villages of the northern belt were part of a world in which Tibetan was a language of religion and trade as well as a neighbour's speech.
 
@@ -62,7 +62,7 @@ The northern connection also complicates the idea of a pure origin. Gurung mater
 
 Linguistics gives the clearest evidence that Gurungs are not recent arrivals from elsewhere in South Asia. Tamu Kyi belongs to the Tibeto-Burman family, and its closest relatives are Himalayan languages spoken by communities with whom Gurungs share deep structural features. The Glottolog catalogue classifies Gurung under its own branch of Tibeto-Burman, and the SIL sociolinguistic survey documents a language with substantial internal variation, spoken across a wide area and in close contact with Nepali.
 
-What linguistics cannot do is date the separation. The older method of glottochronology, which tried to convert vocabulary differences into centuries, has been abandoned by most linguists because its assumptions do not hold. Lexical borrowing, dialect contact and uneven rates of change make a simple clock impossible. A statement that "Gurung separated from its nearest relatives two thousand years ago" is not a finding of the sources this library uses; it is a guess dressed as a date. What can be said is that the language is old enough in the region to have diversified into village-level varieties, and that its speakers have been in contact with Tibetic, Nepali and other Himalayan languages for a very long time.
+What linguistics cannot do is date the separation. The older method of glottochronology, which tried to convert vocabulary differences into centuries, has been abandoned by most linguists because its assumptions do not hold. Lexical borrowing, dialect contact and uneven rates of change make a simple clock impossible. A statement that "Gurung separated from its nearest relatives two thousand years ago" is not a finding of the sources used here; it is a guess dressed as a date. What can be said is that the language is old enough in the region to have diversified into village-level varieties, and that its speakers have been in contact with Tibetic, Nepali and other Himalayan languages for a very long time.
 
 The SIL survey adds a second caution. It documents variation, not a single uniform language, and reports that speakers themselves associate different varieties with different villages. That pattern is what one expects from a population that has lived in the same landscape for many generations, spreading through valleys rather than arriving as a single block. It is consistent with the migration tradition, but it does not prove it.
 
@@ -82,7 +82,7 @@ That does not make them worthless. It makes them documents with an argument. A g
 
 ## [en] Four questions still open, and how to read them
 
-Four questions remain genuinely open, and the library should say so plainly. The first is whether the Gurung presence in the middle hills is the result of a single migration, a series of movements over many centuries, or a long-term continuity with local populations plus repeated arrivals along the northern corridor. The evidence — linguistic, archaeological and traditional — is compatible with all three, and no source cited here settles it.
+Four questions remain genuinely open. The first is whether the Gurung presence in the middle hills is the result of a single migration, a series of movements over many centuries, or a long-term continuity with local populations plus repeated arrivals along the northern corridor. The evidence — linguistic, archaeological and traditional — is compatible with all three, and no source cited here settles it.
 
 The second is chronology. Traditions place the origin in a remote past; chronicles give dates only for the valley; linguistics refuses to supply a date; archaeology dates sites, not peoples. Anyone who offers a precise century for the arrival of the Gurungs is going beyond the evidence.
 
@@ -150,7 +150,7 @@ SIL सर्वेक्षणले दोस्रो सावधानी �
 
 ## [ne] खुला प्रश्न र पढ्ने तरिका
 
-चार प्रश्न साँच्चै खुला छन्, र पुस्तकालयले त्यो स्पष्ट भन्नुपर्छ। पहिलो: मध्य पहाडमा गुरुङको उपस्थिति एउटै बसाइँसराइको परिणाम हो, शताब्दीयौँका धेरै आवागमनको, वा स्थानीय जनसंख्यासँगको दीर्घ निरन्तरता र उत्तरी कोरिडोरबाट बारम्बर आउने आगमनको संयोजन? भाषिक, पुरातात्त्विक र परम्परागत प्रमाण तीनैसँग मेल खान्छन्, र यहाँ उद्धृत कुनै स्रोतले टुङ्गो लगाउँदैन।
+चार प्रश्न साँच्चै खुला छन्। पहिलो: मध्य पहाडमा गुरुङको उपस्थिति एउटै बसाइँसराइको परिणाम हो, शताब्दीयौँका धेरै आवागमनको, वा स्थानीय जनसंख्यासँगको दीर्घ निरन्तरता र उत्तरी कोरिडोरबाट बारम्बर आउने आगमनको संयोजन? भाषिक, पुरातात्त्विक र परम्परागत प्रमाण तीनैसँग मेल खान्छन्, र यहाँ उद्धृत कुनै स्रोतले टुङ्गो लगाउँदैन।
 
 दोस्रो: कालक्रम। परम्पराले उत्पत्ति धेरै टाढाको अतीतमा राख्छ; वंशावलीले उपत्यकाको मात्र मिति दिन्छ; भाषाविज्ञानले मिति दिन मान्दैन; पुरातत्त्वले ठाउँको मिति दिन्छ, मानिसको होइन। गुरुङ आगमनको ठ्याक्कै शताब्दी दिने जोकोही प्रमाणभन्दा पर जान्छ।
 

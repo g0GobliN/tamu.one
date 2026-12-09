@@ -49,13 +49,13 @@ Pachyu and Klehpri ritual specialists use their own drums, cymbals and bells dur
 
 ## [en] Ghatu and Sorathi
 
-Ghatu is a sacred sung dance performed by young girls in a trance-like state, telling an old royal story. Sorathi is a dance-drama performed around festival times in many Gurung and Magar villages.
+Both Ghatu and Sorathi are carried by the mādal. In Ghatu the drummers sit with the male chorus and play through the night; in Sorathi they follow a narrator. Each form has its own tāls, and the slow lāmī and fast chhoṭī tāls of Sorathi are still taught to players who may never see the dance.
 
 [[media:madal-sorathi-lami-chhoti-tal]]
 
 ## [ne] घाटु र सोरठी
 
-घाटु किशोरीले समाधिजस्त अवस्थामा गाउने र नाच्ने पवित्र नृत्य हो, जसले पुरानो राजकीय कथा भन्छ। सोरठी धेरै गुरुङ र मगर गाउँमा चाडपर्वतिर देखाइने नृत्य-नाटक हो।
+घाटु र सोरठी दुवै मादलमा टेकिन्छन्। घाटुमा मादलवादक पुरुष समूहसँगै बस्छन् र रातभर बजाउँछन्; सोरठीमा तिनी सुनाउने कथावाचकलाई पछ्याउँछन्। हरेक विधाका आफ्नै ताल छन्, र सोरठीका ढिलो लामी तथा छिटो छोटी ताल अझै पनि नाच नदेख्ने बजाउनेलाई सिकाइन्छ।
 
 [[media:madal-sorathi-lami-chhoti-tal]]
 
@@ -67,15 +67,15 @@ Today Gurung artists mix old tunes with modern pop, and Tamu songs are shared on
 
 आज गुरुङ कलाकारले पुरानो धुनलाई आधुनिक पपसँग मिसाउँछन्, र तामु गीत अनलाइन संसारभर, विशेषगरी ल्होसारमा, साझा हुन्छन्।
 
-## [en] Song genres and their occasions
+## [en] How a song is arranged
 
-Gurung song is not one genre but several, each tied to an occasion. Work songs accompany planting, weeding and harvest, setting a rhythm for collective labour and allowing complaints and jokes to be voiced indirectly. Rodhi songs are improvised exchanges between young men and young women, competitive and flirtatious, and they preserve a poetic vocabulary that ordinary speech does not use. Laments are performed by women at funerals, praising the dead and expressing grief in formulaic language. Ghatu songs narrate a long story over hours, and festival songs accompany dance. To understand the music, one has to know who is singing, to whom, on what occasion, and what is forbidden to say in that setting.
+Each kind of singing carries its own arrangement of instruments and voices. The mādal keeps the beat under the Rodhi exchanges, the Ghatu night and the festival dances, and the sarangi accompanies a singer or a storyteller. At a rite the drums and bells have a different job: the specialist uses them to call and guide spirits rather than to accompany a song. A genre is therefore also an arrangement — who sings, which drum is present, and whether a bowed instrument joins in. To understand the sound, one has to know who is singing, to whom, on what occasion, and what is forbidden to say in that setting.
 
 [[media:charitra-tamu-song]]
 
-## [ne] गीतका प्रकार र तिनका अवसर
+## [ne] गीत कसरी मिलाइन्छ
 
-गुरुङ गीत एउटै प्रकार होइन; हरेक अवसरसँग जोडिएका धेरै प्रकार छन्। कामका गीत रोपाइँ, गोडाइ र भित्र्याउँदा गाइन्छ, सामूहिक श्रमको लय दिन्छ र गुनासो तथा हाँसो अप्रत्यक्ष रूपमा व्यक्त गर्न दिन्छ। रोदीका गीत युवा पुरुष र महिलाबीचका सुधारिएका सवाल-जवाफ हुन्, प्रतिस्पर्धी र प्रेमपूर्ण, र साधारण बोलीमा नभएको काव्यिक शब्दभण्डार जोगाउँछन्। अन्त्येष्टिमा महिलाले गाउने विलापले मृतकको प्रशंसा गर्छ र शोक सूत्रगत भाषामा व्यक्त गर्छ। घाटुका गीत घण्टौँ लामो कथा सुनाउँछन्, र चाडका गीत नाचसँगै चल्छन्। सङ्गीत बुझ्न कसले गाइरहेको छ, कसलाई, कुन अवसरमा, र त्यो सन्दर्भमा के भन्न निषेध छ भन्ने थाहा पाउनुपर्छ।
+हरेक किसिमको गाइने कामसँग आफ्नै बाजा र स्वरको मिलाइ हुन्छ। रोदीको जुहारी, घाटुको रात र चाडको नाचमुनि मादलले ताल राख्छ, र सारङ्गीले गायक वा कथावाचकलाई साथ दिन्छ। विधिमा ढोल र झ्यालीको काम फरक हुन्छ: विशेषज्ञले ती आत्मालाई बोलाउन र डोर्‍याउन प्रयोग गर्छन्, गीतको साथ दिन होइन। त्यसैले विधा भनेको बाजाको मिलाइ पनि हो — कसले गाउँछ, कुन ढोल छ, र तार बाजा सँगै आउँछ कि आउँदैन। स्वर बुझ्न कसले गाइरहेको छ, कसलाई, कुन अवसरमा, र त्यो सन्दर्भमा के भन्न निषेध छ भन्ने थाहा पाउनुपर्छ।
 
 [[media:charitra-tamu-song]]
 

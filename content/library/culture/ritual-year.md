@@ -40,11 +40,11 @@ The best-known fixed point is the fifteenth of Poush, usually at the end of Dece
 
 ## [en] The Ghatu season
 
-Ghatu, the sung dance-drama performed by young girls, belongs to particular months rather than to the whole year. Troupes rehearse for weeks, and performances are tied to auspicious occasions, often in the dry season when travel and outdoor gathering are possible; Ghatu Purnima and Chandi Purnima are among the days associated with it in different places. A girl chosen to dance undergoes restrictions and preparation, and the performance itself may involve trance-like states that are understood as the presence of the story’s characters rather than as entertainment. The songs narrate a royal story but also describe ordinary village life, the seasons and the fields, so that the ritual year and the agricultural year are folded into one another in performance.
+Ghatu belongs to particular months rather than to the whole year. Troupes rehearse for weeks, and performances are tied to auspicious occasions, often in the dry season when travel and outdoor gathering are possible; Ghatu Purnima and Chandi Purnima are among the days associated with it in different places. The songs describe ordinary village life, the seasons and the fields as well as the royal story, so that the ritual year and the agricultural year are folded into one another in performance. A form that keeps to a season is not a show that can be moved to any week of the year.
 
 ## [ne] घाटुको सिजन
 
-किशोरीहरूद्वारा प्रस्तुत गाइने नृत्य-नाटक घाटु वर्षभरको होइन, निश्चित महिनाको हो। टोलीले हप्तौँ रिहर्सल गर्छ, र प्रस्तुति शुभ अवसरसँग जोडिन्छ, प्रायः सुख्खा मौसममा जब यात्रा र खुला भेला सम्भव हुन्छ; घाटु पूर्णिमा र चण्डी पूर्णिमा फरक ठाउँमा यससँग जोडिएका दिन हुन्। छानिएकी किशोरीले निषेध र तयारी पूरा गर्नुपर्छ, र प्रस्तुतिमा कथाका पात्रको उपस्थिति मानिने आवेशजस्तो अवस्था आउन सक्छ — मनोरञ्जन मात्र होइन। गीतले राजकीय कथा सुनाउँछन्, तर साधारण गाउँ-जीवन, ऋतु र खेत पनि वर्णन गर्छन्, त्यसैले कर्मकाण्डी वर्ष र कृषि-वर्ष प्रस्तुतिभित्रै एकअर्कामा पस्छन्।
+घाटु वर्षभरको होइन, निश्चित महिनाको हो। टोलीले हप्तौँ रिहर्सल गर्छ, र प्रस्तुति शुभ अवसरसँग जोडिन्छ, प्रायः सुख्खा मौसममा जब यात्रा र खुला भेला सम्भव हुन्छ; घाटु पूर्णिमा र चण्डी पूर्णिमा फरक ठाउँमा यससँग जोडिएका दिन हुन्। गीतले राजकीय कथा मात्र होइन, साधारण गाउँ-जीवन, ऋतु र खेत पनि वर्णन गर्छन्, त्यसैले कर्मकाण्डी वर्ष र कृषि-वर्ष प्रस्तुतिभित्रै एकअर्कामा पस्छन्। ऋतु मिलाएर गरिने विधि वर्षको कुनै पनि हप्तामा सार्न मिल्ने कार्यक्रम होइन।
 
 ## [en] First fruits, cattle and the fields
 

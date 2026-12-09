@@ -24,7 +24,7 @@ summaryNe: नेपालको २०२१ को जनगणनाले �
 
 The 2021 National Population and Housing Census counted 543,790 people who identified as Gurung. That number is the foundation of every other count, and its nature needs stating: a count of people inside Nepal, on one night, who chose one name from a list.
 
-Within those limits it is solid, and it is the figure to quote when a figure is needed. It is also why every later figure needs care, because a census counts categories and a community is not a category. The largest communities live in Gandaki Province, in Kaski, Lamjung, Syangja, Tanahun, Gorkha, Parbat and Manang, as well as in Kathmandu and Pokhara. Those districts are where the book's older chapters take place, and the census shows that the old homeland still holds the largest part of the population.
+Within those limits it is solid, and it is the figure to quote when a figure is needed. It is also why every later figure needs care, because a census counts categories and a community is not a category. The largest communities live in Gandaki Province, in Kaski, Lamjung, Syangja, Tanahun, Gorkha, Parbat and Manang, as well as in Kathmandu and Pokhara. Those districts are where much of the older history takes place, and the census shows that the old homeland still holds the largest part of the population.
 
 That last point is worth holding on to, because the story told about hill communities is usually a story of emptying villages. The census says something more complicated: the homeland still holds most Gurungs, even though it no longer holds most of their children's ambitions.
 
@@ -36,7 +36,7 @@ The figure also carries a warning about growth and decline that no single census
 
 सन् २०२१ को राष्ट्रिय जनगणना तथा आवास सर्वेक्षणले ५,४३,७९० जनाले आफूलाई गुरुङ भनेको देखायो। त्यो सङ्ख्या हरेक अन्य गन्तीको आधार हो, र त्यसको प्रकृति स्पष्ट हुनुपर्छ: नेपालभित्रका, एक तोकिएको रात, सूचीबाट एउटा नाम छान्ने मानिसको गन्ती।
 
-ती सीमाभित्र त्यो ठोस छ, र सङ्ख्या चाहिँदा उद्धृत गर्नुपर्ने अङ्क त्यही हो। त्यही कारण हरेक अर्को अङ्कमा होसियारी चाहिन्छ, किनकि जनगणना कोटि गन्छ र समुदाय कोटि होइन। सबैभन्दा ठूलो जनसङ्ख्या गण्डकी प्रदेशका कास्की, लमजुङ, स्याङ्जा, तनहुँ, गोर्खा, पर्वत र मनाङ जिल्लामा, साथै काठमाडौँ र पोखरामा छ। ती जिल्ला नै यो पुस्तकका पुराना अध्यायका ठाउँ हुन्, र जनगणनाले देखाउँछ कि पुरानो मातृभूमिले अझै जनसङ्ख्याको सबैभन्दा ठूलो भाग राखेको छ।
+ती सीमाभित्र त्यो ठोस छ, र सङ्ख्या चाहिँदा उद्धृत गर्नुपर्ने अङ्क त्यही हो। त्यही कारण हरेक अर्को अङ्कमा होसियारी चाहिन्छ, किनकि जनगणना कोटि गन्छ र समुदाय कोटि होइन। सबैभन्दा ठूलो जनसङ्ख्या गण्डकी प्रदेशका कास्की, लमजुङ, स्याङ्जा, तनहुँ, गोर्खा, पर्वत र मनाङ जिल्लामा, साथै काठमाडौँ र पोखरामा छ। ती जिल्ला नै पुरानो इतिहासका मुख्य ठाउँ हुन्, र जनगणनाले देखाउँछ कि पुरानो मातृभूमिले अझै जनसङ्ख्याको सबैभन्दा ठूलो भाग राखेको छ।
 
 त्यो अन्तिम कुरा समातेर राख्नु जरुरी छ, किनकि पहाडी समुदायबारे सुनाइने कथा प्रायः गाउँ खाली हुने कथा हो। जनगणना अझ जटिल कुरा भन्छ: मातृभूमिले अझै धेरै गुरुङ राख्छ, भले उसले उनीहरूका छोराछोरीको महत्त्वाकांक्षा राख्न छाडेको छ।
 
@@ -50,7 +50,7 @@ Fewer people speak Gurung as a mother tongue than identify as Gurung, which is t
 
 The gap between the two numbers is the clearest measure of what is happening to the language, and it is wider among the young and the urban. A household can be entirely Gurung by name and entirely Nepali by speech, and in many towns that is now the ordinary case rather than the exception. The census records the outcome without explaining it, and the explanation is not mysterious: a language that is not used in school, in the market or on television has to be deliberately maintained, and deliberate maintenance is hard work.
 
-Religion is recorded in the same census, and the picture is mixed in a way that matters. Many Gurungs reported Buddhism, while others reported Hinduism or Bon, and in practice many families mix traditions rather than choosing one: a Buddhist household may keep a shamanic rite, and a Hindu one may call a lama. The categories on the form are not the categories people live by, and a chapter that treated them as a description of belief would be wrong about most households in the hills.
+Religion is recorded in the same census, and the picture is mixed in a way that matters. Many Gurungs reported Buddhism, while others reported Hinduism or Bon, and in practice many families mix traditions rather than choosing one: a Buddhist household may keep a shamanic rite, and a Hindu one may call a lama. The categories on the form are not the categories people live by, and treating them as a description of belief would be wrong about most households in the hills.
 
 The census question about language is more delicate than it looks. It asks for a mother tongue, which is supposed to be the language learned in childhood and still understood, and people answer it with different ideas in mind: the language their parents spoke, the language they speak best, or the language they would like to be counted under. For a community in which many adults are fluent in Nepali and understand Tamu Kyi without speaking it, the answer is a judgement as much as a fact, and it makes the language figures softer than the population figures.
 
@@ -62,7 +62,7 @@ None of this makes the language numbers meaningless; it makes them indicative. T
 
 दुई सङ्ख्याबीचको दूरी भाषालाई के भइरहेको छ भन्ने सबैभन्दा स्पष्ट मापन हो, र त्यो युवा तथा सहरीबीच अझ फराकिलो छ। एउटा घर नामले पूरै गुरुङ र बोलीले पूरै नेपाली हुन सक्छ, र धेरै सहरमा त्यो अब अपवाद होइन, सामान्य अवस्था हो। जनगणनाले नतिजा अभिलेख गर्छ, व्याख्या गर्दैन, र व्याख्या रहस्यमय छैन: विद्यालय, बजार वा टेलिभिजनमा नचल्ने भाषा जानाजान जोगाउनुपर्छ, र जानाजान जोगाउनु गाह्रो काम हो।
 
-धर्म पनि उही जनगणनामा अभिलेख हुन्छ, र चित्र मिश्रित छ, जुन महत्त्वपूर्ण छ। धेरै गुरुङले बौद्ध धर्म बताए, अरूले हिन्दु वा बोन, र व्यवहारमा धेरै परिवारले एउटा छान्नुभन्दा परम्परा मिसाउँछन्: बौद्ध घरले पनि कर्मकाण्डी विधि राख्न सक्छ, र हिन्दु घरले पनि लामा बोलाउन सक्छ। फारमका कोटि मानिसले बाँच्ने कोटि होइनन्, र तिनलाई विश्वासको वर्णन मान्ने अध्याय पहाडका धेरै घरबारे गलत हुन्थ्यो।
+धर्म पनि उही जनगणनामा अभिलेख हुन्छ, र चित्र मिश्रित छ, जुन महत्त्वपूर्ण छ। धेरै गुरुङले बौद्ध धर्म बताए, अरूले हिन्दु वा बोन, र व्यवहारमा धेरै परिवारले एउटा छान्नुभन्दा परम्परा मिसाउँछन्: बौद्ध घरले पनि कर्मकाण्डी विधि राख्न सक्छ, र हिन्दु घरले पनि लामा बोलाउन सक्छ। फारमका कोटि मानिसले बाँच्ने कोटि होइनन्, र तिनलाई विश्वासको वर्णन मान्नु पहाडका धेरै घरबारे गलत हुन्थ्यो।
 
 भाषाबारेको जनगणना-प्रश्न देखिनुभन्दा नाजुक छ। यसले मातृभाषा सोध्छ, जो बाल्यकालमा सिकेको र अझै बुझिने भाषा मानिन्छ, र मानिसले फरक धारणा राखेर जवाफ दिन्छन्: आमाबुबाले बोलेको भाषा, आफूले राम्ररी बोल्ने भाषा, वा जस्मुनि गनिन चाहेको भाषा। जहाँ धेरै वयस्क नेपालीमा धाराप्रवाह छन् र तामु क्यि बोल्न नसके पनि बुझ्छन्, त्यहाँ जवाफ तथ्यजत्तिकै निर्णय पनि हो, र त्यसले भाषाका अङ्कलाई जनसङ्ख्याका अङ्कभन्दा नरम बनाउँछ।
 
@@ -124,7 +124,7 @@ The Indian census does not enumerate Gurungs separately, though Sikkim, Darjeeli
 
 Community organisations produce estimates that range widely, inflated by enthusiasm or deflated by caution, and the numbers often serve an argument — about the size of a diaspora, the need for a community centre, the weight of a vote. Any global figure should therefore be treated as an order of magnitude, quoted with its source and year, and never used to win an argument.
 
-What is not in doubt is what those people inherit. A language that fewer of them speak, a set of clans that still regulates who they may marry, and a ritual calendar that tells them when to come home. That inheritance is the subject of the chapters that follow, beginning with the question of where it came from.
+What is not in doubt is what those people inherit. A language that fewer of them speak, a set of clans that still regulates who they may marry, and a ritual calendar that tells them when to come home. That inheritance begins with the question of where it came from.
 
 The word "diaspora" itself needs care here. It is used for communities that have been abroad for five generations, such as those in Sikkim and the Indian cantonments, and for communities formed in the last thirty years, such as those in Britain and the Gulf. Their relationships to Nepal differ: one may hold citizenship and land, the other may never have seen the village its grandparents left. Counting them together produces a number that describes nothing in particular.
 
@@ -138,7 +138,7 @@ Diaspora is a word that flatters some communities and misfiles others. A family 
 
 सामुदायिक संस्थाका अनुमान फराकिलो दायरामा छन् — उत्साहले बढेको वा सतर्कताले घटेको — र ती सङ्ख्या प्रायः एउटा तर्कको सेवा गर्छन्: प्रवास कति ठूलो, सामुदायिक केन्द्र किन चाहिन्छ, कुन मतको कति तौल। त्यसैले विश्वव्यापी कुनै पनि सङ्ख्यालाई परिमाणको कोटि मान्नुपर्छ, स्रोत तथा वर्षसहित उद्धृत गर्नुपर्छ, र कहिल्यै तर्क जित्न प्रयोग गर्नु हुँदैन।
 
-शङ्का नभएको कुरा ती मानिसले के पाइन्छ भन्ने हो। भाषा, जो उनीहरूमध्ये थोरैले बोल्छन्; क्ले-समूह, जसले अझै कससँग विवाह गर्ने तय गर्छ; र कर्मकाण्डी पात्रो, जसले कहिले घर फर्कने बताउँछ। त्यो उत्तराधिकार अबका अध्यायको विषय हो, र त्यो कहाँबाट आयो भन्ने प्रश्नबाट सुरु हुन्छ।
+शङ्का नभएको कुरा ती मानिसले के पाइन्छ भन्ने हो। भाषा, जो उनीहरूमध्ये थोरैले बोल्छन्; क्ले-समूह, जसले अझै कससँग विवाह गर्ने तय गर्छ; र कर्मकाण्डी पात्रो, जसले कहिले घर फर्कने बताउँछ। त्यो उत्तराधिकार कहाँबाट आयो भन्ने प्रश्नबाट सुरु हुन्छ।
 
 "प्रवास" शब्दलाई पनि यहाँ होसियारी चाहिन्छ। यो पाँच पुस्तादेखि विदेशमा भएका समुदायका लागि प्रयोग हुन्छ, जस्तै सिक्किम र भारतीय छाउनीका, र पछिल्लो तीस वर्षमा बनेका समुदायका लागि पनि, जस्तै बेलायत र खाडीका। नेपालसँग तिनको सम्बन्ध फरक छ: एउटासँग नागरिकता र जग्गा हुन सक्छ, अर्काले हजुरबुबाले छोडेको गाउँ कहिल्यै नदेखेको हुन सक्छ। तिनलाई सँगै गन्दा कुनै खास कुरा नबुझाउने सङ्ख्या बन्छ।
 

@@ -25,7 +25,7 @@ summaryNe: राज्य, वंशावली वा जनगणना क�
 
 ## [en] What “deep history” means here
 
-Every account of Gurung origins begins with a problem of scale. The periods that historians can date — the hill kingdoms, the Gurkha regiments, the census — cover only the last few centuries. Behind them lie many thousands of years during which the ancestors of today’s Tamu communities lived in the middle hills, and about which almost nothing was written down, because writing in this region arrived for other purposes and in other languages. “Deep history” is the name this library gives to that long, mostly unwritten span. It is not a single period and it does not have a single story; it is a set of questions that oral tradition, archaeology, linguistics and genetics each answer in a different way and on a different timescale.
+Every account of Gurung origins begins with a problem of scale. The periods that historians can date — the hill kingdoms, the Gurkha regiments, the census — cover only the last few centuries. Behind them lie many thousands of years during which the ancestors of today’s Tamu communities lived in the middle hills, and about which almost nothing was written down, because writing in this region arrived for other purposes and in other languages. “Deep history” is the name for that long, mostly unwritten span. It is not a single period and it does not have a single story; it is a set of questions that oral tradition, archaeology, linguistics and genetics each answer in a different way and on a different timescale.
 
 ## [ne] यहाँ “गहिरो इतिहास” भन्नाले के
 

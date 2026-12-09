@@ -23,7 +23,7 @@ Mumford's study of a Gurung death rite describes Tapje in Gyasumdo, Manang, and 
 
 The account follows a funeral — the preparations, the specialists, the offerings, the days of ritual — and in doing so it shows how a household's most private crisis is also a public performance of belonging. Who comes, who brings what, who chants, who wails, who cooks: every one of those is a statement about relationship, made in front of neighbours who will remember it.
 
-Gurung residents share the region with Tibetan communities, which makes the account a particular example of relationships across religious and linguistic traditions rather than a description of Manang as a whole. A funeral in Gyasumdo is a funeral in Gyasumdo. It is not a template for the district, let alone for the community, and the chapter treats it as one careful window rather than a summary.
+Gurung residents share the region with Tibetan communities, which makes the account a particular example of relationships across religious and linguistic traditions rather than a description of Manang as a whole. A funeral in Gyasumdo is a funeral in Gyasumdo. It is not a template for the district, let alone for the community, and it is one careful window rather than a summary.
 
 The funeral is also a lesson in how a small community absorbs a death. In a village of a few hundred people, everyone has a role, and the roles are not chosen on the day: they follow from clan, from marriage and from what a family did at the last funeral. That is why the account is valuable — it records a system working, not a ceremony isolated from ordinary life.
 
@@ -37,7 +37,7 @@ Mumford को गुरुङ मृत्यु-विधिको अध्�
 
 विवरणले एउटा अन्त्येष्टि पछ्याउँछ — तयारी, विशेषज्ञ, चढावा, दिनौँको कर्म — र त्यसो गर्दा देखाउँछ कि घरको सबैभन्दा निजी संकट पनि अपनत्वको सार्वजनिक प्रस्तुति हो। को आउँछ, को के ल्याउँछ, को वाचन गर्छ, को विलाप गर्छ, को पकाउँछ: हरेक कुरा सम्बन्धको भनाइ हो, सम्झिने छिमेकीसामु गरिएको।
 
-गुरुङ बासिन्दाले त्यो क्षेत्र तिब्बती समुदायसँग बाँड्छन्, जसले यो विवरणलाई धार्मिक र भाषिक परम्पराबीचको सम्बन्धको खास उदाहरण बनाउँछ, पूरै मनाङको वर्णन होइन। ग्यासुम्दोको अन्त्येष्टि ग्यासुम्दोकै अन्त्येष्टि हो। यो जिल्लाको ढाँचा होइन, समुदायको झन् होइन, र अध्यायले यसलाई सारांश होइन, एउटा होसियार झ्यालका रूपमा लिन्छ।
+गुरुङ बासिन्दाले त्यो क्षेत्र तिब्बती समुदायसँग बाँड्छन्, जसले यो विवरणलाई धार्मिक र भाषिक परम्पराबीचको सम्बन्धको खास उदाहरण बनाउँछ, पूरै मनाङको वर्णन होइन। ग्यासुम्दोको अन्त्येष्टि ग्यासुम्दोकै अन्त्येष्टि हो। यो जिल्लाको ढाँचा होइन, समुदायको झन् होइन, यो सारांश होइन, एउटा होसियार झ्याल हो।
 
 अन्त्येष्टि सानो समुदायले मृत्युलाई कसरी आत्मसात् गर्छ भन्ने पाठ पनि हो। केही सय मानिसको गाउँमा सबैको भूमिका हुन्छ, र भूमिका त्यो दिन छानिँदैन: ती क्लेबाट, विवाहबाट र अघिल्लो अन्त्येष्टिमा परिवारले के गर्‍यो भन्नेबाट आउँछन्। त्यसैले विवरण मूल्यवान् छ — यसले चलिरहेको व्यवस्था अभिलेख गर्छ, साधारण जीवनबाट अलग गरिएको कर्म होइन।
 
@@ -81,13 +81,13 @@ Any profile of another village needs its own documentation of settlement, local 
 
 The district is, in any case, more mixed than its reputation suggests. Trekking posters present Manang as one place with one culture, and the reality is a set of valleys whose villages differ in language, in monastic affiliation and in how they bury their dead. A village two hours' walk away may keep a different calendar.
 
-Avoiding a regional shortcut is not pedantry; it is the difference between describing a place and advertising it. The rest of the chapter therefore names what it can and leaves the rest open.
+Avoiding a regional shortcut is not pedantry; it is the difference between describing a place and advertising it. The account names what can be documented and leaves the rest open.
 
 The road changed the terms of that argument. Villages that were days from a market are now hours from one, and a family can build in concrete, import food and send a child to school in Kathmandu. What the road did not bring is a new set of ritual obligations, so the old ones continue, performed in houses that now have glass windows.
 
 A single October trek shows the valley at its most crowded and most prosperous. The same valley in February is a different place, and the same district in a village off the main route is a different society. Season and route are variables, and a description that does not name them is not a description.
 
-For the archive, the consequence is a rule: describe the place you can document, name the season and the route, and say what you have not seen. Manang is not a single subject, and a chapter that pretends otherwise would be easier to write and less true.
+For the archive, the consequence is a rule: describe the place you can document, name the season and the route, and say what you have not seen. Manang is not a single subject, and an account that pretended otherwise would be easier to write and less true.
 
 ## [ne] क्षेत्रीय छोटो बाटोबाट बच्ने
 
@@ -97,13 +97,13 @@ For the archive, the consequence is a rule: describe the place you can document,
 
 जिल्ला जे भए पनि यसको प्रतिष्ठाले देखाएभन्दा मिश्रित छ। पदयात्राका पोस्टरले मनाङलाई एउटै संस्कृतिको एउटै ठाउँ देखाउँछन्, र वास्तविकता भाषा, गुम्बा-सम्बद्धता र मृतक गाड्ने तरिकामा फरक पर्ने गाउँहरूको उपत्यका-समूह हो। दुई घण्टा टाढाको गाउँले फरक पात्रो राख्न सक्छ।
 
-क्षेत्रीय छोटो बाटोबाट बच्नु शास्त्रीयता होइन; ठाउँको वर्णन र त्यसको विज्ञापनबीचको भेद हो। त्यसैले अध्यायको बाँकी भागले भन्न सकिने कुराको नाम लिन्छ र बाँकी खुला छाड्छ।
+क्षेत्रीय छोटो बाटोबाट बच्नु शास्त्रीयता होइन; ठाउँको वर्णन र त्यसको विज्ञापनबीचको भेद हो। यो विवरणले भन्न सकिने कुराको नाम लिन्छ र बाँकी खुला छाड्छ।
 
 बाटोले त्यो बहसको सर्त बदल्यो। एक समय बजारबाट दिनौँ टाढा रहेका गाउँ अब घण्टा टाढा छन्, र परिवारले सिमेन्टमा घर बनाउन, खानेकुरा आयात गर्न र छोराछोरीलाई काठमाडौँमा पढाउन सक्छ। बाटोले नल्याएको कुरा नयाँ कर्मकाण्डी दायित्व हो, त्यसैले पुराना दायित्व चलिरहन्छन्, अब सिसाको झ्याल भएका घरमा।
 
 असोजमा गरिएको एउटै पदयात्राले उपत्यकालाई सबैभन्दा भीड र सबैभन्दा सम्पन्न अवस्थामा देखाउँछ। फागुनमा त्यही उपत्यका फरक ठाउँ हुन्छ, र मुख्य मार्गबाहिरको गाउँमा त्यही जिल्ला फरक समाज हुन्छ। ऋतु र मार्ग चल्ने कुरा हुन्, र तिनको नाम नलिने वर्णन वर्णन होइन।
 
-सङ्ग्रहका लागि निष्कर्ष एउटा नियम हो: जुन ठाउँको अभिलेख छ त्यसको वर्णन गर्ने, ऋतु र मार्गको नाम लिने, र नदेखेको कुरा भन्ने। मनाङ एउटै विषय होइन, र अन्यथा दाबी गर्ने अध्याय लेख्न सजिलो र कम सत्य हुन्थ्यो।
+सङ्ग्रहका लागि निष्कर्ष एउटा नियम हो: जुन ठाउँको अभिलेख छ त्यसको वर्णन गर्ने, ऋतु र मार्गको नाम लिने, र नदेखेको कुरा भन्ने। मनाङ एउटै विषय होइन, र अन्यथा दाबी गर्ने विवरण लेख्न सजिलो र कम सत्य हुन्थ्यो।
 
 ## [en] Who lives there
 

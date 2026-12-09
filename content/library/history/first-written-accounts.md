@@ -39,7 +39,7 @@ The names came out spelled the way the writer's ear and the printer's type allow
 
 None of this means the early writers were simply wrong. It means they sorted people the way an administration sorts them. They needed to know who could be recruited, who could be taxed, which chief could be held responsible for a road or a bridge, and which group would fight on which side. Everything that did not bear on those questions — the ritual language, women's work, the politics inside a clan — went into the book thinly or not at all.
 
-So these books are a record of what the Company and the Raj needed to know about the Tamu, written by the men who needed it. They are not a portrait of a people. Read the sections that follow with that one question in hand: what was this writer trying to find out?
+So these books are a record of what the Company and the Raj needed to know about the Tamu, written by the men who needed it. They are not a portrait of a people. The question to keep in hand is what each writer was trying to find out.
 
 ## [en] Kirkpatrick, 1811: the first sustained account
 
@@ -55,7 +55,7 @@ That thinness is itself worth knowing. The earliest British record says nothing 
 
 Francis Buchanan Hamilton's _An Account of the Kingdom of Nepal_ came out in 1819, but it grew from a stay in Nepal in 1802–03, when he came to Kathmandu with the British mission as a surgeon and a naturalist.
 
-His book is the earliest substantial British description of Nepal this library relies on, and it is still useful because it is a survey. It records routes, rivers, crops, trade, manufactures, festivals and the names of peoples, with the curiosity of an eighteenth-century natural historian rather than the confidence of a later colonial official.
+His book is the earliest substantial British description of Nepal, and it is still useful because it is a survey. It records routes, rivers, crops, trade, manufactures, festivals and the names of peoples, with the curiosity of an eighteenth-century natural historian rather than the confidence of a later colonial official.
 
 Hamilton's method was to ask questions and to travel where he was allowed. In the Kathmandu Valley he could observe for himself. For the hills he depended on informants, merchants, officials and other people's reports, and he never stayed in a Gurung house. That difference shows in what he says about Gurungs: his account of the hill peoples is short and second-hand next to his treatment of the valley, and it carries the view from the capital, where groups appeared as they related to the court, the army and the revenue office, not as they appeared to themselves. Where he gives a custom or a name, assume a chain of translation behind it — Nepali informants, court interpreters, and a European vocabulary that had no word for _kle_ or for a Tamu ritual specialist.
 
@@ -113,7 +113,7 @@ The first written accounts are indispensable, but they are not a foundation on w
 
 That is why the later record matters so much. Pignède's fieldwork in the 1950s, Bista's national survey in the 1960s, Messerschmidt's village study, Höfer's analysis of the legal code and Mumford's work with lamas and shamans all depend on the earlier texts, and all of them revise them. The scholarly consensus today is not that the colonial writers were simply prejudiced and can be discarded. It is that their books are evidence of a relationship — between the British state, the Nepali state and the hill communities — and that the Gurung side of that relationship has to be reconstructed from Gurung sources: oral tradition, ritual language, clan memory and the work of Gurung scholars themselves.
 
-The honest summary is this. The first written accounts give us names, routes, categories and dates that no other source preserves, and they give us the outside view of a people who were being drawn into new political and military systems. They also tell us, unintentionally, how much was missed. A history of the Gurungs that began with Hamilton and ended with Northey would be a history of what outsiders thought; the chapters that follow try to put the Tamu record back at the centre. The next one begins with the oldest account of all, the one Gurungs told each other long before any of these officers arrived: where the Tamu came from.
+The honest summary is this. The first written accounts give us names, routes, categories and dates that no other source preserves, and they give us the outside view of a people who were being drawn into new political and military systems. They also tell us, unintentionally, how much was missed. A history of the Gurungs that began with Hamilton and ended with Northey would be a history of what outsiders thought; the Tamu record belongs back at the centre. The next one begins with the oldest account of all, the one Gurungs told each other long before any of these officers arrived: where the Tamu came from.
 
 ## [ne] पहिलो वाक्य सरकारी वाक्य थिए
 
@@ -137,7 +137,7 @@ The honest summary is this. The first written accounts give us names, routes, ca
 
 ## [ne] ह्यामिल्टन, १८१९: सर्वेक्षकको दृष्टि
 
-फ्रान्सिस बुकानन ह्यामिल्टनको _An Account of the Kingdom of Nepal_ सन् १८१९ मा प्रकाशित भयो, तर यसको जरा सन् १८०२–०३ मा नेपालमा गरिएको बसाइमा थियो, जब उनी काठमाडौँको ब्रिटिश मिसनसँग शल्यचिकित्सक र प्रकृतिविद्का रूपमा आएका थिए। यो पुस्तक यस पुस्तकालयले भर पर्ने नेपालको सबैभन्दा पुरानो विस्तृत ब्रिटिश विवरण हो, र यो उपयोगी छ किनभने यो सर्वेक्षण हो: यसले बाटो, नदी, बाली, व्यापार, उत्पादन, चाड र जनताका नाम लेख्छ — पछिका औपनिवेशिक अधिकारीको आत्मविश्वास होइन, अठारौँ शताब्दीका प्रकृतिविद्को जिज्ञासा लिएर।
+फ्रान्सिस बुकानन ह्यामिल्टनको _An Account of the Kingdom of Nepal_ सन् १८१९ मा प्रकाशित भयो, तर यसको जरा सन् १८०२–०३ मा नेपालमा गरिएको बसाइमा थियो, जब उनी काठमाडौँको ब्रिटिश मिसनसँग शल्यचिकित्सक र प्रकृतिविद्का रूपमा आएका थिए। यो पुस्तक नेपालको सबैभन्दा पुरानो विस्तृत ब्रिटिश विवरण हो, र यो उपयोगी छ किनभने यो सर्वेक्षण हो: यसले बाटो, नदी, बाली, व्यापार, उत्पादन, चाड र जनताका नाम लेख्छ — पछिका औपनिवेशिक अधिकारीको आत्मविश्वास होइन, अठारौँ शताब्दीका प्रकृतिविद्को जिज्ञासा लिएर।
 
 ह्यामिल्टनको विधि सोध्नु र जहाँ अनुमति मिल्यो त्यहाँ हिँड्नु थियो। काठमाडौँ उपत्यकामा उनी प्रत्यक्ष देख्न सक्थे; पहाडका लागि उनी सूचनादाता, व्यापारी, अधिकारी र अरूको विवरणमा भर पर्थे, र गुरुङ गाउँमा पुगेर उनले घरपरिवारसँग बसेनन्। काठमाडौँमा उनले दरबार, बजार र अधिकारीबाट सुने; त्यसैले बाली, पोसाक, व्यापार र चलनबारे उनको विवरण उपयोगी छ, तर सङ्ख्या, उत्पत्ति र आन्तरिक भेदमा त्यो अनुमानमा टेक्छ। गुरुङबारे उनले भनेका कुरा पढ्दा यो भिन्नता महत्त्वपूर्ण हुन्छ: उपत्यकाबारेको विवरणको तुलनामा पहाडी जनताबारेको वर्णन छोटो र दोस्रो हातको छ, र यसले राजधानीबाट देखिने दृश्य झल्काउँछ — समूहहरू दरबार, सेना र राजस्वसँगको सम्बन्धअनुसार देखिन्छन्, आफैँले आफूलाई देखेजस्तो होइन।
 

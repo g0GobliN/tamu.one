@@ -50,8 +50,6 @@ Macfarlane र Indrabahadur Gurung ले गुरुङलाई गोर्�
 
 सबैभन्दा सजिलो परीक्षा यो हो: गोर्खा शब्दले कुनै एउटा जात बुझाउँदैन, त्यसैले "गोर्खा जात" भन्ने वाक्य नै गलत हो।
 
-सबैभन्दा सजिलो परीक्षा यो हो: गोर्खा शब्दले कुनै एउटा जात बुझाउँदैन, त्यसैले "गोर्खा जात" भन्ने वाक्य नै गलत हो।
-
 ## [en] Service and settlement
 
 Pariyar's research examines military recruitment and the formation of Nepali Gurkha communities in Britain. Military institutions, caste relationships and migration policy all take part in that history, which cannot be told solely through battlefield reputation.
@@ -216,8 +214,6 @@ Recent scholarship, including Mitra Pariyar's work on caste, military and migrat
 
 The courage is real, and the system that used it can be examined. Regimental histories keep the medals; the reason a village emptied its young men lies in the system described above.
 
-Where that system carried people is the subject of the final chapter.
-
 Keeping both halves in view is the only way to write about the connection without either celebrating it into a myth or explaining it away, and the sources now exist to do it properly.
 
 Both halves need the other to be true: the courage is real, and the system that rewarded and used it is real, and a book that drops either has stopped describing the past.
@@ -232,10 +228,6 @@ Both halves need the other to be true: the courage is real, and the system that 
 
 वीरता राखिन्छ, र व्यवस्था जाँचिन्छ। केवल पदक चाहिनेले रेजिमेन्टल इतिहासमा भेट्छ, जो पदकमा राम्रो छ; गाउँले किन आफ्ना युवा खाली गर्यो भन्ने बुझ्न चाहिनेले व्यवस्थामा भेट्छ, र त्यही व्यवस्था माथि वर्णन गरिएको छ।
 
-त्यो व्यवस्थाले मानिसलाई कहाँ पुर्‍यायो भन्ने कुरा अन्तिम अध्यायको विषय हो।
-
 दुवै भागलाई एकैचोटि हेर्नु नै यो सम्बन्धबारे मिथक बनाउनु वा हटाउनुबाट बच्ने उपाय हो, र अहिले त्यसो गर्ने स्रोत पनि छन्।
-
-जसले कथा बुझ्न चाहन्छ, उसले दुवै कुरा सँगै राख्नुपर्छ: पदकको चमक र त्यसलाई सम्भव बनाएको व्यवस्थाको हिसाब।
 
 जसले कथा बुझ्न चाहन्छ, उसले दुवै कुरा सँगै राख्नुपर्छ: पदकको चमक र त्यसलाई सम्भव बनाएको व्यवस्थाको हिसाब।

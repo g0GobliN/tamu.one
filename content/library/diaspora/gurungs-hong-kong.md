@@ -20,11 +20,11 @@ summaryNe: एउटा नृवंशीय भ्रमणले पुरा
 
 ## [en] Beginning with a specific visit
 
-Harrison and Macfarlane describe visiting Gurungs in Hong Kong in November 2005. Their account centres on people the researchers had known through Thak, rather than offering a population survey of the territory. This makes the chapter especially useful for following a relationship across places and decades. It does not supply a complete history of Gurung settlement in Hong Kong, a present-day count or an explanation of every family’s route there.
+Harrison and Macfarlane describe visiting Gurungs in Hong Kong in November 2005. Their account centres on people the researchers had known through Thak, rather than offering a population survey of the territory. That focus makes the account useful for following a relationship across places and decades. It does not supply a complete history of Gurung settlement in Hong Kong, a present-day count or an explanation of every family’s route there.
 
 ## [ne] विशेष भेटबाट सुरु
 
-Harrison र Macfarlane ले सन् २००५ नोभेम्बरमा हङकङका गुरुङलाई भेटेको वर्णन गर्छन्। तिनको विवरण क्षेत्रको जनसङ्ख्या-सर्वेक्षण नभई अनुसन्धाताले थाकमार्फत चिनेका मानिसमा केन्द्रित छ। यसले अध्यायलाई ठाउँ र दशकभरि सम्बन्ध पछ्याउन विशेष उपयोगी बनाउँछ। यसले हङकङमा गुरुङ बसोबासको पूर्ण इतिहास, आजको गणना वा हरेक परिवारको बाटोको व्याख्या दिँदैन।
+Harrison र Macfarlane ले सन् २००५ नोभेम्बरमा हङकङका गुरुङलाई भेटेको वर्णन गर्छन्। तिनको विवरण क्षेत्रको जनसङ्ख्या-सर्वेक्षण नभई अनुसन्धाताले थाकमार्फत चिनेका मानिसमा केन्द्रित छ। यसले यो विवरणलाई ठाउँ र दशकभरि सम्बन्ध पछ्याउन उपयोगी बनाउँछ। यसले हङकङमा गुरुङ बसोबासको पूर्ण इतिहास, आजको गणना वा हरेक परिवारको बाटोको व्याख्या दिँदैन।
 
 ## [en] Servajid Gurung’s changing setting
 
@@ -52,8 +52,8 @@ Gurung diaspora history often begins with Gurkha service, but this account gives
 
 ## [en] A historical window, not a current directory
 
-The chapter and its film notes provide a dated glimpse of a Thak-connected network in Hong Kong. They cannot confirm present jobs, addresses or association leadership, so those details are not offered as current information. A fuller archive can build on this foundation through permitted oral histories, community publications and documented events. Historical accounts are strongest when their date and scope remain visible rather than being silently rewritten as present-day facts.
+The account and its film notes provide a dated glimpse of a Thak-connected network in Hong Kong. They cannot confirm present jobs, addresses or association leadership, so those details are not offered as current information. A fuller archive can build on this foundation through permitted oral histories, community publications and documented events. Historical accounts are strongest when their date and scope remain visible rather than being silently rewritten as present-day facts.
 
 ## [ne] ऐतिहासिक झ्याल, आजको निर्देशिका होइन
 
-अध्याय र त्यसका चलचित्र-टिप्पणीले हङकङमा थाकसँग जोडिएको सञ्जालको मिति भएको झलक दिन्छन्। तिनले आजको काम, ठेगाना वा संस्था-नेतृत्व पुष्टि गर्न सक्दैनन्, त्यसैले ती विवरण आजको जानकारीका रूपमा दिइएका छैनन्। पूर्ण अभिलेखले अनुमति दिइएका मौखिक इतिहास, सामुदायिक प्रकाशन र अभिलेखित कार्यक्रममार्फत यो आधारमा अगाडि बढ्न सक्छ। ऐतिहासिक विवरण तब बलियो हुन्छ जब त्यसको मिति र दायरा देखिन्छ, चुपचाप आजको तथ्यमा नलेखिँदा।
+यो विवरण र यसका चलचित्र-टिप्पणीले हङकङमा थाकसँग जोडिएको सञ्जालको मिति भएको झलक दिन्छन्। तिनले आजको काम, ठेगाना वा संस्था-नेतृत्व पुष्टि गर्न सक्दैनन्, त्यसैले ती विवरण आजको जानकारीका रूपमा दिइएका छैनन्। पूर्ण अभिलेखले अनुमति दिइएका मौखिक इतिहास, सामुदायिक प्रकाशन र अभिलेखित कार्यक्रममार्फत यो आधारमा अगाडि बढ्न सक्छ। ऐतिहासिक विवरण तब बलियो हुन्छ जब त्यसको मिति र दायरा देखिन्छ, चुपचाप आजको तथ्यमा नलेखिँदा।
