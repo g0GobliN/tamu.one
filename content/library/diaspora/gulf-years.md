@@ -55,7 +55,7 @@ These figures exclude anyone who came back by road or through a foreign airport,
 
 ## [en] What the figures do not cover
 
-It cannot say how many Gurungs work in the Gulf. It cannot say whether their experience differs from that of other Nepali workers, because no official dataset compares them. What it can do is put the Gurung absentee rate beside the national permit figures, name the reports behind both, and refuse to turn a district-level or village-level observation into an ethnic law. The next chapter in this collection, on the communities that grew out of military service in Singapore and Brunei, is a reminder that migration from the hills has more than one route.
+No figure counts Gurungs in the Gulf, and none says whether their experience differs from that of other Nepali workers, because no official dataset compares them. What it can do is put the Gurung absentee rate beside the national permit figures, name the reports behind both, and refuse to turn a district-level or village-level observation into an ethnic law. The communities that grew out of military service in Singapore and Brunei are a reminder that migration from the hills has more than one route.
 
 ## [ne] अनुमति यात्रा होइन
 
@@ -89,4 +89,4 @@ It cannot say how many Gurungs work in the Gulf. It cannot say whether their exp
 
 ## [ne] अङ्कले नसमेट्ने कुरा
 
-खाडीमा कति गुरुङ काम गर्छन् भन्न सक्दैन। उनीहरूको अनुभव अरू नेपाली कामदारभन्दा फरक छ कि छैन पनि भन्न सक्दैन, किनकि तुलना गर्ने आधिकारिक डाटा छैन। यसले गर्न सक्ने काम: गुरुङको अनुपस्थिति-दरलाई राष्ट्रिय अनुमति-अङ्कसँगै राख्नु, दुवैपछाडिका प्रतिवेदनको नाम लिनु, र जिल्ला वा गाउँ-स्तरको अवलोकनलाई जातीय नियम बनाउन इन्कार गर्नु हो। यसै सङ्ग्रहको अर्को अध्याय — सिङ्गापुर र ब्रुनेईमा सैन्य सेवाबाट बनेका समुदाय — सम्झाउँछ कि पहाडबाट बसाइँसराइको बाटो एउटा मात्र छैन।
+खाडीमा कति गुरुङ काम गर्छन् भन्ने सङ्ख्या छैन। उनीहरूको अनुभव अरू नेपाली कामदारभन्दा फरक छ कि छैन भन्ने पनि छैन, किनकि तुलना गर्ने आधिकारिक डाटा छैन। यसले गर्न सक्ने काम: गुरुङको अनुपस्थिति-दरलाई राष्ट्रिय अनुमति-अङ्कसँगै राख्नु, दुवैपछाडिका प्रतिवेदनको नाम लिनु, र जिल्ला वा गाउँ-स्तरको अवलोकनलाई जातीय नियम बनाउन इन्कार गर्नु हो। सिङ्गापुर र ब्रुनेईमा सैन्य सेवाबाट बनेका समुदायले देखाउँछन् कि पहाडबाट बसाइँसराइको बाटो एउटा मात्र छैन।

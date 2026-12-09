@@ -59,9 +59,9 @@ What makes the Singapore and Brunei communities distinctive is that they are not
 
 ## [en] What is not in the record
 
-Singapore does not publish the contingent's current strength or its ethnic composition, and Brunei does not publish its unit's size. Neither country reports how many of its Gurkhas are Gurung, Magar, Rai or Limbu. The regimental and welfare literature is clear that Gurungs were central to recruitment in the nineteenth and twentieth centuries, but it does not support a precise percentage today, and this chapter does not invent one.
+Singapore does not publish the contingent's current strength or its ethnic composition, and Brunei does not publish its unit's size. Neither country reports how many of its Gurkhas are Gurung, Magar, Rai or Limbu. The regimental and welfare literature is clear that Gurungs were central to recruitment in the nineteenth and twentieth centuries, but it does not support a precise percentage today, and no precise percentage is published.
 
-What the record does support is the shape of the story: two small states, both with a need for a force outside local politics, both recruiting from the same Nepali hills, and both creating communities that are now older than most of the diaspora chapters in this collection. The next chapter turns to the regiments that went to India in 1947, where the same questions — pay, pensions, belonging and the second generation — are asked in a different country.
+What the record does support is the shape of the story: two small states, both with a need for a force outside local politics, both recruiting from the same Nepali hills, and both creating communities that are now older than most of the communities described here. The regiments that went to India in 1947 face the same questions — pay, pensions, belonging and the second generation — in a different country.
 
 ## [ne] रेजिमेन्ट होइन, प्रहरी-टुकुडी
 
@@ -97,6 +97,6 @@ What the record does support is the shape of the story: two small states, both w
 
 ## [ne] अभिलेखमा के छैन
 
-सिङ्गापुरले टुकुडीको हालको सङ्ख्या वा जातीय संरचना प्रकाशित गर्दैन, ब्रुनेईले आफ्नो एकाइको आकार प्रकाशित गर्दैन। कुनै पनि देशले आफ्ना गोर्खामध्ये कति गुरुङ, मगर, राई वा लिम्बू छन् भन्ने जनाउँदैन। रेजिमेन्ट र कल्याण-साहित्यले उन्नाइसौँ र बीसौँ शताब्दीको भर्तीमा गुरुङ केन्द्रीय रहेको स्पष्ट भन्छ, तर आजको सटीक प्रतिशतलाई समर्थन गर्दैन, र यो अध्यायले त्यस्तो बनाउँदैन।
+सिङ्गापुरले टुकुडीको हालको सङ्ख्या वा जातीय संरचना प्रकाशित गर्दैन, ब्रुनेईले आफ्नो एकाइको आकार प्रकाशित गर्दैन। कुनै पनि देशले आफ्ना गोर्खामध्ये कति गुरुङ, मगर, राई वा लिम्बू छन् भन्ने जनाउँदैन। रेजिमेन्ट र कल्याण-साहित्यले उन्नाइसौँ र बीसौँ शताब्दीको भर्तीमा गुरुङ केन्द्रीय रहेको स्पष्ट भन्छ, तर आजको सटीक प्रतिशतलाई समर्थन गर्दैन, र त्यस्तो प्रतिशत कतै प्रकाशित छैन।
 
-अभिलेखले समर्थन गर्ने कुरा कथाको आकार हो: दुई साना राज्य, दुवैलाई स्थानीय राजनीतिबाहिरको बल चाहिएको, दुवैले उही नेपाली पहाडबाट भर्ती गरेका, र दुवैले यस सङ्ग्रहका धेरै प्रवास-अध्यायभन्दा पुराना समुदाय बनाएका। अर्को अध्याय सन् १९४७ मा भारत गएका रेजिमेन्टतिर फर्कन्छ, जहाँ तलब, पेन्सन, अपनत्व र दोस्रो पुस्ताका उही प्रश्न फरक देशमा सोधिन्छन्।
+अभिलेखले समर्थन गर्ने कुरा कथाको आकार हो: दुई साना राज्य, दुवैलाई स्थानीय राजनीतिबाहिरको बल चाहिएको, दुवैले उही नेपाली पहाडबाट भर्ती गरेका, र दुवैले यस सङ्ग्रहका धेरै प्रवास-अध्यायभन्दा पुराना समुदाय बनाएका। सन् १९४७ मा भारत गएका रेजिमेन्टमा तलब, पेन्सन, अपनत्व र दोस्रो पुस्ताका उही प्रश्न फरक देशमा सोधिन्छन्।
