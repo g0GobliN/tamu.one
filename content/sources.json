@@ -273,7 +273,7 @@
   },
   {
     "id": "sil-survey",
-    "author": "SIL International",
+    "author": "K. Chalise & T. Rai (Linguistic Survey of Nepal)",
     "title": "A Sociolinguistic Survey of the Gurung Language",
     "year": "Survey report · consulted 2026",
     "url": "https://giwmscdnone.gov.np/media/app/public/62/posts/1709445197_1.pdf",
@@ -630,5 +630,77 @@
     "year": "2023",
     "url": "https://nepalitimes.com/building-back-not-better-after-2015-kxble6c6",
     "kind": "News report"
+  },
+  {
+    "id": "census-language",
+    "author": "National Statistics Office, Nepal",
+    "title": "National Population and Housing Census 2021, Thematic Report XI: Language in Nepal",
+    "year": "2021 · report published 2025",
+    "url": "https://censusresults.nsonepal.gov.np/files/result-folder/Language%20in%20Nepal.pdf",
+    "kind": "Government census report"
+  },
+  {
+    "id": "glover-dialects",
+    "author": "Warren W. Glover & John K. Landon",
+    "title": "Gurung Dialects (Pacific Linguistics A-53, pp. 29–71)",
+    "year": "1980",
+    "url": "https://sealang.net/sala/archives/pdf8/glover1980gurung.pdf",
+    "kind": "Dialect survey"
+  },
+  {
+    "id": "glover-dictionary",
+    "author": "Warren W. Glover, Jessie R. Glover & Deu Bahadur Gurung",
+    "title": "Gurung–Nepali–English Dictionary (Pacific Linguistics C-51)",
+    "year": "1977",
+    "url": "https://sealang.net/archives/pl/pdf/PL-C51.pdf",
+    "kind": "Dictionary"
+  },
+  {
+    "id": "glover-conversational",
+    "author": "Warren W. Glover & Deu Bahadur Gurung",
+    "title": "Conversational Gurung",
+    "year": "1979",
+    "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/11ef589c-d25e-4863-8f45-78431d2e6ae7/content",
+    "kind": "Language textbook"
+  },
+  {
+    "id": "nishida",
+    "author": "Fuminobu Nishida",
+    "title": "A Phonology of Syangja Gurung (Reitaku Journal of Interdisciplinary Studies 12:1)",
+    "year": "2004",
+    "url": "https://zwelldesigns.com/assets/docs/gurung/nishida_2004_syangja_phonology.pdf",
+    "kind": "Phonology"
+  },
+  {
+    "id": "ronkos",
+    "author": "Danielle Ronkos",
+    "title": "The Phonemic Inventory of Sikles Gurung (Nepalese Linguistics 35)",
+    "year": "2022",
+    "url": "https://www.nepjol.info/index.php/lsnj/article/download/46568/34809",
+    "kind": "Phonology"
+  },
+  {
+    "id": "unicode-khema",
+    "author": "The Unicode Consortium",
+    "title": "The Unicode Standard, chapter 13: Gurung Khema",
+    "year": "2024 · Unicode 16.0",
+    "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-13/",
+    "kind": "Script standard"
+  },
+  {
+    "id": "tamu-pariwar",
+    "author": "Tamu Pariwar New York",
+    "title": "The Gurung language: vocabulary and the gaps in it",
+    "year": "Undated · consulted December 2026",
+    "url": "https://www.tamupariwarny.org/gurung-language",
+    "kind": "Community language page"
+  },
+  {
+    "id": "grn",
+    "author": "Global Recordings Network",
+    "title": "Gurung: Lamjung language recordings",
+    "year": "Undated · consulted December 2026",
+    "url": "https://globalrecordings.net/en/language/4159",
+    "kind": "Audio recordings"
   }
 ]
