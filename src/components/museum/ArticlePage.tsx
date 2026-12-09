@@ -27,8 +27,11 @@ import { AppLink } from "./AppLink";
 import { MediaFigure } from "./MediaFigure";
 import { SaveChapter } from "./SaveChapter";
 
-/** Inline markup a chapter may use: **bold**, _italic_ and [a link](/path). */
-const INLINE_MARKUP = /(\*\*[^*]+\*\*|_[^_]+_|\[[^\]]+\]\([^)\s]+\))/g;
+/**
+ * Inline markup a chapter may use: **bold**, *italic*, _italic_ and [a link](/path).
+ * Bold is matched first so its doubled asterisks are never read as emphasis.
+ */
+const INLINE_MARKUP = /(\*\*[^*]+\*\*|\*[^*\n]+\*|_[^_]+_|\[[^\]]+\]\([^)\s]+\))/g;
 const MARKDOWN_LINK = /^\[([^\]]+)\]\(([^)\s]+)\)$/;
 /** A block of its own that asks for one recording, e.g. `[[media:charitra-tamu-song]]`. */
 const MEDIA_MARKER = /^\[\[media:([a-z0-9-]+)\]\]$/;
@@ -124,7 +127,10 @@ function inline(text: string, keyPrefix: string, query: string, group?: TermGrou
           </strong>
         );
       }
-      if (part.startsWith("_") && part.endsWith("_") && part.length > 2) {
+      if (
+        (part.startsWith("*") && part.endsWith("*") && part.length > 2) ||
+        (part.startsWith("_") && part.endsWith("_") && part.length > 2)
+      ) {
         return (
           <em key={key}>
             <Highlighted text={part.slice(1, -1)} query={query} />
@@ -168,7 +174,7 @@ function plainText(text: string) {
   return text
     .replace(/\[\[media:[^\]]+\]\]/g, "")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-    .replace(/\*\*|_/g, "");
+    .replace(/[*_]/g, "");
 }
 
 /** A short passage around the first match, so a result shows why it matched. */
@@ -546,7 +552,9 @@ export function ArticlePage({ slug }: { slug: string }) {
                     <a href={source.url} target="_blank" rel="noreferrer">
                       {source.author} · {source.year} — {source.title}
                     </a>
-                    {note && <small className="source-note">{note}</small>}
+                    {note && (
+                      <small className="source-note">{inline(note, `source-${id}`, "")}</small>
+                    )}
                   </li>
                 );
               })}

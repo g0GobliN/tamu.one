@@ -65,6 +65,9 @@ Rules the reader enforces:
 - Every article needs at least one `## [en]` and one `## [ne]` section.
 - Keep the two languages in the same order: the first English section is paired
   with the first Nepali section. Translators can work straight down the file.
+- Inline markup inside a paragraph: `**bold**`, `*italic*` (or `_italic_`), and
+  `[a link](/library/other-chapter)`. Use the asterisk for italics; the reader
+  renders both forms and never shows the punctuation.
 - `category` is one of `History`, `Language`, `Culture`, `Spirituality`,
   `Homeland`, `Diaspora`, and the file belongs in the matching folder.
 - `sources` holds ids from `content/sources.json`; the article page links them.
