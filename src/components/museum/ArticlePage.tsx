@@ -27,7 +27,9 @@ import { AppLink } from "./AppLink";
 import { MediaFigure } from "./MediaFigure";
 import { SaveChapter } from "./SaveChapter";
 
-const BOLD_ITALIC = /(\*\*[^*]+\*\*|_[^_]+_)/g;
+/** Inline markup a chapter may use: **bold**, _italic_ and [a link](/path). */
+const INLINE_MARKUP = /(\*\*[^*]+\*\*|_[^_]+_|\[[^\]]+\]\([^)\s]+\))/g;
+const MARKDOWN_LINK = /^\[([^\]]+)\]\(([^)\s]+)\)$/;
 /** A block of its own that asks for one recording, e.g. `[[media:charitra-tamu-song]]`. */
 const MEDIA_MARKER = /^\[\[media:([a-z0-9-]+)\]\]$/;
 
@@ -94,10 +96,27 @@ function withTermLinks(text: string, group: TermGroup | undefined, query: string
 
 function inline(text: string, keyPrefix: string, query: string, group?: TermGroup) {
   return text
-    .split(BOLD_ITALIC)
+    .split(INLINE_MARKUP)
     .filter(Boolean)
     .map((part, i) => {
       const key = `${keyPrefix}-${i}`;
+      const link = MARKDOWN_LINK.exec(part);
+      if (link?.[1] && link[2]) {
+        const target = link[2];
+        const at = target.indexOf("#");
+        const path = at < 0 ? target : target.slice(0, at);
+        const hash = at < 0 ? undefined : target.slice(at + 1);
+        const label = <Highlighted text={link[1]} query={query} />;
+        return path.startsWith("/") ? (
+          <AppLink key={key} to={path} {...(hash ? { hash } : {})} className="text-link">
+            {label}
+          </AppLink>
+        ) : (
+          <a key={key} href={target} target="_blank" rel="noreferrer" className="text-link">
+            {label}
+          </a>
+        );
+      }
       if (part.startsWith("**") && part.endsWith("**")) {
         return (
           <strong key={key}>
@@ -146,7 +165,10 @@ function SectionText({
 }
 
 function plainText(text: string) {
-  return text.replace(/\[\[media:[^\]]+\]\]/g, "").replace(/\*\*|_/g, "");
+  return text
+    .replace(/\[\[media:[^\]]+\]\]/g, "")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\*\*|_/g, "");
 }
 
 /** A short passage around the first match, so a result shows why it matched. */
