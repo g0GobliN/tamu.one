@@ -54,11 +54,27 @@ Dohori is a duet between two teams, usually men against women, in which one side
 
 ## [en] The sung epics: Ghatu, Sorathi, Charitra
 
-Ghatu is the most demanding form: a narrative sung and danced by pre-pubescent girls who enter trance, with a male chorus and three or four madal players, performed once a year at the full moon of Baisakh before the rice is planted. The full performance lasts three days and nights and no episode may be left out; the museum record repeats the village belief that a mistake can make the dancers ill. Sorathi, performed around Dasain, is a dance-drama of King Jayasingh and Queen Hemaiti, sung by a narrator with drummers, four male dancers, two of them in women's clothes, and a masked *jogi*. The Krishna Charitra was devised in the 1920s by Subba Narjang Gurung of Ghanpokhara, Lamjung, who took the Krishna story and the melodies of Sorathi and changed the dance.
+Ghatu is the most demanding form: a narrative sung and danced by pre-pubescent girls who enter trance, with a male chorus and three or four madal players, performed once a year at the full moon of Baisakh before the rice is planted. The full performance lasts three days and nights and no episode may be left out; the museum record repeats the village belief that a mistake can make the dancers ill.
+
+Sorathi, performed around Dasain, is a dance-drama of King Jayasingh and Queen Hemaiti, sung by a narrator with drummers, four male dancers, two of them in women's clothes, and a masked *jogi*.
+
+[[media:madal-sorathi-lami-chhoti-tal]]
+
+The Krishna Charitra was devised in the 1920s by Subba Narjang Gurung of Ghanpokhara, Lamjung, who took the Krishna story and the melodies of Sorathi and changed the dance.
+
+[[media:charitra-rama-banabasa]]
 
 ## [ne] गाइने महाकाव्य: घाटु, सोरठी, चरित्र
 
-घाटु सबैभन्दा कठिन विधा हो: किशोरावस्था नपुगेका केटीहरूले गाएर नाच्ने कथात्मक प्रस्तुति, जसमा तिनीहरू समाधिस्थ हुन्छन्, पुरुषको समूह र तीन-चार मादलवादक साथमा हुन्छन्, र धान रोप्नुअघि वैशाख पूर्णिमामा वर्षको एक पटक मात्र गरिन्छ। पूरा प्रस्तुति तीन दिन र तीन रात चल्छ र कुनै प्रसङ्ग छाड्न हुँदैन; गल्ती भयो भने नाच्ने केटी बिरामी पर्न सक्छिन् भन्ने गाउँको विश्वास सङ्ग्रहालयको अभिलेखले दोहोर्‍याउँछ। दसैँतिर गरिने सोरठी राजा जयसिंह र रानी हेमैतीको नृत्य-नाटक हो, जहाँ कथावाचक गाउँछन्, मादलवादक, चार पुरुष नर्तक — दुई जना महिलाको पोसाकमा — र मुखुण्डो लगाएको *जोगी* हुन्छन्। कृष्ण चरित्र सन् १९२० को दशकमा लमजुङको घनपोखराका सुब्बा नरजङ गुरुङले बनाए, जसले कृष्णको कथा र सोरठीको धुन लिएर नाचको शैली बदले।
+घाटु सबैभन्दा कठिन विधा हो: किशोरावस्था नपुगेका केटीहरूले गाएर नाच्ने कथात्मक प्रस्तुति, जसमा तिनीहरू समाधिस्थ हुन्छन्, पुरुषको समूह र तीन-चार मादलवादक साथमा हुन्छन्, र धान रोप्नुअघि वैशाख पूर्णिमामा वर्षको एक पटक मात्र गरिन्छ। पूरा प्रस्तुति तीन दिन र तीन रात चल्छ र कुनै प्रसङ्ग छाड्न हुँदैन; गल्ती भयो भने नाच्ने केटी बिरामी पर्न सक्छिन् भन्ने गाउँको विश्वास सङ्ग्रहालयको अभिलेखले दोहोर्‍याउँछ।
+
+दसैँतिर गरिने सोरठी राजा जयसिंह र रानी हेमैतीको नृत्य-नाटक हो, जहाँ कथावाचक गाउँछन्, मादलवादक, चार पुरुष नर्तक — दुई जना महिलाको पोसाकमा — र मुखुण्डो लगाएको *जोगी* हुन्छन्।
+
+[[media:madal-sorathi-lami-chhoti-tal]]
+
+कृष्ण चरित्र सन् १९२० को दशकमा लमजुङको घनपोखराका सुब्बा नरजङ गुरुङले बनाए, जसले कृष्णको कथा र सोरठीको धुन लिएर नाचको शैली बदले।
+
+[[media:charitra-rama-banabasa]]
 
 ## [en] Lament, which is not called music
 
@@ -75,14 +91,6 @@ Older songs were in Tamu Kyi, and the Rodhi songs kept a poetic vocabulary that 
 ## [ne] गीतको भाषा बदलिँदै छ
 
 पुराना गीत तामु क्यिमा थिए, र रोदीका गीतले साधारण बोलीमा नहुने काव्यिक शब्दावली राख्थे। म्याकफर्लेन र गुरुङले एउटा परिवर्तन लेख्छन्: सन् १९८०–९० को दशकसम्म रोदीका गायकले परम्परागत गुरुङ गीतभन्दा नेपाली पप गीत बढी गाउन थाले, र विद्यालय, बसाइँसराइ तथा मिश्रित भेलाको हिन्दु आलोचनासँगै रोदी आफैँ कमजोर भयो। मोइसालाले त्यसपछिको कुरा देखाउँछिन् — चाड र राज्यका कार्यक्रमका लागि केही विधालाई "सम्पदा" छानिनु, र बाहिरियाका लागि मञ्चमा देखाइएको परम्पराले आफ्नो सामाजिक र धार्मिक काम गुमाउन सक्ने जोखिम। कुनै विवरणले सङ्गीत मर्दै छ भन्दैन। दुवैले यो पुनर्गठन हुँदै छ, र हराउनेमध्ये केही कतै रेकर्ड नभएको छ भन्छन्।
-
-## [en] Where to hear them
-
-Four of these forms are recorded in the [listening room](/listening): a Charitra song in Tamu and Nepali, a jhyāure, the slow and fast soraṭhī tāls, and a khaijadī lesson on the chuḍkā tāls of pāṅgdure dance. Each recording names its performer, place and date.
-
-## [ne] कहाँ सुन्ने
-
-यी चार विधा [सुन्ने कोठा](/listening)मा रेकर्ड छन्: तमु र नेपालीमा एउटा चरित्र गीत, एउटा झ्याउरे, सोरठीका ढिलो र छिटो ताल, र पाङ्दुरे नाचको चुड्का तालमा खैंजडीको पाठ। हरेक रेकर्डसँग गायक, ठाउँ र मिति लेखिएको छ।
 
 ## [en] Words that look alike: dhok, dhoka, doko
 
