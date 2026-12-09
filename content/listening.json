@@ -2,107 +2,26 @@
   "page": {
     "en": {
       "eyebrow": "THE LISTENING ROOM",
-      "title": "Voices and songs",
-      "intro": "Gurung speech and Gurung song, recorded by the archives that made the recordings. Most of these files are not ours to keep, so each entry opens on the holding archive's own page, with its rights stated plainly. Where this site does hold a file, it plays inline in the chapter instead.",
-      "note": "A recording is the voice of a named person. Cite the speaker, the place, the year and the archive. Ask the rights holder before re-publishing, and ask everyone in a family recording before you share it."
+      "title": "Listen: speech, song and dance",
+      "intro": "Every file here plays on this page, from this site. Six recordings: a sample of spoken Tamu Kyi, three songs and two films of drums, with the performer, place, date and licence printed under each one.",
+      "closing": "The oldest recordings of the language, the 1917 wax discs made in Berlin, are held by the Lautarchiv of Humboldt University and do not play here.",
+      "closingLabel": "About the 1917 discs"
     },
     "ne": {
       "eyebrow": "सुन्ने कोठा",
-      "title": "आवाज र गीत",
-      "intro": "गुरुङ बोली र गुरुङ गीत, रेकर्ड गर्ने अभिलेखहरूमै राखिएका। यीमध्ये धेरै फाइल हाम्रो होइन, त्यसैले हरेक प्रविष्टि अभिलेखकै पृष्ठमा खुल्छ र त्यसको अधिकार स्पष्ट लेखिएको हुन्छ। यो साइटसँग आफ्नै फाइल भएको ठाउँमा त्यो अध्यायभित्रै बज्छ।",
-      "note": "रेकर्डिङ नाम भएको मानिसको आवाज हो। वक्ता, ठाउँ, वर्ष र अभिलेखको नाम लेख्नुहोस्। पुनःप्रकाशनअघि अधिकारधारकलाई सोध्नुहोस्, र परिवारको रेकर्डिङ बाँड्नुअघि त्यसमा सबैलाई सोध्नुहोस्।"
+      "title": "सुन्नुहोस्: बोली, गीत र नाच",
+      "intro": "यहाँका सबै फाइल यही पृष्ठमा, यही साइटबाट बज्छन्। छ रेकर्डिङ: तामु क्यिको एक नमुना, तीन गीत र मादलका दुई दृश्य; हरेकमुनि गायक, ठाउँ, मिति र अनुमतिपत्र लेखिएको छ।",
+      "closing": "भाषाका सबैभन्दा पुराना रेकर्डिङ, सन् १९१७ मा बर्लिनमा बनेका मोमका डिस्क, हुम्बोल्ट विश्वविद्यालयको लाउटार्किभसँग छन् र यहाँ बज्दैनन्।",
+      "closingLabel": "सन् १९१७ का डिस्कबारे"
     }
   },
-  "items": [
-    {
-      "id": "lautarchiv-speech-1917",
-      "kind": "audio",
-      "titleEn": "A Gurung speech sample, Berlin, 1917",
-      "titleNe": "गुरुङ बोलीको नमुना, बर्लिन, सन् १९१७",
-      "summaryEn": "Forty-two seconds of Tamu Kyi spoken by Hari Prasad, from Nepal, onto a wax disc for a comparative phonetics project. Among the oldest recordings of the language that survive.",
-      "summaryNe": "नेपालका हरिप्रसादले तुलनात्मक ध्वनिविज्ञानको परियोजनाका लागि मोमको डिस्कमा भरेको बयालीस सेकेन्डको तामु क्यि। भाषाका सबैभन्दा पुराना बाँचेका रेकर्डिङमध्ये एक।",
-      "noteEn": "A language sample made for research, not for the community. The Lautarchiv holds manuscript transcriptions and a German translation, and gives access by sign-in and permission, not open download.",
-      "noteNe": "समुदायका लागि होइन, अनुसन्धानका लागि बनाइएको भाषा-नमुना। लाउटार्किभसँग हस्तलिखित ट्रान्स्क्रिप्सन र जर्मन अनुवाद छ, र पहुँच साइन-इन तथा अनुमतिबाट दिन्छ, खुला डाउनलोडबाट होइन।",
-      "holder": "Humboldt-Universität zu Berlin, Lautarchiv (PK 636/1)",
-      "place": "Berlin, Germany",
-      "year": "1917",
-      "rights": "Access by permission",
-      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10534"
-    },
-    {
-      "id": "lautarchiv-song-1917",
-      "kind": "audio",
-      "titleEn": "A Gurung song, Berlin, 1917",
-      "titleNe": "गुरुङ गीत, बर्लिन, सन् १९१७",
-      "summaryEn": "A disc catalogued as a Gurung song (Gesang), sung by Motilal in the same 1917 series. The oldest Gurung singing held in a public collection.",
-      "summaryNe": "गुरुङ गीत (गेसाङ) भनी सूचीकृत डिस्क, त्यही सन् १९१७ को शृङ्खलामा मोतीलालले गाएको। सार्वजनिक सङ्ग्रहमा रहेको सबैभन्दा पुरानो गुरुङ गायन।",
-      "noteEn": "The catalogue entry gives the singer and the series but not the song's name or words. Treat it as evidence of a voice, not as a text.",
-      "noteNe": "सूचीमा गायक र शृङ्खला छ, गीतको नाम वा शब्द छैन। यसलाई शब्दको प्रमाण होइन, आवाजको प्रमाण मान्नुहोस्।",
-      "holder": "Humboldt-Universität zu Berlin, Lautarchiv (PK 639/5)",
-      "place": "Berlin, Germany",
-      "year": "1917",
-      "rights": "Access by permission",
-      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10550"
-    },
-    {
-      "id": "scholarspace-tamu-rachhe-garey",
-      "kind": "audio",
-      "titleEn": "“Tamu rachhe garey”",
-      "titleNe": "“तमु रच्छे गरे”",
-      "summaryEn": "A Tamu-language song from the Jyamrung repertoire in Dhading, sung by Pitambar Sundas in 2023 for the open-access edition of Subi Shah's Mādal.",
-      "summaryNe": "धादिङको ज्याम्रुङको भण्डारबाट तामु भाषाको गीत, सन् २०२३ मा पिताम्बर सुन्दासले सुबी शाहको मादलको खुला संस्करणका लागि गाएको।",
-      "noteEn": "In copyright, educational use permitted, with the rights holder named on the item. The file is not copied to this site.",
-      "noteNe": "प्रतिलिपि अधिकार छ, शैक्षिक प्रयोग गर्न पाइन्छ, र अधिकारधारकको नाम सामग्रीमै छ। फाइल यो साइटमा प्रतिलिपि गरिएको छैन।",
-      "holder": "University of Hawaiʻi at Mānoa, ScholarSpace",
-      "place": "Dhading–Kathmandu, Nepal",
-      "year": "2023",
-      "rights": "In copyright — educational use permitted",
-      "url": "https://scholarspace.manoa.hawaii.edu/items/a7b00004-3944-4859-8915-5dc0adb903a3"
-    },
-    {
-      "id": "scholarspace-kauda-chudka-2024",
-      "kind": "video",
-      "titleEn": "Kauda chudka at a Ghatu feast, 2024",
-      "titleNe": "घाटु भोजमा कौडा चुड्का, सन् २०२४",
-      "summaryEn": "Eighteen minutes of Tamu artists performing kauda chudka at the feast held for those who had danced Ghatu, Kathmandu, with English subtitles.",
-      "summaryNe": "घाटु नाच्नेहरूका लागि राखिएको भोजमा तामु कलाकारले कौडा चुड्का प्रस्तुत गरेको अठार मिनेट, काठमाडौँ, अंग्रेजी उपशीर्षकसहित।",
-      "noteEn": "Several groups perform at once at these feasts, so the sound is a crowd, not a stage. Rights holder Anna Stirr; in copyright, educational use permitted.",
-      "noteNe": "यस्ता भोजमा धेरै समूहले एकैचोटि प्रस्तुत गर्छन्, त्यसैले आवाज भीडको हो, मञ्चको होइन। अधिकारधारक अन्ना स्टिर; प्रतिलिपि अधिकार छ, शैक्षिक प्रयोग गर्न पाइन्छ।",
-      "holder": "University of Hawaiʻi at Mānoa, ScholarSpace",
-      "place": "Kathmandu, Nepal",
-      "year": "2024",
-      "rights": "In copyright — educational use permitted",
-      "url": "https://hdl.handle.net/10125/112730"
-    },
-    {
-      "id": "scholarspace-sorati-tal",
-      "kind": "video",
-      "titleEn": "Keeping the Sorathi tāl",
-      "titleNe": "सोरठी ताल राख्दै",
-      "summaryEn": "Pitambar Sundas demonstrates the rhythmic cycle that holds a Sorathi together, recorded for the Subi Shah edition.",
-      "summaryNe": "पिताम्बर सुन्दासले सोरठीलाई जोडेर राख्ने तालको प्रदर्शन गर्छन्, सुबी शाहको संस्करणका लागि रेकर्ड गरिएको।",
-      "noteEn": "A teaching demonstration: one player, one pattern, no dancers. Useful beside the chapter on the sung epics.",
-      "noteNe": "सिकाइको प्रदर्शन: एक बजाउने, एउटा ताल, नर्तक छैनन्। गाइने महाकाव्यको अध्यायसँगै हेर्न उपयोगी।",
-      "holder": "University of Hawaiʻi at Mānoa, ScholarSpace",
-      "place": "Nepal",
-      "year": "2023",
-      "rights": "In copyright — educational use permitted",
-      "url": "https://scholarspace.manoa.hawaii.edu/items/c9808cd9-7e3c-4ce9-8ea2-5b68ba641616"
-    },
-    {
-      "id": "ela-gurung-nyc",
-      "kind": "audio",
-      "titleEn": "Gurung speakers in New York and Sikles",
-      "titleNe": "न्युयोर्क र सिक्लेसका गुरुङ बोल्ने",
-      "summaryEn": "The Endangered Language Alliance has recorded Gurung speakers in New York and in Sikles, and describes the project and the community on its site.",
-      "summaryNe": "इन्डेन्जर्ड ल्याङ्ग्वेज अलायन्सले न्युयोर्क र सिक्लेसमा गुरुङ बोल्नेसँग रेकर्ड गरेको छ, र आफ्नो साइटमा परियोजना तथा समुदायको वर्णन गरेको छ।",
-      "noteEn": "Recordings are held by the project, not published as an open download. Ask the alliance before using a clip.",
-      "noteNe": "रेकर्डिङ परियोजनासँगै छ, खुला डाउनलोडका रूपमा प्रकाशित छैन। क्लिप प्रयोग गर्नुअघि अलायन्सलाई सोध्नुहोस्।",
-      "holder": "Endangered Language Alliance, New York",
-      "place": "New York, United States · Sikles, Nepal",
-      "year": "ongoing",
-      "rights": "Held by the project",
-      "url": "https://www.elalliance.org/languages/gurung"
-    }
-  ]
+  "recordings": [
+    "gurung-speech-sample-grn",
+    "charitra-tamu-song",
+    "madal-jhyaure-sali-bhena-jau",
+    "madal-sorathi-lami-chhoti-tal",
+    "charitra-rama-banabasa",
+    "khaijadi-chudka-tal-demonstration"
+  ],
+  "closingUrl": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10534"
 }

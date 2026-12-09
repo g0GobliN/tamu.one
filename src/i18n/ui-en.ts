@@ -43,10 +43,6 @@ export const en = {
     allCollections: "All collections",
     preparing: "Articles for this collection are being prepared.",
   },
-  listening: {
-    audio: "Audio",
-    video: "Video",
-  },
   footer: {
     blurb:
       "Thousands of years of stories. Countless generations. One living heritage — kept in the open, for anyone who wants to read it.",
@@ -343,7 +339,7 @@ export const en = {
     listen: "Listen",
     watch: "Watch",
     source: "Source record",
-    playAudio: "Play the song",
+    playAudio: "Play the recording",
     playVideo: "Play the video",
     stop: "Stop",
     openAudio: "Open the audio file",
@@ -834,7 +830,7 @@ Anything else:
     listening: {
       title: "Listening room",
       description:
-        "Recordings of Tamu Kyi speech and Gurung song, held by the archives that made them, with the rights of each stated plainly.",
+        "Six recordings of Tamu Kyi speech, Gurung song and drumming that play on this site, each with its performer, place, date and licence.",
     },
     search: {
       title: "Search the library",
