@@ -70,7 +70,7 @@ Pettigrew ले एउटा कर्मकाण्डी आत्मा-य
 
 ## [en] Mapping uncertainty
 
-No map in this collection plots a definitive migration line. The exact starting points, dates and path of ancient population movements remain unresolved.
+No map plots a definitive migration line. The exact starting points, dates and path of ancient population movements remain unresolved.
 
 That is a modest conclusion for a chapter about migration, and it is the right one. A map with an arrow on it would be a claim about evidence that does not exist, and arrows have a way of becoming facts once they are printed. The rule is that a route may only be drawn where there is an attributed source, a proposed period and an explicit statement of uncertainty, so that what is claimed, and by whom, stays visible.
 
