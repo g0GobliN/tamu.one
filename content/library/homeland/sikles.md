@@ -27,11 +27,11 @@ summaryNe: कास्कीको गुरुङ बस्ती — सम�
 
 ## [en] A place with several spellings
 
-Sikles, Siklis and Sikles village appear in the sources used here. Variation in English spelling should not be mistaken for evidence of several unrelated settlements. The village is in Kaski, in the central Nepal Gurung homeland. Its significance in this collection is not simply its mountain scenery: it is a place where family, language, livelihood and specialist knowledge have been documented in detail. A photograph of today’s village shows a living settlement, not a reconstruction of ancestral times.
+Sikles, Siklis and Sikles village appear in the sources used here. Variation in English spelling should not be mistaken for evidence of several unrelated settlements. The village is in Kaski, in the central Nepal Gurung homeland. Its significance is not simply its mountain scenery: it is a place where family, language, livelihood and specialist knowledge have been documented in detail. A photograph of today’s village shows a living settlement, not a reconstruction of ancestral times.
 
 ## [ne] धेरै हिज्जे भएको ठाउँ
 
-सिक्लेस, सिक्लिस र सिक्लेस गाउँ — यी तीनै रूप यहाँ प्रयोग भएका स्रोतमा भेटिन्छन्। अङ्ग्रेजी हिज्जेको भिन्नतालाई धेरै असम्बन्धित बस्तीको प्रमाण मान्नु हुँदैन। गाउँ कास्कीमा, मध्य नेपालको गुरुङ मातृभूमिमा पर्छ। यो सङ्ग्रहमा यसको महत्त्व केवल हिमाली दृश्य होइन: यहाँ परिवार, भाषा, जीविका र विशेषज्ञ ज्ञान विस्तारमा अभिलेख भएका छन्। आजको गाउँको तस्बिर जीवित बस्ती देखाउँछ, पुर्ख्यौली समयको पुनर्निर्माण होइन।
+सिक्लेस, सिक्लिस र सिक्लेस गाउँ — यी तीनै रूप यहाँ प्रयोग भएका स्रोतमा भेटिन्छन्। अङ्ग्रेजी हिज्जेको भिन्नतालाई धेरै असम्बन्धित बस्तीको प्रमाण मान्नु हुँदैन। गाउँ कास्कीमा, मध्य नेपालको गुरुङ मातृभूमिमा पर्छ। यसको महत्त्व केवल हिमाली दृश्य होइन: यहाँ परिवार, भाषा, जीविका र विशेषज्ञ ज्ञान विस्तारमा अभिलेख भएका छन्। आजको गाउँको तस्बिर जीवित बस्ती देखाउँछ, पुर्ख्यौली समयको पुनर्निर्माण होइन।
 
 ## [en] A centre of language documentation
 
