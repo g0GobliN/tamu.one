@@ -268,5 +268,14 @@
     "definitionNe": "गाउँ वा टोल। पिन्येदले केही घर भएको बस्तीदेखि सयौँ घर भएको ठूलो गाउँसम्मका लागि यो शब्द लेख्छन्, र यसलाई ठाउँ बुझाउने तिब्बती शब्दसँग जोड्छन्।",
     "article": "the-old-gurung-house",
     "section": 2
+  },
+  {
+    "id": "pung",
+    "term": "Pung",
+    "termNe": "पुङ",
+    "definitionEn": "The betrothal rite in which the groom's family brings millet wine in a wooden cup to the bride's house and the senior men of both houses pour it together into one vessel. The mixing is the agreement. If the match fails, the pung is formally returned.",
+    "definitionNe": "मागी विवाह पक्का गर्ने विधि, जहाँ वरपक्षले काठको कुपामा कोदोको रक्सी लिएर दुलहीको घरमा जान्छ र दुवै घरका ज्येष्ठ पुरुषले त्यो एउटै भाँडोमा मिसाउँछन्। त्यो मिसाउने काम नै सहमति हो। सम्बन्ध टुट्यो भने पुङ औपचारिक रूपमा फर्काइन्छ।",
+    "article": "gurung-wedding",
+    "section": 1
   }
 ]

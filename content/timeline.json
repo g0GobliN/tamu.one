@@ -3,7 +3,10 @@
     "year": "Deep oral time",
     "sort": -20000,
     "era": "Ancient",
-    "slugs": ["before-the-hills", "migrations"],
+    "slugs": [
+      "before-the-hills",
+      "migrations"
+    ],
     "en": {
       "title": "Nine ancestors, seven ancestresses",
       "text": "The pye recitations begin with Khè Ku, the nine paternal ancestors, and Mhā Ngi, the seven maternal ancestors, from whom the Tamu are said to descend. These are genealogical and ritual figures rather than dated individuals, and the tradition gives them no calendar year. Their importance is social: they establish that the community is one family whose descent can be recited."
@@ -17,7 +20,10 @@
     "year": "Before farming",
     "sort": -12000,
     "era": "Ancient",
-    "slugs": ["before-the-hills", "seasonal-herding"],
+    "slugs": [
+      "before-the-hills",
+      "seasonal-herding"
+    ],
     "en": {
       "title": "Hunters, herders and the peopling of the slope",
       "text": "Long before terraces, the southern slope of the Himalaya was settled by small groups who hunted, gathered and kept animals. No excavation has yet identified these first inhabitants as Tamu, and the pye remembers this world in images rather than dates. What can be said is that the middle hills have been lived in for a very long time, and that the ancestors of today’s hill peoples were part of that deep settlement."
@@ -31,7 +37,10 @@
     "year": "c. 1500–500 BCE",
     "sort": -3000,
     "era": "Ancient",
-    "slugs": ["before-the-hills", "terraces-and-crops"],
+    "slugs": [
+      "before-the-hills",
+      "terraces-and-crops"
+    ],
     "en": {
       "title": "The first hill farmers",
       "text": "Farming settlements appear in several parts of Nepal in this broad period, and the crops that later defined hill life — barley, millet, buckwheat — belong to a very old agricultural package. Terraces, iron tools and permanent villages came gradually, not in a single revolution. The evidence is thin and unevenly distributed, so this date range describes a region-wide process rather than a Tamu event."
@@ -45,7 +54,12 @@
     "year": "Before written records",
     "sort": -1000,
     "era": "Ancient",
-    "slugs": ["ancient-origins", "migrations", "tamu-kyi", "before-the-hills"],
+    "slugs": [
+      "ancient-origins",
+      "migrations",
+      "tamu-kyi",
+      "before-the-hills"
+    ],
     "en": {
       "title": "Ancestors cross the Himalaya",
       "text": "Language and oral tradition link Tamu ancestors with Tibeto-Burman peoples to the north, and the pye remembers journeys through high places, lakes and passes. Comparative linguistics places Gurung within the Tamangic group, beside Tamang, Thakali, Manange and Nar-Phu, which points to a shared history somewhere across the plateau. No source gives a date for the crossing, and the tradition itself describes a long dispersal rather than one expedition."
@@ -59,7 +73,10 @@
     "year": "Chronicle time",
     "sort": -500,
     "era": "Ancient",
-    "slugs": ["kirat-and-the-chronicles", "how-history-is-known"],
+    "slugs": [
+      "kirat-and-the-chronicles",
+      "how-history-is-known"
+    ],
     "en": {
       "title": "Kirat kings remembered in the valley",
       "text": "Nepal’s later chronicles describe a Kirat dynasty ruling the Kathmandu Valley before the Licchavis, beginning with Yalamber and lasting, in different versions, twenty-eight to thirty-two reigns. The lists were compiled more than a thousand years afterwards and disagree about both names and dates. They preserve a traditional chronology of the valley, not a documentary record of the middle hills."
@@ -73,7 +90,9 @@
     "year": "c. 1st–4th century CE",
     "sort": 200,
     "era": "Ancient",
-    "slugs": ["kirat-and-the-chronicles"],
+    "slugs": [
+      "kirat-and-the-chronicles"
+    ],
     "en": {
       "title": "The end of the Kirat line and the first inscriptions",
       "text": "The chronicles end Kirat rule with a last king overthrown by a new dynasty, and the Licchavi period begins. A statue of Jayavarma dated to about 185 CE and the great Changu Narayan inscription of Manadeva from 464 CE are the earliest contemporary documents in Nepal. They describe a literate valley state of land grants, shrines and officials — and say nothing at all about Gurungs."
@@ -87,7 +106,10 @@
     "year": "c. 7th–9th centuries",
     "sort": 600,
     "era": "Ancient",
-    "slugs": ["kyirong-and-the-north", "migrations"],
+    "slugs": [
+      "kyirong-and-the-north",
+      "migrations"
+    ],
     "en": {
       "title": "The Kyirong road and the Tibetan horizon",
       "text": "The Tibetan empire expands across the plateau and into the Himalayan passes, and the corridor through Kyirong and Rasuwa becomes one of the main routes between Tibet and the Kathmandu Valley. Trade in salt, wool and grain, Buddhist pilgrimage and Tibetan political influence all travelled the same trails. For communities on the southern slope, the north became a permanent neighbour rather than a distant origin."
@@ -101,7 +123,11 @@
     "year": "c. 500–1000 CE",
     "sort": 700,
     "era": "Ancient",
-    "slugs": ["khola-sothar", "how-history-is-known", "before-the-hills"],
+    "slugs": [
+      "khola-sothar",
+      "how-history-is-known",
+      "before-the-hills"
+    ],
     "en": {
       "title": "Kohla and the old villages",
       "text": "Kohla — Kohla Sombre, or Kohla Sonthar — is remembered as an ancestral Tamu settlement at around 3,300 metres, divided into three sites above the later villages. Archaeological survey led by Christopher Evans with Gurung communities recorded ruins, forts and terraces there, though a single excavation season could not date the settlement firmly. It remains the best-known place where oral memory and physical remains can be studied together."
@@ -115,7 +141,11 @@
     "year": "Early centuries",
     "sort": 900,
     "era": "Ancient",
-    "slugs": ["ritual-specialists", "pye-oral-literature", "buddhism-and-bon"],
+    "slugs": [
+      "ritual-specialists",
+      "pye-oral-literature",
+      "buddhism-and-bon"
+    ],
     "en": {
       "title": "Pachyu and klyepri traditions take shape",
       "text": "The Tamu ritual world of oral texts, healing, sacrifice and soul guidance forms the oldest documented layer of Gurung religion. Pachyu and klyepri specialists recite genealogies, describe the journey of the dead and negotiate with spirits, and their knowledge is transmitted through training rather than writing. How old these traditions are cannot be dated, but their vocabulary and imagery preserve a world older than either Buddhism or the Nepali state."
@@ -129,7 +159,10 @@
     "year": "c. 12th–14th centuries",
     "sort": 1100,
     "era": "Kingdoms",
-    "slugs": ["kirat-and-the-chronicles", "hill-kingdoms"],
+    "slugs": [
+      "kirat-and-the-chronicles",
+      "hill-kingdoms"
+    ],
     "en": {
       "title": "Khas Malla power in the west",
       "text": "The Khas Malla kings rule western Nepal from their capital at Sinja, issuing inscriptions in a form of Khas that becomes modern Nepali. Their expansion spreads Khas language, caste ideas and administrative practice across the hills, and their kingdom later fragments into the many Baise and Chaubisi states. Gurung areas lay at the eastern edge of this world: in contact with Khas power, trading with it and sometimes serving it, but not absorbed by it."
@@ -143,7 +176,11 @@
     "year": "c. 13th–15th centuries",
     "sort": 1250,
     "era": "Kingdoms",
-    "slugs": ["ghale-kings", "ghale-traditions", "hill-kingdoms"],
+    "slugs": [
+      "ghale-kings",
+      "ghale-traditions",
+      "hill-kingdoms"
+    ],
     "en": {
       "title": "Ghale chiefs and hill forts",
       "text": "Traditions remember Ghale chiefs ruling from fortified hilltops in Kaski and Lamjung, with sites such as Armalakot above the Madi and a fortress in the Lamjung forest at over ten thousand feet. These were small courts, not empires: a raja, a handful of officials, a few tax-paying villages and a great deal of local autonomy. The ruins survive; their dates and the names of their builders do not."
@@ -157,7 +194,12 @@
     "year": "c. 1300–1600",
     "sort": 1400,
     "era": "Kingdoms",
-    "slugs": ["ghale-traditions", "hill-kingdoms", "lamjung", "clans"],
+    "slugs": [
+      "ghale-traditions",
+      "hill-kingdoms",
+      "lamjung",
+      "clans"
+    ],
     "en": {
       "title": "Ghale leadership and hill kingdoms",
       "text": "Ghale chiefs are remembered as early rulers, and the kingdoms of Kaski and Lamjung rise with large Gurung populations. Gurung villages kept their own headmen, clan councils and priests, while the court reached them mainly through tribute, labour demands and disputes. Over these centuries the Char Jat and Sora Jat clan order, the Rodhi, terraced farming and high-pasture herding became the everyday framework of Tamu life."
@@ -171,7 +213,10 @@
     "year": "14th–15th centuries",
     "sort": 1440,
     "era": "Kingdoms",
-    "slugs": ["kirat-and-the-chronicles", "how-history-is-known"],
+    "slugs": [
+      "kirat-and-the-chronicles",
+      "how-history-is-known"
+    ],
     "en": {
       "title": "The chronicles are compiled",
       "text": "The Gopal Raj Vamshavali is compiled in Sanskrit during the Malla period, and later family and temple vamshavalis repeat and reshape its material. These texts fix the valley’s sacred geography and the legitimacy of its rulers, and they preserve the only surviving king-lists from before the inscriptions. Reading them as literature as well as record is the beginning of Nepali historiography."
@@ -185,7 +230,11 @@
     "year": "c. 1493",
     "sort": 1493,
     "era": "Kingdoms",
-    "slugs": ["ghale-kings", "hill-kingdoms", "lamjung"],
+    "slugs": [
+      "ghale-kings",
+      "hill-kingdoms",
+      "lamjung"
+    ],
     "en": {
       "title": "Lamjung and Kaski take shape",
       "text": "Chronicle traditions describe Jagdeva of Nuwakot and his seven sons, the murder of Kalu Sah after the people of Lamjung invited him to rule, and the choice of the youngest son, Yasobam, as their king. Local histories of Kaski give different dates and name different founders, including Bichitra Khan and Kulmandan Shah. The stories agree on the sequence — Ghale chiefs first, a Khas-Shah line later — and disagree on almost everything else."
@@ -199,7 +248,13 @@
     "year": "Centuries",
     "sort": 1500,
     "era": "Kingdoms",
-    "slugs": ["clans", "rodhi", "seasonal-herding", "terraces-and-crops", "marriage-and-family"],
+    "slugs": [
+      "clans",
+      "rodhi",
+      "seasonal-herding",
+      "terraces-and-crops",
+      "marriage-and-family"
+    ],
     "en": {
       "title": "Clans, Rodhi and village life",
       "text": "Char Jat and Sora Jat clans, terraced farms, high-pasture herding and the Rodhi shape everyday society across the Gurung hills. Labour is exchanged rather than hired, marriages are arranged between families and clans, and ritual duties pass down particular lineages. The household, not the kingdom, is the basic unit of social life, and most of what mattered to people never reached a court record."
@@ -213,7 +268,10 @@
     "year": "1559",
     "sort": 1559,
     "era": "Kingdoms",
-    "slugs": ["ghale-kings", "hill-kingdoms"],
+    "slugs": [
+      "ghale-kings",
+      "hill-kingdoms"
+    ],
     "en": {
       "title": "Gorkha is founded",
       "text": "A younger son of the Lamjung line takes Gorkha and establishes the small kingdom from which Nepal will later be unified. For two centuries Gorkha remains one hill state among many, recruiting soldiers and taxing villages in the same way as its neighbours. Its rise matters retrospectively: the dynasty that will absorb Kaski, Lamjung and the Gurung hills begins here."
@@ -227,7 +285,11 @@
     "year": "1768",
     "sort": 1768,
     "era": "Nepal state",
-    "slugs": ["unified-nepal-and-muluki-ain", "history-timeline", "gurkha-history"],
+    "slugs": [
+      "unified-nepal-and-muluki-ain",
+      "history-timeline",
+      "gurkha-history"
+    ],
     "en": {
       "title": "Unification of Nepal",
       "text": "Prithvi Narayan Shah of Gorkha takes the Kathmandu Valley and, with his successors, absorbs the surrounding hill states, including Kaski and Lamjung. Gurungs become subjects of one kingdom with a single administration, taxation system and legal order based in Kathmandu. Regmi’s documentary research shows that early Gorkha recruitment favoured Magars and Khasas, and that Gurung soldiers entered the army gradually rather than all at once."
@@ -241,7 +303,10 @@
     "year": "1786",
     "sort": 1786,
     "era": "Kingdoms",
-    "slugs": ["kaski-state", "ghale-forts"],
+    "slugs": [
+      "kaski-state",
+      "ghale-forts"
+    ],
     "en": {
       "title": "Kaski is absorbed by Gorkha",
       "text": "Prithvi Narayan Shah's successors take the Kaski kingdom, ending the Ghale ruling line at Kaskikot and folding its land, forts and temple patronage into the expanding Gorkha state. The conquest does not erase local institutions: land grants are reissued and the old families often serve the new administration."
@@ -255,7 +320,10 @@
     "year": "1793",
     "sort": 1793,
     "era": "Nepal state",
-    "slugs": ["first-outsiders", "how-history-is-known"],
+    "slugs": [
+      "first-outsiders",
+      "how-history-is-known"
+    ],
     "en": {
       "title": "The first British embassy",
       "text": "Captain William Kirkpatrick leads a British embassy to Kathmandu and later publishes an account of the kingdom. His observations, and the reports that followed, are the first sustained European descriptions of Nepal and its peoples, written from the capital and based on informants rather than fieldwork. They mark the beginning of the written record in which Gurungs appear, however imperfectly."
@@ -269,7 +337,10 @@
     "year": "1814–1816",
     "sort": 1814,
     "era": "Gurkha era",
-    "slugs": ["gurkha-history", "world-wars"],
+    "slugs": [
+      "gurkha-history",
+      "world-wars"
+    ],
     "en": {
       "title": "Anglo-Nepal war",
       "text": "British and Nepali armies fight across the foothills and the western frontier, and the campaigns at Nalapani, Jaithak and Malaun become famous in Britain for the defence put up by hill soldiers. The Treaty of Sugauli ends the war, cedes territory and opens the way for British recruitment from Nepal. The Gurkha story, which would shape Gurung migration for two centuries, begins here."
@@ -283,7 +354,10 @@
     "year": "1815",
     "sort": 1815,
     "era": "Gurkha era",
-    "slugs": ["british-regiments", "gorkha-service"],
+    "slugs": [
+      "british-regiments",
+      "gorkha-service"
+    ],
     "en": {
       "title": "The first Gurkha regiments are raised",
       "text": "The East India Company raises the Sirmoor, Kumaon and Assam battalions from Nepali soldiers who fought in the war of 1814–16. Regimental depots, recruiting officers and pensions turn hill military service into a career that families will follow for generations."
@@ -297,7 +371,10 @@
     "year": "1819",
     "sort": 1819,
     "era": "Nepal state",
-    "slugs": ["first-outsiders", "how-history-is-known"],
+    "slugs": [
+      "first-outsiders",
+      "how-history-is-known"
+    ],
     "en": {
       "title": "Hamilton describes the peoples of Nepal",
       "text": "Francis Buchanan Hamilton publishes An Account of the Kingdom of Nepal, whose opening chapter surveys the country’s tribes and lists the Gurungs among the peoples of the Gorkha territories. His account is detailed on crops, dress and customs and unreliable on numbers and origins, but it is the fullest early description of Gurung life by an outsider and is still quoted by historians."
@@ -311,7 +388,10 @@
     "year": "1847–1855",
     "sort": 1847,
     "era": "Nepal state",
-    "slugs": ["first-outsiders", "pye-oral-literature"],
+    "slugs": [
+      "first-outsiders",
+      "pye-oral-literature"
+    ],
     "en": {
       "title": "Hodgson’s ethnographic notes",
       "text": "Brian Houghton Hodgson, British Resident in Kathmandu, fills notebooks with languages, manuscripts, routes, settlements and the “customs and manners of Gurungs”. His papers, now in the British Library, sit between the envoy’s report and modern ethnography: comparative, curious and only partly published. They remain one of the most important unpublished sources for nineteenth-century Himalayan life."
@@ -325,7 +405,10 @@
     "year": "1854",
     "sort": 1854,
     "era": "Nepal state",
-    "slugs": ["unified-nepal-and-muluki-ain", "clans"],
+    "slugs": [
+      "unified-nepal-and-muluki-ain",
+      "clans"
+    ],
     "en": {
       "title": "The Muluki Ain legal code",
       "text": "Nepal’s first national code ranks every community within a single caste order and fixes different rules and punishments for each rank. Gurungs are classed among the matwali, the “liquor-drinking” groups, below the sacred-thread castes but above the enslaved and “untouchable” categories. The classification shapes status, land and social ambition for a century, and its effects are still argued over."
@@ -339,7 +422,9 @@
     "year": "1857",
     "sort": 1857,
     "era": "Gurkha era",
-    "slugs": ["british-regiments"],
+    "slugs": [
+      "british-regiments"
+    ],
     "en": {
       "title": "Sirmoor holds the ridge at Delhi",
       "text": "During the Indian rebellion the Sirmoor battalion, raised in 1815, holds a position on the ridge outside Delhi and loses heavily. The action becomes one of the founding stories of the Gurkha regiments and cements their reputation in British service."
@@ -353,7 +438,10 @@
     "year": "19th century",
     "sort": 1880,
     "era": "Gurkha era",
-    "slugs": ["darjeeling-sikkim", "gurung-labour-india"],
+    "slugs": [
+      "darjeeling-sikkim",
+      "gurung-labour-india"
+    ],
     "en": {
       "title": "Moving east to India",
       "text": "Families settle in Darjeeling, Sikkim and Assam, and around the Indian Army cantonments, following work in the tea gardens, on the roads and in the regiments. These migrations create Gurung communities outside Nepal that keep their own festivals, associations and clan ties. They also begin the pattern of multiple homelands that defines Gurung life today."
@@ -367,7 +455,10 @@
     "year": "1890",
     "sort": 1890,
     "era": "Gurkha era",
-    "slugs": ["first-outsiders", "gurkha-history"],
+    "slugs": [
+      "first-outsiders",
+      "gurkha-history"
+    ],
     "en": {
       "title": "The recruiting officer writes it down",
       "text": "Eden Vansittart’s Notes on Gurkhas, enlarged into Notes on Nepal (1896) and the official Gurkhas handbooks, describe the customs, physique and home districts of each recruiting community. They preserve details of houses, festivals and clan names that are hard to find elsewhere, and they also fix the “martial race” idea that made Gurungs visible to the colonial state chiefly as soldiers."
@@ -381,7 +472,9 @@
     "year": "1914–1918",
     "sort": 1914,
     "era": "Gurkha era",
-    "slugs": ["world-wars"],
+    "slugs": [
+      "world-wars"
+    ],
     "en": {
       "title": "First World War",
       "text": "Gurung soldiers fight in France, Gallipoli, Egypt and Mesopotamia, in a war far from the hills and often in conditions the recruiters had never described. Letters, pensions and casualty lists reach villages that had previously known war mainly as frontier skirmishing. The experience deepens the link between military service, family income and community status."
@@ -395,7 +488,9 @@
     "year": "1915",
     "sort": 1915,
     "era": "Gurkha era",
-    "slugs": ["british-regiments"],
+    "slugs": [
+      "british-regiments"
+    ],
     "en": {
       "title": "Kulbir Thapa wins the Victoria Cross",
       "text": "At Fauquissart in France, Kulbir Thapa of the 3rd Gurkha Rifles rescues wounded men under fire and returns for a comrade he had left behind. He becomes the first Gurkha soldier awarded the Victoria Cross."
@@ -409,7 +504,11 @@
     "year": "1939–1945",
     "sort": 1939,
     "era": "Gurkha era",
-    "slugs": ["world-wars", "notable-gurungs", "gurkha-rights"],
+    "slugs": [
+      "world-wars",
+      "notable-gurungs",
+      "gurkha-rights"
+    ],
     "en": {
       "title": "Second World War",
       "text": "Gurung soldiers fight in Burma, North Africa and Italy, and several receive the Victoria Cross. The war expands the Gurkha establishment, brings new recruits from the hills and leaves thousands of families dependent on pay and pensions. It also produces the generation of veterans who would later campaign for equal treatment in Britain."
@@ -423,7 +522,9 @@
     "year": "1942",
     "sort": 1942,
     "era": "Gurkha era",
-    "slugs": ["burma-malaya"],
+    "slugs": [
+      "burma-malaya"
+    ],
     "en": {
       "title": "Malaya falls and Burma is lost",
       "text": "Japanese forces take Malaya and Singapore, and the British army, including Gurkha battalions, retreats from Burma to India through jungle and monsoon. Thousands are killed, captured or missing, and the survivors carry the campaign for the rest of their lives."
@@ -437,7 +538,10 @@
     "year": "1945",
     "sort": 1945,
     "era": "Gurkha era",
-    "slugs": ["british-regiments", "burma-malaya"],
+    "slugs": [
+      "british-regiments",
+      "burma-malaya"
+    ],
     "en": {
       "title": "Lachhiman Gurung wins the Victoria Cross",
       "text": "In Burma, Lachhiman Gurung of the 4th Gurkha Rifles holds a trench alone after losing a hand, keeping the enemy at bay until relief arrives. His award becomes one of the best-known stories of Gurkha service in the Second World War."
@@ -451,7 +555,10 @@
     "year": "1947",
     "sort": 1947,
     "era": "Gurkha era",
-    "slugs": ["gurkha-rights", "gurungs-hong-kong"],
+    "slugs": [
+      "gurkha-rights",
+      "gurungs-hong-kong"
+    ],
     "en": {
       "title": "The regiments divide",
       "text": "At Indian independence the Gurkha regiments are split between Britain and India, and individual soldiers choose which army to join. Families follow the regiments to new stations in Malaya, Hong Kong, Borneo and Britain. The partition of the regiments also partitions the diaspora, sending different branches of the same clan to different countries."
@@ -465,7 +572,9 @@
     "year": "1948–1960",
     "sort": 1948,
     "era": "Gurkha era",
-    "slugs": ["burma-malaya"],
+    "slugs": [
+      "burma-malaya"
+    ],
     "en": {
       "title": "The Malayan Emergency",
       "text": "Gurkha battalions spend more than a decade patrolling the Malayan jungle against a communist insurgency, working with local police and rural communities. The brigade's headquarters moves to Malaya and later to Hong Kong, where garrison life produces a Nepali world of its own."
@@ -479,7 +588,9 @@
     "year": "1951",
     "sort": 1951,
     "era": "Modern",
-    "slugs": ["modern-nepal-1950-2015"],
+    "slugs": [
+      "modern-nepal-1950-2015"
+    ],
     "en": {
       "title": "End of Rana rule",
       "text": "The century of Rana rule ends and Nepal begins to open to the outside world. Schools, health posts, roads and government offices slowly reach hill districts such as Kaski, Lamjung, Syangja and Gorkha. For the first time, significant numbers of Gurung children begin to attend modern schools, and a new educated generation starts to write about its own society."
@@ -493,7 +604,10 @@
     "year": "1960–1990",
     "sort": 1960,
     "era": "Modern",
-    "slugs": ["modern-nepal-1950-2015", "tamu-kyi"],
+    "slugs": [
+      "modern-nepal-1950-2015",
+      "tamu-kyi"
+    ],
     "en": {
       "title": "Panchayat years",
       "text": "Under the Panchayat system the state promotes one language, one national culture and one dress, and schools teach only in Nepali. Tamu Kyi is pushed out of public life, and many Gurungs later describe this period as the moment their language began to be lost at home. At the same time, roads, tourism and military pensions bring cash and new expectations to the villages."
@@ -507,7 +621,11 @@
     "year": "1966",
     "sort": 1966,
     "era": "Modern",
-    "slugs": ["fieldwork-century", "clans", "marriage-and-family"],
+    "slugs": [
+      "fieldwork-century",
+      "clans",
+      "marriage-and-family"
+    ],
     "en": {
       "title": "Pignède’s Gurung monograph",
       "text": "Bernard Pignède publishes Les Gurungs, the first comprehensive ethnographic study of Gurung society, covering clan organisation, kinship, marriage, ritual specialists and household life. He dies young, and the book circulates for decades mainly in French before its English translation in 1993. Nearly every later study of Gurungs builds on it, including the work that challenges parts of it."
@@ -521,7 +639,10 @@
     "year": "1976",
     "sort": 1976,
     "era": "Modern",
-    "slugs": ["fieldwork-century", "population"],
+    "slugs": [
+      "fieldwork-century",
+      "population"
+    ],
     "en": {
       "title": "Measuring the Gurung household",
       "text": "Alan Macfarlane, working with Indrabahadur Gurung, publishes Resources and Population, one of the first demographic studies of a Himalayan community. Household size, marriage age, fertility, mortality and migration are counted rather than assumed, and the results change how Gurung family life is described. The later Guide to the Gurungs turns the material into an accessible account for general readers."
@@ -535,7 +656,11 @@
     "year": "1986",
     "sort": 1986,
     "era": "Modern",
-    "slugs": ["annapurna-conservation", "ghandruk", "herding-and-trade"],
+    "slugs": [
+      "annapurna-conservation",
+      "ghandruk",
+      "herding-and-trade"
+    ],
     "en": {
       "title": "Annapurna Conservation Area begins",
       "text": "A community-based conservation project starts in Ghandruk and grows into Nepal’s largest protected area, combining forest protection, trekking management and local development. Gurung villages become both wardens and beneficiaries of a landscape they had farmed and grazed for centuries. Tourism brings income, and also new pressures on land, labour and ritual life."
@@ -549,7 +674,9 @@
     "year": "1987",
     "sort": 1987,
     "era": "Modern",
-    "slugs": ["dhorpatan-herding"],
+    "slugs": [
+      "dhorpatan-herding"
+    ],
     "en": {
       "title": "Dhorpatan becomes a hunting reserve",
       "text": "The high valley and its pastures are declared Nepal's only hunting reserve, regulated for trophy hunting and conservation. Herders' access to grazing and forest is brought under new rules, and tourism becomes part of the local economy."
@@ -563,7 +690,11 @@
     "year": "1989",
     "sort": 1989,
     "era": "Modern",
-    "slugs": ["fieldwork-century", "buddhism-and-bon", "kyirong-and-the-north"],
+    "slugs": [
+      "fieldwork-century",
+      "buddhism-and-bon",
+      "kyirong-and-the-north"
+    ],
     "en": {
       "title": "Himalayan Dialogue",
       "text": "Stan Mumford publishes an ethnography of Gyasumdo that treats Tibetan lamas and Gurung shamans as interlocutors rather than curiosities. The book documents the northern edge of the Gurung area, the politics of religious knowledge and the way Ghale and shamanic narratives survive inside a Buddhist order. It makes the relationship between the two traditions a central question for the next generation of researchers."
@@ -577,7 +708,11 @@
     "year": "1990",
     "sort": 1990,
     "era": "Modern",
-    "slugs": ["identity-movement", "gurung-organisations", "fieldwork-century"],
+    "slugs": [
+      "identity-movement",
+      "gurung-organisations",
+      "fieldwork-century"
+    ],
     "en": {
       "title": "Democracy and the identity movement",
       "text": "The restoration of multiparty democracy allows indigenous organisations to work openly, and Gurung associations begin publishing, teaching Tamu Kyi and celebrating Lhosar in public. Researchers such as Judith Pettigrew begin new fieldwork on ritual, gender and landscape. The decade marks the point where Gurung history starts to be written mainly by Gurungs."
@@ -591,7 +726,10 @@
     "year": "1997",
     "sort": 1997,
     "era": "Gurkha era",
-    "slugs": ["gurungs-hong-kong", "gurkha-rights"],
+    "slugs": [
+      "gurungs-hong-kong",
+      "gurkha-rights"
+    ],
     "en": {
       "title": "Hong Kong handover",
       "text": "The British Gurkha base in Hong Kong closes with the handover to China, and many Gurung families who had made their lives there move to Britain or return to Nepal. The closure ends one of the oldest overseas garrison communities and begins a new dispersal. It is also a reminder that Gurkha history is a history of families, not only of regiments."
@@ -625,7 +763,11 @@
     "year": "2009",
     "sort": 2009,
     "era": "Gurkha era",
-    "slugs": ["gurkha-rights", "united-kingdom", "first-outsiders"],
+    "slugs": [
+      "gurkha-rights",
+      "united-kingdom",
+      "first-outsiders"
+    ],
     "en": {
       "title": "Right to settle in Britain",
       "text": "After a long public campaign, the British government agrees that most Gurkha veterans who retired before 1997 may settle in the United Kingdom. A new Nepali and Gurung community grows in towns such as Aldershot, Farnborough, Reading and Ashford. Settlement brings pensions, schools and safety, and also language barriers and the difficulty of keeping Tamu traditions alive for children born abroad."
@@ -639,7 +781,10 @@
     "year": "2014",
     "sort": 2014,
     "era": "Modern",
-    "slugs": ["kyirong-and-the-north", "herding-and-trade"],
+    "slugs": [
+      "kyirong-and-the-north",
+      "herding-and-trade"
+    ],
     "en": {
       "title": "The northern road reopens to trade",
       "text": "The Rasuwagadhi crossing on the old Kyirong route opens for bilateral trade with China and becomes an international border point in 2017. Trucks replace mule caravans, and the corridor’s importance shifts from salt and grain to manufactured goods and travel. A flash flood destroys the Miteri bridge in July 2025, showing how fragile the route remains."
@@ -653,7 +798,10 @@
     "year": "2015",
     "sort": 2015,
     "era": "Modern",
-    "slugs": ["earthquake-2015", "modern-nepal-1950-2015"],
+    "slugs": [
+      "earthquake-2015",
+      "modern-nepal-1950-2015"
+    ],
     "en": {
       "title": "Earthquake and a new constitution",
       "text": "The Gorkha earthquake kills thousands, damages Gurung villages and destroys temples, schools and houses across the homeland. Reconstruction is slow, uneven and largely organised by families and community associations rather than the state. Months later Nepal adopts a federal constitution, and most Gurung areas are placed in Gandaki Province."
@@ -664,10 +812,31 @@
     }
   },
   {
+    "year": "2017",
+    "sort": 2017,
+    "era": "Modern",
+    "slugs": [
+      "gurung-wedding",
+      "being-tamu-today"
+    ],
+    "en": {
+      "title": "A civil code that leaves room for custom",
+      "text": "The National Civil Code sets the age of marriage at twenty and requires registration, but states that nothing bars a marriage within a relationship that the couple's ethnic community or clan permits. Gurung cross-cousin marriage therefore stays lawful, even as it becomes less common."
+    },
+    "ne": {
+      "title": "चलनलाई ठाउँ दिने देवानी संहिता",
+      "text": "मुलुकी देवानी संहिताले विवाहको उमेर बीस वर्ष तोक्छ र दर्ता अनिवार्य गर्छ, तर जोडीको जातीय समुदाय वा कुलले गर्न मिल्ने भनेको नातामा विवाह गर्न कुनै कुराले रोक्दैन भनी लेख्छ। त्यसैले गुरुङको मामा-छोरी/फुपू-छोरा विवाह कानुनसम्मत रहन्छ, यद्यपि त्यो कम हुँदै गएको छ।"
+    }
+  },
+  {
     "year": "2018",
     "sort": 2018,
     "era": "Modern",
-    "slugs": ["fieldwork-century", "pye-oral-literature", "how-history-is-known"],
+    "slugs": [
+      "fieldwork-century",
+      "pye-oral-literature",
+      "how-history-is-known"
+    ],
     "en": {
       "title": "The Pe corpus and fifty years of film",
       "text": "Simon Strickland’s Materials for the Study of Gurung Pe publishes hundreds of ritual texts in transcription and translation, while Sarah Harrison and Alan Macfarlane’s The World of the Gurungs draws on five decades of observation and film. Together they mark a new phase: the archive of Gurung life becomes deep enough to compare across generations. It also raises hard questions about secrecy, ownership and consent."
@@ -681,7 +850,10 @@
     "year": "2024",
     "sort": 2024,
     "era": "Modern",
-    "slugs": ["tamu-script", "gurung-khema"],
+    "slugs": [
+      "tamu-script",
+      "gurung-khema"
+    ],
     "en": {
       "title": "Gurung Khema enters Unicode",
       "text": "Unicode 16.0 includes the Gurung Khema script as an encoded block, so it can be typed, stored and displayed on ordinary devices without special fonts. Encoding is a technical step, not a revival, but it removes a practical barrier for schools, publishers and software."
