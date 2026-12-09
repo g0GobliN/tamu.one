@@ -4225,3 +4225,68 @@ html[lang="ne"] .collection-number {
     border-top: 1px solid #000;
   }
 }
+
+/*
+ * Narrow phones (320px and up).
+ *
+ * These rules come last on purpose: the header, footer and table styles above
+ * are set for a wide column, and a query placed beside them would lose to the
+ * later declarations. Each rule here removes a few pixels of air rather than a
+ * control: at 320px, 257px sits between the header's padding, and the wordmark
+ * and tool row together need more than that. The dividers are ornament, so
+ * they go; the menu, the language switch, the search and the wordmark stay.
+ * The population table's columns are as wide as their figures and headings, so
+ * its cells give up padding and a little type size instead of pushing the page
+ * sideways.
+ */
+@media (max-width: 400px) {
+  .header-inner {
+    gap: 0.5rem;
+    padding: 0.7rem 0.9rem;
+  }
+  .header-tools {
+    gap: 0.1rem;
+    min-width: 0;
+  }
+  .header-tools .header-divider {
+    display: none;
+  }
+  .brand {
+    gap: 0.4rem;
+    min-width: 0;
+  }
+  .brand svg {
+    width: 24px;
+    height: 24px;
+  }
+  .brand span {
+    font-size: 1.45rem;
+  }
+  .brand small {
+    font-size: 0.48rem;
+    letter-spacing: 0.16em;
+  }
+  .lang-switch a {
+    padding: 0.3rem 0.4rem;
+  }
+  .footer-bottom {
+    gap: 0.6rem;
+  }
+  .footer-bottom div {
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+  }
+  .census-table {
+    padding-inline: 0.9rem;
+  }
+  .census-table table {
+    font-size: 0.82rem;
+  }
+  .census-table th,
+  .census-table td {
+    padding: 0.6rem 0.3rem;
+  }
+  .census-table thead th {
+    font-size: 0.66rem;
+  }
+}
