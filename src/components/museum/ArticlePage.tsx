@@ -25,7 +25,6 @@ import { localizeMedia } from "@/i18n/media-ne";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
 import { MediaFigure } from "./MediaFigure";
-import { ReadingSize } from "./ReadingSize";
 import { SaveChapter } from "./SaveChapter";
 
 const BOLD_ITALIC = /(\*\*[^*]+\*\*|_[^_]+_)/g;
@@ -373,7 +372,6 @@ export function ArticlePage({ slug }: { slug: string }) {
             <Button variant="ghost" size="sm" onClick={() => window.print()}>
               <Printer size={14} /> {ui.article.print}
             </Button>
-            <ReadingSize />
             <SaveChapter slug={a.slug} />
           </div>
         </header>
