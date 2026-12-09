@@ -250,5 +250,41 @@
     "definitionNe": "कास्कीको गाउँ, भाषा-अभिलेखन र जीवनचक्रका कर्मकाण्डको विस्तृत स्थानीय अध्ययनसँग जोडिएको। यो अर्को स्रोतमा वर्णित कोह्लासँग अदलबदल गर्न मिल्ने ठाउँ होइन।",
     "article": "sikles",
     "section": 0
+  },
+  {
+    "id": "dhi",
+    "term": "Dhi (di)",
+    "termNe": "धि (दि)",
+    "definitionEn": "The Gurung word for a house, written as dhi or di in the sources. It survives in the name of the Rodhi and in shur di, the old round thatched house that elders remembered in the 1960s. Spellings differ between villages and writers.",
+    "definitionNe": "घरका लागि गुरुङ शब्द, स्रोतमा धि वा दि लेखिने। रोदीको नाममा र सन् १९६० को दशकमा ज्येष्ठले सम्झेको पुरानो गोलो परालको घर शुर दिमा यो शब्द बाँकी छ। हिज्जे गाउँ र लेखकअनुसार फरक पर्छ।",
+    "article": "the-old-gurung-house",
+    "section": 6
+  },
+  {
+    "id": "nasa",
+    "term": "Nasa",
+    "termNe": "नासा",
+    "definitionEn": "A village or hamlet. Pignède records it for settlements of a few houses and for large villages of several hundred, and links the word to a Tibetan term for a place.",
+    "definitionNe": "गाउँ वा टोल। पिन्येदले केही घर भएको बस्तीदेखि सयौँ घर भएको ठूलो गाउँसम्मका लागि यो शब्द लेख्छन्, र यसलाई ठाउँ बुझाउने तिब्बती शब्दसँग जोड्छन्।",
+    "article": "the-old-gurung-house",
+    "section": 2
+  },
+  {
+    "id": "pung",
+    "term": "Pung",
+    "termNe": "पुङ",
+    "definitionEn": "The betrothal rite in which the groom's family brings millet wine in a wooden cup to the bride's house and the senior men of both houses pour it together into one vessel. The mixing is the agreement. If the match fails, the pung is formally returned.",
+    "definitionNe": "मागी विवाह पक्का गर्ने विधि, जहाँ वरपक्षले काठको कुपामा कोदोको रक्सी लिएर दुलहीको घरमा जान्छ र दुवै घरका ज्येष्ठ पुरुषले त्यो एउटै भाँडोमा मिसाउँछन्। त्यो मिसाउने काम नै सहमति हो। सम्बन्ध टुट्यो भने पुङ औपचारिक रूपमा फर्काइन्छ।",
+    "article": "gurung-wedding",
+    "section": 1
+  },
+  {
+    "id": "dohori",
+    "term": "Dohori",
+    "termNe": "दोहोरी",
+    "definitionEn": "A sung exchange between two teams, one asking a question and the other answering in an improvised couplet. The Nepali word means \"back and forth\". It is a shared hill form, not a Gurung genre alone, and it is the one most often met today on recordings and in restaurants.",
+    "definitionNe": "दुई टोलीबीचको गाइने साटासाट, एउटाले प्रश्न गाउँछ र अर्कोले तत्कालै शेर बनाएर जवाफ दिन्छ। नेपाली शब्दको अर्थ \"अगाडि-पछाडि\" हो। यो पहाडभर साझा विधा हो, गुरुङको मात्र होइन, र आज रेकर्डिङ र भोजनालयमा सबैभन्दा बढी भेटिने विधा यही हो।",
+    "article": "gurung-songs",
+    "section": 1
   }
 ]

@@ -1,7 +1,9 @@
 {
   "key": "geography",
   "image": "village",
-  "categories": ["Homeland"],
+  "categories": [
+    "Homeland"
+  ],
   "en": {
     "eyebrow": "COLLECTION 03 · HOMELAND",
     "title": "The places we call home",
@@ -57,6 +59,11 @@
         "title": "Forts on the ridges",
         "text": "Kaskikot, Ligligkot and the archaeology of hill power.",
         "slug": "ghale-forts"
+      },
+      {
+        "title": "The old house",
+        "text": "Mud, slate, a grain storey and a fire that was never let out — and what the earthquake changed.",
+        "slug": "the-old-gurung-house"
       }
     ]
   },
@@ -115,6 +122,11 @@
         "title": "डाँडाका किल्ला",
         "text": "कास्कीकोट, लिगलिगकोट र पहाडी शक्तिको पुरातत्त्व।",
         "slug": "ghale-forts"
+      },
+      {
+        "title": "पुरानो घर",
+        "text": "माटो, ढुङ्गा, अन्नको तला र कहिल्यै ननिभ्ने आगो — र भूकम्पले के बदल्यो।",
+        "slug": "the-old-gurung-house"
       }
     ]
   }

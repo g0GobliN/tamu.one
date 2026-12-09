@@ -1,7 +1,10 @@
 {
   "key": "culture",
   "image": "festival",
-  "categories": ["Culture", "Spirituality"],
+  "categories": [
+    "Culture",
+    "Spirituality"
+  ],
   "en": {
     "eyebrow": "COLLECTION 02 · CULTURE",
     "title": "A living culture",
@@ -83,6 +86,16 @@
         "title": "Klepri lineages",
         "text": "Knowledge kept in families, and the specialists being lost.",
         "slug": "klepri-lineages"
+      },
+      {
+        "title": "Wedding rites",
+        "text": "Betrothal in a wooden cup, the feast as a ledger, and the bride's journey to another village.",
+        "slug": "gurung-wedding"
+      },
+      {
+        "title": "Songs and sung speech",
+        "text": "Dohori, jhyaure, charitra, Sorathi and the laments — and the words people use for them.",
+        "slug": "gurung-songs"
       }
     ]
   },
@@ -167,6 +180,16 @@
         "title": "क्ल्येप्री लहर",
         "text": "परिवारमा राखिएको ज्ञान र हराइरहेका विशेषज्ञ।",
         "slug": "klepri-lineages"
+      },
+      {
+        "title": "विवाहका विधि",
+        "text": "काठको कुपामा हुने पुङ, हिसाबकिताब बन्ने भोज, र अर्को गाउँतिर दुलहीको यात्रा।",
+        "slug": "gurung-wedding"
+      },
+      {
+        "title": "गीत र गाइने बोली",
+        "text": "दोहोरी, झ्याउरे, चरित्र, सोरठी र विलाप — र तिनलाई भनिने शब्दहरू।",
+        "slug": "gurung-songs"
       }
     ]
   }

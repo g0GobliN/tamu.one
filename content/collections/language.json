@@ -1,7 +1,9 @@
 {
   "key": "language",
   "image": "children",
-  "categories": ["Language"],
+  "categories": [
+    "Language"
+  ],
   "en": {
     "eyebrow": "TAMU KYI",
     "title": "The language of our people",
@@ -43,6 +45,11 @@
         "title": "Writing Tamu Kyi",
         "text": "Devanagari, Khema, Unicode and a century of orthographies.",
         "slug": "tamu-script"
+      },
+      {
+        "title": "Hearing the language",
+        "text": "The 1917 wax discs in Berlin, the open archives, and why so little Gurung speech has been recorded.",
+        "slug": "hearing-tamu-kyi"
       }
     ]
   },
@@ -87,6 +94,11 @@
         "title": "तामु क्यि लेख्ने",
         "text": "देवनागरी, खेमा, युनिकोड र एक शताब्दीका हिज्जे।",
         "slug": "tamu-script"
+      },
+      {
+        "title": "भाषा सुन्दा",
+        "text": "बर्लिनका सन् १९१७ का मोमका डिस्क, खुला अभिलेख, र गुरुङ बोली यति थोरै किन रेकर्ड भयो।",
+        "slug": "hearing-tamu-kyi"
       }
     ]
   }

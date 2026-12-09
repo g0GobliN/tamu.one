@@ -23,6 +23,7 @@ import { Route as HelpRouteImport } from './routes/help'
 import { Route as HistoryRouteImport } from './routes/history'
 import { Route as JourneyRouteImport } from './routes/journey'
 import { Route as LanguageRouteImport } from './routes/language'
+import { Route as ListeningRouteImport } from './routes/listening'
 import { Route as OralHistoryRouteImport } from './routes/oral-history'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReadingListRouteImport } from './routes/reading-list'
@@ -45,6 +46,7 @@ import { Route as LangHelpRouteImport } from './routes/$lang.help'
 import { Route as LangHistoryRouteImport } from './routes/$lang.history'
 import { Route as LangJourneyRouteImport } from './routes/$lang.journey'
 import { Route as LangLanguageRouteImport } from './routes/$lang.language'
+import { Route as LangListeningRouteImport } from './routes/$lang.listening'
 import { Route as LangOralHistoryRouteImport } from './routes/$lang.oral-history'
 import { Route as LangPrivacyRouteImport } from './routes/$lang.privacy'
 import { Route as LangReadingListRouteImport } from './routes/$lang.reading-list'
@@ -130,6 +132,11 @@ const JourneyRoute = JourneyRouteImport.update({
 const LanguageRoute = LanguageRouteImport.update({
   id: '/language',
   path: '/language',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ListeningRoute = ListeningRouteImport.update({
+  id: '/listening',
+  path: '/listening',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OralHistoryRoute = OralHistoryRouteImport.update({
@@ -242,6 +249,11 @@ const LangLanguageRoute = LangLanguageRouteImport.update({
   path: '/$lang/language',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangListeningRoute = LangListeningRouteImport.update({
+  id: '/$lang/listening',
+  path: '/$lang/listening',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LangOralHistoryRoute = LangOralHistoryRouteImport.update({
   id: '/$lang/oral-history',
   path: '/$lang/oral-history',
@@ -338,6 +350,7 @@ export interface FileRoutesByFullPath {
   '/history': typeof HistoryRoute
   '/journey': typeof JourneyRoute
   '/language': typeof LanguageRoute
+  '/listening': typeof ListeningRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
   '/reading-list': typeof ReadingListRoute
@@ -359,6 +372,7 @@ export interface FileRoutesByFullPath {
   '/$lang/history': typeof LangHistoryRoute
   '/$lang/journey': typeof LangJourneyRoute
   '/$lang/language': typeof LangLanguageRoute
+  '/$lang/listening': typeof LangListeningRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/reading-list': typeof LangReadingListRoute
@@ -392,6 +406,7 @@ export interface FileRoutesByTo {
   '/history': typeof HistoryRoute
   '/journey': typeof JourneyRoute
   '/language': typeof LanguageRoute
+  '/listening': typeof ListeningRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
   '/reading-list': typeof ReadingListRoute
@@ -413,6 +428,7 @@ export interface FileRoutesByTo {
   '/$lang/history': typeof LangHistoryRoute
   '/$lang/journey': typeof LangJourneyRoute
   '/$lang/language': typeof LangLanguageRoute
+  '/$lang/listening': typeof LangListeningRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/reading-list': typeof LangReadingListRoute
@@ -447,6 +463,7 @@ export interface FileRoutesById {
   '/history': typeof HistoryRoute
   '/journey': typeof JourneyRoute
   '/language': typeof LanguageRoute
+  '/listening': typeof ListeningRoute
   '/oral-history': typeof OralHistoryRoute
   '/privacy': typeof PrivacyRoute
   '/reading-list': typeof ReadingListRoute
@@ -468,6 +485,7 @@ export interface FileRoutesById {
   '/$lang/history': typeof LangHistoryRoute
   '/$lang/journey': typeof LangJourneyRoute
   '/$lang/language': typeof LangLanguageRoute
+  '/$lang/listening': typeof LangListeningRoute
   '/$lang/oral-history': typeof LangOralHistoryRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/reading-list': typeof LangReadingListRoute
@@ -503,6 +521,7 @@ export interface FileRouteTypes {
     | '/history'
     | '/journey'
     | '/language'
+    | '/listening'
     | '/oral-history'
     | '/privacy'
     | '/reading-list'
@@ -524,6 +543,7 @@ export interface FileRouteTypes {
     | '/$lang/history'
     | '/$lang/journey'
     | '/$lang/language'
+    | '/$lang/listening'
     | '/$lang/oral-history'
     | '/$lang/privacy'
     | '/$lang/reading-list'
@@ -557,6 +577,7 @@ export interface FileRouteTypes {
     | '/history'
     | '/journey'
     | '/language'
+    | '/listening'
     | '/oral-history'
     | '/privacy'
     | '/reading-list'
@@ -578,6 +599,7 @@ export interface FileRouteTypes {
     | '/$lang/history'
     | '/$lang/journey'
     | '/$lang/language'
+    | '/$lang/listening'
     | '/$lang/oral-history'
     | '/$lang/privacy'
     | '/$lang/reading-list'
@@ -611,6 +633,7 @@ export interface FileRouteTypes {
     | '/history'
     | '/journey'
     | '/language'
+    | '/listening'
     | '/oral-history'
     | '/privacy'
     | '/reading-list'
@@ -632,6 +655,7 @@ export interface FileRouteTypes {
     | '/$lang/history'
     | '/$lang/journey'
     | '/$lang/language'
+    | '/$lang/listening'
     | '/$lang/oral-history'
     | '/$lang/privacy'
     | '/$lang/reading-list'
@@ -666,6 +690,7 @@ export interface RootRouteChildren {
   HistoryRoute: typeof HistoryRoute
   JourneyRoute: typeof JourneyRoute
   LanguageRoute: typeof LanguageRoute
+  ListeningRoute: typeof ListeningRoute
   OralHistoryRoute: typeof OralHistoryRoute
   PrivacyRoute: typeof PrivacyRoute
   ReadingListRoute: typeof ReadingListRoute
@@ -687,6 +712,7 @@ export interface RootRouteChildren {
   LangHistoryRoute: typeof LangHistoryRoute
   LangJourneyRoute: typeof LangJourneyRoute
   LangLanguageRoute: typeof LangLanguageRoute
+  LangListeningRoute: typeof LangListeningRoute
   LangOralHistoryRoute: typeof LangOralHistoryRoute
   LangPrivacyRoute: typeof LangPrivacyRoute
   LangReadingListRoute: typeof LangReadingListRoute
@@ -804,6 +830,13 @@ declare module '@tanstack/react-router' {
       path: '/language'
       fullPath: '/language'
       preLoaderRoute: typeof LanguageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/listening': {
+      id: '/listening'
+      path: '/listening'
+      fullPath: '/listening'
+      preLoaderRoute: typeof ListeningRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/oral-history': {
@@ -960,6 +993,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangLanguageRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/listening': {
+      id: '/$lang/listening'
+      path: '/$lang/listening'
+      fullPath: '/$lang/listening'
+      preLoaderRoute: typeof LangListeningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$lang/oral-history': {
       id: '/$lang/oral-history'
       path: '/$lang/oral-history'
@@ -1090,6 +1130,7 @@ const rootRouteChildren: RootRouteChildren = {
   HistoryRoute: HistoryRoute,
   JourneyRoute: JourneyRoute,
   LanguageRoute: LanguageRoute,
+  ListeningRoute: ListeningRoute,
   OralHistoryRoute: OralHistoryRoute,
   PrivacyRoute: PrivacyRoute,
   ReadingListRoute: ReadingListRoute,
@@ -1111,6 +1152,7 @@ const rootRouteChildren: RootRouteChildren = {
   LangHistoryRoute: LangHistoryRoute,
   LangJourneyRoute: LangJourneyRoute,
   LangLanguageRoute: LangLanguageRoute,
+  LangListeningRoute: LangListeningRoute,
   LangOralHistoryRoute: LangOralHistoryRoute,
   LangPrivacyRoute: LangPrivacyRoute,
   LangReadingListRoute: LangReadingListRoute,

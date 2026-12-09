@@ -43,6 +43,10 @@ export const en = {
     allCollections: "All collections",
     preparing: "Articles for this collection are being prepared.",
   },
+  listening: {
+    audio: "Audio",
+    video: "Video",
+  },
   footer: {
     blurb:
       "Thousands of years of stories. Countless generations. One living heritage — kept in the open, for anyone who wants to read it.",
@@ -59,6 +63,7 @@ export const en = {
     readingList: "Reading list",
     glossary: "Glossary",
     archive: "The Archive",
+    listening: "Listening room",
     about: "About TAMU",
     help: "Help & docs",
     contribute: "Contribute",
@@ -836,6 +841,11 @@ Anything else:
     archive: {
       title: "The Archive",
       description: "Search the full TAMU archive of sourced articles on Gurung heritage.",
+    },
+    listening: {
+      title: "Listening room",
+      description:
+        "Recordings of Tamu Kyi speech and Gurung song, held by the archives that made them, with the rights of each stated plainly.",
     },
     search: {
       title: "Search the library",

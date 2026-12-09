@@ -502,5 +502,133 @@
     "year": "2025",
     "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Language%20in%20Nepal.pdf",
     "kind": "Government census report"
+  },
+  {
+    "id": "pung",
+    "author": "Shanti Gurung",
+    "title": "Pung Practices among the Gurung: An Anthropological Perspective",
+    "year": "2023 · Shahid Kirti Multidisciplinary Journal 1(1), pp. 44–56",
+    "url": "https://www.nepjol.info/index.php/skmj/article/download/60501/45202/178498",
+    "kind": "Peer-reviewed research"
+  },
+  {
+    "id": "benigaon",
+    "author": "Lebindra Bahadur Gurung",
+    "title": "Change and Continuity in Marriage Practices among Gurung of Benigaon, Gorkha",
+    "year": "2018 · MA thesis, Tribhuvan University",
+    "url": "https://elibrary.tucl.edu.np/JQ99OgQIizUxyjI9nB0on9OyLkqsGIf4/api/core/bitstreams/9bd4d761-da02-46c3-89b7-21996ce9e63b/content",
+    "kind": "Local cultural research"
+  },
+  {
+    "id": "museum-nepal",
+    "author": "National Museum of Nepal",
+    "title": "Gurung: songs, dances, marriage and ritual offices",
+    "year": "2020",
+    "url": "https://nationalmuseum.gov.np/archives/137",
+    "kind": "Museum record"
+  },
+  {
+    "id": "muluki-ain",
+    "author": "Rajan Khatiwoda, Simon Cubelic & Axel Michaels (eds)",
+    "title": "The Mulukī Ain of 1854: Nepal's First Legal Code",
+    "year": "2021 · open-access edition",
+    "url": "https://heiup.uni-heidelberg.de/catalog/view/769/1274/93830",
+    "kind": "Legal history"
+  },
+  {
+    "id": "civil-code",
+    "author": "Government of Nepal",
+    "title": "The National Civil Code, 2017 (Mulukī Dewānī Saṃhitā 2074): marriage, ss. 70–76",
+    "year": "2017",
+    "url": "https://tamanggovinda.com.np/files/cap2/english/Civil_Code_2074_Part_V_English.pdf",
+    "kind": "Legal text"
+  },
+  {
+    "id": "macfarlane76",
+    "author": "Alan Macfarlane",
+    "title": "Resources and Population: A Study of the Gurungs of Nepal",
+    "year": "1976 · Cambridge University Press",
+    "url": "https://pahar.in/pahar/Books%20and%20Articles/Nepal/1976%20Resources%20and%20Population--a%20study%20of%20the%20Gurungs%20of%20Nepal%20by%20Macfarlane%20s.pdf",
+    "kind": "Ethnographic research"
+  },
+  {
+    "id": "lautarchiv",
+    "author": "Humboldt-Universität zu Berlin, Lautarchiv",
+    "title": "Gurung speech and song recordings, made in Berlin in 1917 (PK 636, PK 637, PK 639)",
+    "year": "1917 · digitised",
+    "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10534",
+    "kind": "Sound archive"
+  },
+  {
+    "id": "scholarspace",
+    "author": "Anna Stirr, Mason Brown, Hikmat Khadka & Lochan Rijal (eds)",
+    "title": "Music and Dances from Central Nepal: The Works of Subi Shah",
+    "year": "2026 · University of Hawaiʻi ScholarSpace",
+    "url": "https://hdl.handle.net/10125/112600",
+    "kind": "Sound archive"
+  },
+  {
+    "id": "olac",
+    "author": "Open Language Archives Community",
+    "title": "Gurung (ISO 639-3: gvr) — archive records",
+    "year": "consulted 2026",
+    "url": "https://www.language-archives.org/language/gvr",
+    "kind": "Linguistic catalogue"
+  },
+  {
+    "id": "ela-ny",
+    "author": "Endangered Language Alliance",
+    "title": "Gurung: documenting a Himalayan language in New York",
+    "year": "consulted 2026",
+    "url": "https://www.elalliance.org/languages/gurung",
+    "kind": "Language archive"
+  },
+  {
+    "id": "stirr-dohori",
+    "author": "Anna Stirr",
+    "title": "Singing Dialogic Space into Being: Communist Language and Democratic Hopes at a Radio Nepal Dohori Competition",
+    "year": "2011 · Studies in Nepali History and Society 15(2), pp. 297–332",
+    "url": "https://martinchautari.org.np/storage/files/sinhas-vol15-no2-anna-stirr.pdf",
+    "kind": "Peer-reviewed research"
+  },
+  {
+    "id": "swarsindhu",
+    "author": "Swarsindhu (journal)",
+    "title": "Ethnic Identity in Music: A Study on the Ethnic Music of Gurung Community",
+    "year": "2023 · vol. 11(2)",
+    "url": "https://swarsindhu.pratibha-spandan.org/wp-content/uploads/v11i02a04.pdf",
+    "kind": "Peer-reviewed research"
+  },
+  {
+    "id": "moisala-2019",
+    "author": "Pirkko Moisala",
+    "title": "Heritagization of Tamu Music — from Lived Culture to Heritage to Be Safe-Guarded",
+    "year": "2019 · AlterNative 15(4)",
+    "url": "https://doi.org/10.1177/1177180119890135",
+    "kind": "Peer-reviewed research"
+  },
+  {
+    "id": "money",
+    "author": "G. W. P. Money",
+    "title": "A Gurkhali Manual",
+    "year": "1918 · Bombay, Thacker & Co.",
+    "url": "https://archive.org/details/gurkhalimanual00gwpm",
+    "kind": "Colonial language manual"
+  },
+  {
+    "id": "rising-nepal-barpak",
+    "author": "The Rising Nepal",
+    "title": "Barpak: rebuilding a stone village in concrete",
+    "year": "2023",
+    "url": "https://risingnepaldaily.com/news/23872",
+    "kind": "News report"
+  },
+  {
+    "id": "nepali-times-laprak",
+    "author": "Nepali Times",
+    "title": "Building back not better, after 2015",
+    "year": "2023",
+    "url": "https://nepalitimes.com/building-back-not-better-after-2015-kxble6c6",
+    "kind": "News report"
   }
 ]
