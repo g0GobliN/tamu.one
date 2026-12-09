@@ -171,7 +171,7 @@ The distinction between kinds of Ghatu matters here too. Festival presentations,
 
 The photograph shows Ghatu performers at a Kathmandu Lhosar gathering, not the full annual ceremony. A city hall stage and a courtyard at Baisakh Purnima are two different events that share dancers, songs and a name.
 
-The next chapter turns to a gathering that was less a performance than a way of growing up.
+Ghatu is a performance; the Rodhi that followed in the same season was less a performance than a way of growing up.
 
 Consent for a recording belongs to the performers and the hosts together, and it can be withdrawn for reasons a visitor will not hear explained. A photograph taken at a festival is not a licence to describe the rite it accompanied.
 
@@ -185,7 +185,7 @@ Naming the type of performance is the difference between a record and a rumour, 
 
 तस्बिरले काठमाडौँको ल्होसार भेलामा घाटु कलाकार देखाउँछ, पूरा वार्षिक विधि होइन। सहरको हलको मञ्च र बैशाख पूर्णिमाको आँगन एउटै कलाकार, गीत र नाम बाँड्ने दुई फरक घटना हुन्।
 
-अर्को अध्याय त्यो भेलातिर जान्छ जो प्रस्तुतिभन्दा कम, र हुर्कने तरिकाभन्दा बढी थियो।
+घाटु प्रस्तुति हो; सोही ऋतुको रोदी प्रस्तुतिभन्दा कम, हुर्कने तरिकाभन्दा बढी थियो।
 
 प्रस्तुतिको किसिम खुलाउनु रेकर्ड र हल्लाको फरक हो, र अनलाइन घुम्ने क्लिपमा प्रायः छुट्ने विवरण पनि त्यही हो।
 

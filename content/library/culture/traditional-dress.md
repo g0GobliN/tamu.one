@@ -164,7 +164,7 @@ In the diaspora, traditional dress has become both rarer and more deliberate. Fe
 
 Second-generation children may wear a simplified ghalek or a waistcoat for a school cultural day, and community organisations keep sets of costumes to lend for performances, which means a child in Britain may wear a garment whose name they do not know, borrowed from a cupboard in a community hall, for an audience of teachers. Dress is no longer what people wear but what they choose to wear to show belonging, and the choosing makes it more visible and more self-conscious at the same time.
 
-That raises practical questions the community discusses openly: authenticity, cost, and the risk of turning a living tradition into a costume. A rented outfit for a school assembly is not the same thing as a grandmother's wedding set, and treating them as equivalent flattens both. The people who conduct the rites for which this dress is worn are the subject of the next chapter.
+That raises practical questions the community discusses openly: authenticity, cost, and the risk of turning a living tradition into a costume. A rented outfit for a school assembly is not the same thing as a grandmother's wedding set, and treating them as equivalent flattens both. The dress belongs to rites that have their own keepers.
 
 ## [ne] विदेशमा पोसाक
 
@@ -172,7 +172,7 @@ That raises practical questions the community discusses openly: authenticity, co
 
 दोस्रो पुस्ताका बालबालिकाले विद्यालयको सांस्कृतिक दिनमा सरल घलेक वा वास्कट लगाउन सक्छन्, र सामुदायिक संस्थाले प्रदर्शनका लागि पोसाकको सेट सापटी दिन्छन् — त्यसैले बेलायतको एउटा बालबालिकाले आफूलाई थाहा नभएको नामको पोसाक, सामुदायिक हलको दराजबाट सापटी लिएर, शिक्षकको भेलासामु लगाउन सक्छ। पोसाक अब मानिसले लगाउने कुरा होइन, अपनत्व देखाउन छान्ने कुरा बन्यो, र छनोटले यसलाई बढी देखिने र बढी आत्म-सचेत एकैचोटि बनाउँछ।
 
-यसले समुदायले खुलेर गर्ने व्यावहारिक प्रश्न उठाउँछ: प्रामाणिकता, खर्च, र जीवित परम्परालाई पोसाकमा बदल्ने जोखिम। विद्यालयको कार्यक्रमका लागि भाडामा लिएको पोसाक र हजुरआमाको विवाहको सेट एउटै कुरा होइनन्, र दुवैलाई बराबर मान्दा दुवै समथर बन्छन्। यो पोसाक जुन विधिका लागि लगाइन्छ, ती विधि गर्ने मानिस अर्को अध्यायको विषय हुन्।
+यसले समुदायले खुलेर गर्ने व्यावहारिक प्रश्न उठाउँछ: प्रामाणिकता, खर्च, र जीवित परम्परालाई पोसाकमा बदल्ने जोखिम। विद्यालयको कार्यक्रमका लागि भाडामा लिएको पोसाक र हजुरआमाको विवाहको सेट एउटै कुरा होइनन्, र दुवैलाई बराबर मान्दा दुवै समथर बन्छन्। विधि ती गर्ने मानिसकै हो।
 
 बीमा गर्ने बानी नयाँ हो, तर चिन्ता पुरानो: प्रवासमा गहना हराउने, चोरी हुने वा बच्चाले खेल्दै बिगार्ने डर त्यही हो जो गाउँमा आगलागीको थियो। धेरै परिवारले सेटलाई पुस्तौँको सम्पत्ति भनेर सम्झाउँछन्, र त्यसैले त्यो सजावटभन्दा बढी जिम्मेवारी बन्छ।
 

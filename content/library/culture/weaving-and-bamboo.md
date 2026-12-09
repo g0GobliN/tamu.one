@@ -54,7 +54,7 @@ Sheep wool was used for sturdy capes and rugs in the guide’s account, alongsid
 
 ## [en] Recording a craft accurately
 
-A meaningful craft record identifies the maker, material, tools, village, date and purpose of the object. It can also document how a technique was learned and whether it is still practised. The films referenced in The World of the Gurungs provide dated examples rather than generic demonstrations. This article describes those examples without offering an improvised nettle-processing tutorial or treating every woven item as a uniquely Gurung invention.
+A meaningful craft record identifies the maker, material, tools, village, date and purpose of the object. It can also document how a technique was learned and whether it is still practised. The films referenced in The World of the Gurungs provide dated examples rather than generic demonstrations. Those examples are described without offering an improvised nettle-processing tutorial or treating every woven item as a uniquely Gurung invention.
 
 ## [ne] शिल्प ठीकसँग अभिलेख गर्ने
 

@@ -146,7 +146,7 @@ Lodges, tea houses and homestays replaced some farm work. The Annapurna Conserva
 
 Ghandruk now presents its culture to visitors through museums, cultural programmes, dress and dance, and it benefits from the income and attention. The risk is that the version of Gurung life most visible to outsiders is the performed one, while the ordinary work of farming, herding and ritual continues behind it, less photographed and less understood.
 
-That risk is not unique to Ghandruk, and it is not a reason to disapprove of the lodge owners who made the village prosperous. It is a reason to read the photographs carefully. The village is not a museum, even when it is displayed as one — and the next chapter visits a valley where the display is older, the mixture stranger, and the wealth came down from Tibet.
+That risk is not unique to Ghandruk, and it is not a reason to disapprove of the lodge owners who made the village prosperous. It is a reason to read the photographs carefully. The village is not a museum, even when it is displayed as one. Manang, further north, shows a display that is older, a mixture that is stranger, and a wealth that came down from Tibet.
 
 What the lodges did not change is the obligation. A death still requires the relatives, the specialist and the food; a marriage still requires the clans to agree. The village has added an economy without subtracting a system, and the tension between the two is what the two studies together describe.
 
@@ -162,7 +162,7 @@ A visitor sees the lodges first and the obligations second. The other order is t
 
 घान्द्रुकले अब संग्रहालय, सांस्कृतिक कार्यक्रम, पोसाक र नाचमार्फत आफ्नो संस्कृति आगन्तुकसामु प्रस्तुत गर्छ, र आय तथा ध्यान दुवैबाट लाभ लिन्छ। जोखिम यो हो: बाहिरीले देख्ने गुरुङ जीवनको संस्करण प्रस्तुत गरिएको संस्करण हो, जबकि खेती, पशुपालन र कर्मको साधारण काम त्यसपछाडि चलिरहन्छ, कम तस्बिर खिचिएको र कम बुझिएको।
 
-त्यो जोखिम घान्द्रुकको मात्र होइन, र गाउँलाई समृद्ध बनाउने लज-मालिकलाई अस्वीकार गर्ने कारण पनि होइन। यो तस्बिर होसियारीसाथ पढ्ने कारण हो। गाउँ संग्रहालय होइन, त्यसरी देखाइए पनि — र अर्को अध्याय त्यस्तो उपत्यकामा जान्छ जहाँ प्रदर्शन पुरानो छ, मिश्रण अनौठो, र सम्पत्ति तिब्बतबाट तल आयो।
+त्यो जोखिम घान्द्रुकको मात्र होइन, र गाउँलाई समृद्ध बनाउने लज-मालिकलाई अस्वीकार गर्ने कारण पनि होइन। यो तस्बिर होसियारीसाथ पढ्ने कारण हो। गाउँ संग्रहालय होइन, त्यसरी देखाइए पनि। उत्तरको मनाङमा प्रदर्शन पुरानो छ, मिश्रण अनौठो छ, र सम्पत्ति तिब्बतबाट तल आयो।
 
 लजले नबदलेको कुरा दायित्व हो। मृत्युलाई अझै नातेदार, विशेषज्ञ र खाना चाहिन्छ; विवाहलाई अझै क्लेको सहमति चाहिन्छ। गाउँले व्यवस्था घटाइकन अर्थतन्त्र थपेको छ, र दुईबीचको तनाव नै दुई अध्ययनले सँगै वर्णन गरेको कुरा हो।
 

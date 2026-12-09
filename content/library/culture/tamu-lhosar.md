@@ -174,7 +174,7 @@ The timing is not a coincidence. Recognition as an indigenous nationality and re
 
 What had been a household and village observance, fixed by the lunar calendar and led by elders and lamas, became also a stage event with speeches, cultural programmes, awards and political guests. In Kathmandu and Pokhara, committees rent grounds and invite officials; abroad, associations book halls and coordinate with schools and employers.
 
-The ritual core — blessings, offerings, prayer flags, the family meal — has not disappeared, but it now competes for time with the microphone, and organisers debate how to keep the two in balance. The dress worn on that stage carries its own history, and it is where the next chapter begins.
+The ritual core — blessings, offerings, prayer flags, the family meal — has not disappeared, but it now competes for time with the microphone, and organisers debate how to keep the two in balance. The dress worn on that stage carries its own history.
 
 The public holiday changed the politics of the date as well as its visibility. A day recognised by the state can be claimed in a school calendar, a workplace and a municipal programme, and claiming it is a way of arguing that the community is part of the country rather than a curiosity within it. The stage and the shrine are doing related work.
 
@@ -188,7 +188,7 @@ What the holiday could not settle is the language. A public festival can put Tam
 
 चन्द्र पात्रोले तोकिएको र वृद्ध तथा लामाले अघि बोकेको घरायसी र गाउँको विधि अब भाषण, सांस्कृतिक कार्यक्रम, पुरस्कार र राजनीतिक अतिथि भएको मञ्च-कार्यक्रम पनि बन्यो। काठमाडौँ र पोखरामा समितिले चौर भाडामा लिन्छन् र अधिकारी निम्त्याउँछन्; विदेशमा संस्थाले हल बुक गर्छन् र विद्यालय तथा रोजगारदातासँग समन्वय गर्छन्।
 
-विधिको मुटु — आशीर्वाद, चढावा, लुङ्दर, पारिवारिक भोज — हराएको छैन, तर अब माइक्रोफोनसँग समयको प्रतिस्पर्धा गर्छ, र आयोजक दुवैलाई सन्तुलनमा राख्ने तरिकाबारे बहस गर्छन्। त्यो मञ्चमा लगाइने पोसाकले आफ्नै इतिहास बोक्छ, र अर्को अध्याय त्यहीँबाट सुरु हुन्छ।
+विधिको मुटु — आशीर्वाद, चढावा, लुङ्दर, पारिवारिक भोज — हराएको छैन, तर अब माइक्रोफोनसँग समयको प्रतिस्पर्धा गर्छ, र आयोजक दुवैलाई सन्तुलनमा राख्ने तरिकाबारे बहस गर्छन्। त्यो मञ्चमा लगाइने पोसाकले आफ्नै इतिहास बोक्छ।
 
 सार्वजनिक बिदाले मितिको राजनीति र त्यसको देखिनेपन दुवै बदल्यो। राज्यले मान्यता दिएको दिनलाई विद्यालयको पात्रो, कार्यालय र नगरपालिकाको कार्यक्रममा दाबी गर्न सकिन्छ, र त्यो दाबी गर्नु समुदाय देशको भाग हो, उत्सुकता होइन भन्ने तर्क गर्ने तरिका हो। मञ्च र देवस्थान सम्बन्धित काम गरिरहेका छन्।
 

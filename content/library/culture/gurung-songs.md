@@ -86,7 +86,7 @@ Four of these forms are recorded in the [listening room](/listening): a Charitra
 
 ## [en] Words that look alike: dhok, dhoka, doko
 
-No Gurung song, drum or rite named "dhok" or "dhok bhet" appears in the ethnographic or archival record. The Nepali words that sound close mean something else: *dhok* is a bow or act of worship, the word a letter used to open respectfully in a 1918 Gurkhali manual; *dhoka* is a door; *doko* is a conical carrying basket; and *bhet* is a meeting. The meeting sung as questions and answers is dohori. A local term, written down with the village it comes from, belongs in this chapter beside the rest.
+No Gurung song, drum or rite named "dhok" or "dhok bhet" appears in the ethnographic or archival record. The Nepali words that sound close mean something else: *dhok* is a bow or act of worship, the word a letter used to open respectfully in a 1918 Gurkhali manual; *dhoka* is a door; *doko* is a conical carrying basket; and *bhet* is a meeting. The meeting sung as questions and answers is dohori. A local term, written down with the village it comes from, belongs beside the rest.
 
 ## [ne] मिल्दाजुल्दा शब्द: धोक, ढोका, डोको
 
