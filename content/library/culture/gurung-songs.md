@@ -56,11 +56,13 @@ Dohori is a duet between two teams, usually men against women, in which one side
 
 Ghatu is the most demanding form: a narrative sung and danced by pre-pubescent girls who enter trance, with a male chorus and three or four madal players, performed once a year at the full moon of Baisakh before the rice is planted. The full performance lasts three days and nights and no episode may be left out; the museum record repeats the village belief that a mistake can make the dancers ill.
 
-Sorathi, performed around Dasain, is a dance-drama of King Jayasingh and Queen Hemaiti, sung by a narrator with drummers, four male dancers, two of them in women's clothes, and a masked *jogi*.
+Sorathi, performed around Dasain, is a dance-drama of King Jayasingh and Queen Hemaiti, sung by a narrator with drummers, four male dancers, two of them in women's clothes, and a masked *jogi*. Gurungs perform it, and Magar performers keep it with particular strength; both communities tell the same story in their own way. The recording below is not a village performance. It is a studio realisation made in Kathmandu in 2025 for the open-access edition of Subi Shah's book on the madal, in which the notated songs are sung and played so that learners can practise them. It sets out the two tals that give Sorathi its shape, the slow lami tal and the fast chhoti tal; Raju Maharjan plays madal, and Sangam Gurung, Mohan Rana, Anna Stirr and Rita Thapa Magar sing.
 
 [[media:madal-sorathi-lami-chhoti-tal]]
 
-The Krishna Charitra was devised in the 1920s by Subba Narjang Gurung of Ghanpokhara, Lamjung, who took the Krishna story and the melodies of Sorathi and changed the dance.
+Charitra is the third of the sung dance-dramas, and the one that crosses community lines most openly. In central Nepal, pangdure names a set of dance forms that multiethnic troupes perform — Sorathi and Charitra among them — with a lead dancer, dancers who carry madals at their waists, and maruni who dance the female roles, all drawn from different castes and communities. Its episodes come from the epics and are sung in Nepali: Rama's exile, the life of Krishna, and others. Gurung performers made a version of their own. The Krishna Charitra was devised in the 1920s by Subba Narjang Gurung of Ghanpokhara, Lamjung, who took the Krishna story and the melodies of Sorathi and changed the dance.
+
+The clip below is a different episode, and it is not a Gurung performance. Sane Nepali of Jyamrung, in Dhading, sings the episode of Rama's exile, “Rama banabasa”, in Nepali, with English subtitles burned into the picture. The catalogue does not claim him for any one community. It is here as the shared, Nepali-language form of Charitra — the genre to which the Krishna Charitra also belongs — and it is a field video of one singer rather than a staged dance by a troupe.
 
 [[media:charitra-rama-banabasa]]
 
@@ -68,11 +70,13 @@ The Krishna Charitra was devised in the 1920s by Subba Narjang Gurung of Ghanpok
 
 घाटु सबैभन्दा कठिन विधा हो: किशोरावस्था नपुगेका केटीहरूले गाएर नाच्ने कथात्मक प्रस्तुति, जसमा तिनीहरू समाधिस्थ हुन्छन्, पुरुषको समूह र तीन-चार मादलवादक साथमा हुन्छन्, र धान रोप्नुअघि वैशाख पूर्णिमामा वर्षको एक पटक मात्र गरिन्छ। पूरा प्रस्तुति तीन दिन र तीन रात चल्छ र कुनै प्रसङ्ग छाड्न हुँदैन; गल्ती भयो भने नाच्ने केटी बिरामी पर्न सक्छिन् भन्ने गाउँको विश्वास सङ्ग्रहालयको अभिलेखले दोहोर्‍याउँछ।
 
-दसैँतिर गरिने सोरठी राजा जयसिंह र रानी हेमैतीको नृत्य-नाटक हो, जहाँ कथावाचक गाउँछन्, मादलवादक, चार पुरुष नर्तक — दुई जना महिलाको पोसाकमा — र मुखुण्डो लगाएको *जोगी* हुन्छन्।
+दसैँतिर गरिने सोरठी राजा जयसिंह र रानी हेमैतीको नृत्य-नाटक हो, जहाँ कथावाचक गाउँछन्, मादलवादक, चार पुरुष नर्तक — दुई जना महिलाको पोसाकमा — र मुखुण्डो लगाएको *जोगी* हुन्छन्। गुरुङले यो नाच्छन्, र मगर कलाकारले यसलाई विशेष बलियोसँग जोगाएका छन्; दुवै समुदायले आ-आफ्नै ढङ्गले यही कथा भन्छन्। तलको रेकर्डिङ गाउँको प्रस्तुति होइन। यो सन् २०२५ मा काठमाडौँमा सुबी शाहको मादलसम्बन्धी पुस्तकको खुला-पहुँच संस्करणका लागि गरिएको स्टुडियो रेकर्डिङ हो, जहाँ लेखिएका गीत सिक्नेले अभ्यास गर्न मिल्ने गरी गाइएका छन्। यसले सोरठीलाई आकार दिने दुई ताल देखाउँछ, ढिलो लामी ताल र छिटो छोटी ताल; मादलमा राजु महर्जन छन्, र सङ्गम गुरुङ, मोहन राना, अन्ना स्टिर र रीता थापा मगर गाउँछन्।
 
 [[media:madal-sorathi-lami-chhoti-tal]]
 
-कृष्ण चरित्र सन् १९२० को दशकमा लमजुङको घनपोखराका सुब्बा नरजङ गुरुङले बनाए, जसले कृष्णको कथा र सोरठीको धुन लिएर नाचको शैली बदले।
+चरित्र तेस्रो गाइने नृत्य-नाटक हो, र समुदायको सीमा सबैभन्दा खुलेर नाघ्ने पनि। मध्य नेपालमा “पाङ्दुरे” भन्नाले बहुजातीय टोलीले देखाउने नाचहरूको समूह बुझिन्छ — सोरठी र चरित्र तिनमा पर्छन् — जहाँ अगुवा नर्तक, कम्मरमा मादल बाँधेर नाच्ने, र महिला भूमिका नाच्ने मारुनी फरक जात र समुदायबाट आउँछन्। यसका प्रसंग महाकाव्यबाट लिइन्छन् र नेपालीमा गाइन्छन्: रामको बनबास, कृष्णको जीवन, र अरू पनि। गुरुङ कलाकारले आफ्नै संस्करण बनाए। कृष्ण चरित्र सन् १९२० को दशकमा लमजुङको घनपोखराका सुब्बा नरजङ गुरुङले बनाए, जसले कृष्णको कथा र सोरठीको धुन लिएर नाचको शैली बदले।
+
+तलको क्लिप अर्कै प्रसंग हो, र यो गुरुङ प्रस्तुति होइन। धादिङको ज्याम्रुङका साने नेपालीले रामको बनबासको प्रसंग “राम बनबास” नेपालीमा गाउनुहुन्छ, र अंग्रेजी उपशीर्षक तस्बिरमै लेखिएका छन्। अभिलेखले उनलाई कुनै एउटा समुदायको दाबी गर्दैन। यो चरित्रको साझा, नेपाली-भाषी रूपको उदाहरणका रूपमा यहाँ छ — त्यही विधा जसमा कृष्ण चरित्र पनि पर्छ — र यो टोलीको मञ्च-प्रस्तुति होइन, एउटा गायकको फिल्ड भिडियो हो।
 
 [[media:charitra-rama-banabasa]]
 
