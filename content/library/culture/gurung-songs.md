@@ -78,16 +78,16 @@ Older songs were in Tamu Kyi, and the Rodhi songs kept a poetic vocabulary that 
 
 ## [en] Where to hear them
 
-Four of the forms described here are recorded in this site's [listening room](/listening): a Charitra song in Tamu and Nepali, a jhyāure, the slow and fast soraṭhī tāls, and a khaijadī lesson on the chuḍkā tāls of pāṅgdure dance. Each plays with its performer, place and date printed under it, so a reader can put the description beside the sound.
+Four of these forms are recorded in the [listening room](/listening): a Charitra song in Tamu and Nepali, a jhyāure, the slow and fast soraṭhī tāls, and a khaijadī lesson on the chuḍkā tāls of pāṅgdure dance. Each recording names its performer, place and date.
 
 ## [ne] कहाँ सुन्ने
 
-यहाँ वर्णन गरिएका चार विधा यो साइटको [सुन्ने कोठा](/listening)मा रेकर्ड छन्: तमु र नेपालीमा एउटा चरित्र गीत, एउटा झ्याउरे, सोरठीका ढिलो र छिटो ताल, र पाङ्दुरे नाचको चुड्का तालमा खैंजडीको पाठ। हरेकसँगै गायक, ठाउँ र मिति लेखिएको छ, त्यसैले पाठकले वर्णनलाई ध्वनिसँगै राखेर हेर्न सक्छन्।
+यी चार विधा [सुन्ने कोठा](/listening)मा रेकर्ड छन्: तमु र नेपालीमा एउटा चरित्र गीत, एउटा झ्याउरे, सोरठीका ढिलो र छिटो ताल, र पाङ्दुरे नाचको चुड्का तालमा खैंजडीको पाठ। हरेक रेकर्डसँग गायक, ठाउँ र मिति लेखिएको छ।
 
 ## [en] Words that look alike: dhok, dhoka, doko
 
-Readers sometimes ask about a Gurung "dhok" or "dhok bhet". The archive has not found a Gurung song, drum or rite by that name in the ethnographic or archival record, and it will not invent one. The Nepali words that sound close mean something else: *dhok* is a bow or act of worship, the word a letter used to open respectfully in a 1918 Gurkhali manual; *dhoka* is a door; *doko* is a conical carrying basket; and *bhet* is a meeting. The question behind the query is a real one, though: a meeting between two people, sung as questions and answers, is exactly what dohori is. If a local term has been missed, a reader who knows it can send it with the village it comes from, and this chapter can carry it with the same care as the rest.
+No Gurung song, drum or rite named "dhok" or "dhok bhet" appears in the ethnographic or archival record. The Nepali words that sound close mean something else: *dhok* is a bow or act of worship, the word a letter used to open respectfully in a 1918 Gurkhali manual; *dhoka* is a door; *doko* is a conical carrying basket; and *bhet* is a meeting. The meeting sung as questions and answers is dohori. A local term, written down with the village it comes from, belongs in this chapter beside the rest.
 
 ## [ne] मिल्दाजुल्दा शब्द: धोक, ढोका, डोको
 
-पाठकले कहिलेकाहीँ गुरुङ "धोक" वा "धोक भेट" बारे सोध्छन्। नृवंश-विवरण वा अभिलेखमा त्यो नामको गुरुङ गीत, बाजा वा विधा यो अभिलेखले भेटेको छैन, र नभएको कुरा बनाउँदैन। सुनिनमा नजिक नेपाली शब्दको अर्थ अर्कै छ: *धोक* भनेको ढोग वा पूजा हो, सन् १९१८ को गोर्खाली म्यानुअलमा चिठी आदरसाथ सुरु गर्दा प्रयोग हुने शब्द; *ढोका* ढोका हो; *डोको* शङ्कु आकारको बोक्ने डालो हो; र *भेट* भनेको भेटघाट हो। तर प्रश्नभित्रको कुरा साँचो हो: दुई पक्षबीच प्रश्नोत्तर गाएर गरिने भेट नै दोहोरी हो। कुनै स्थानीय शब्द छुटेको छ भने जान्ने पाठकले गाउँको नामसहित पठाउन सक्नुहुन्छ, र यो अध्यायले त्यसलाई बाँकी अध्यायजस्तै सावधानीसाथ राख्नेछ।
+नृवंश-विवरण वा अभिलेखमा "धोक" वा "धोक भेट" नामको गुरुङ गीत, बाजा वा विधा भेटिँदैन। सुनिनमा नजिक नेपाली शब्दको अर्थ अर्कै छ: *धोक* भनेको ढोग वा पूजा हो, सन् १९१८ को गोर्खाली म्यानुअलमा चिठी आदरसाथ सुरु गर्दा प्रयोग हुने शब्द; *ढोका* ढोका हो; *डोको* शङ्कु आकारको बोक्ने डालो हो; र *भेट* भनेको भेटघाट हो। प्रश्नोत्तर गाएर गरिने भेट नै दोहोरी हो। गाउँको नामसहित लेखिएको स्थानीय शब्द यसै अध्यायमा बाँकीका साथै राखिन्छ।

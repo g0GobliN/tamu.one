@@ -28,7 +28,7 @@ At a Lhosar the dressing begins long before anyone reaches the ground. In a back
 
 Unmistakable, and yet not a uniform. There is no single set of clothes that every Tamu wears, and the sources make that plain in a way worth noticing. The older guide records substantial change in fabrics and in everyday clothing over the period it covers, describing what people wore in the villages its author knew. The Los Angeles Gurung (Tamu) Society presents a community description of ceremonial dress, written by and for people who wear it now, on occasions they choose. The two have different purposes and different periods, and neither is wrong.
 
-That gap is the honest starting point for this chapter. A description written decades ago fixes a moment; a community account fixes a use. Read together, they show a tradition that has been continuously adjusted — cloth bought instead of woven, a style simplified for a hall in California, a grandmother's ornaments brought out of a box for a wedding. Local names differ, colours differ, the cloth available differs, and so does what a particular family prefers. A present-day outfit should therefore not be treated as an exact replica of one historical description, nor that description as a rule the present has broken.
+The gap between the two kinds of account is itself evidence. A description written decades ago fixes a moment; a community account fixes a use. Read together, they show a tradition that has been continuously adjusted — cloth bought instead of woven, a style simplified for a hall in California, a grandmother's ornaments brought out of a box for a wedding. Local names differ, colours differ, the cloth available differs, and so does what a particular family prefers. A present-day outfit should therefore not be treated as an exact replica of one historical description, nor that description as a rule the present has broken.
 
 What follows is a description by function and occasion rather than a fixed glossary: what a woman puts on, in what order, and why the order matters.
 
@@ -50,7 +50,7 @@ What the two accounts share is a set of functions — covering, carrying, signal
 
 पोसाकको तयारी सामूहिक काम पनि हो: आमाले छोरीको कम्मरको बेर्ना मिलाइदिन्छिन्, दिदीले सानी बहिनीको शिरको कपडा ठीक पार्छिन्, र छिमेकीले एउटा पिन माग्न आउँछ। त्यसैले एक जनाको पोसाक पूरा भएको क्षण परिवारको पनि हुन्छ।
 
-त्यसैले यो अध्याय कुनै एउटा तस्बिरलाई मानक मानेर अघि बढ्दैन। यसले देखाउने कुरा यो हो: एउटै नामले धेरै वर्षका धेरै अभ्यास बोकेको छ, र त्यो बोक्ने काम कपडाले गर्छ, किताबले होइन।
+कुनै एउटा तस्बिर मानक होइन। यसले देखाउने कुरा यो हो: एउटै नामले धेरै वर्षका धेरै अभ्यास बोकेको छ, र त्यो बोक्ने काम कपडाले गर्छ, किताबले होइन।
 
 ## [en] Women’s garments and jewellery
 
@@ -58,7 +58,7 @@ A full outfit is built in layers, and the layers go on in sequence: a skirt, a h
 
 The guide distinguishes a wider pleated traditional skirt from cloth bought and used as a lungi, a distinction that records an economy as much as a style: the pleated skirt is the older form, the purchased cloth the cheaper and later one, and both appear in the same villages in the same decade. The same source mentions gold ornaments and turquoise or other semi-precious necklaces, and connects them with trade and town markets rather than with anything made in the village — the stones arrived along the routes that carried salt, grain and, later, soldiers' pay.
 
-Garment names need care. Terms such as ghalek, or ghalek-type words, should not be assumed to mean the blouse in every account, because in some descriptions they refer to a shoulder wrapping instead. A reader who takes one glossary as universal will misread half the photographs. Where terminology needs local verification, this chapter identifies clothing by its function — the skirt that is pleated, the cloth that crosses the chest, the wrap that holds the waist — rather than pretending to a fixed vocabulary that the sources do not support.
+Garment names need care. Terms such as ghalek, or ghalek-type words, do not mean the blouse in every account, because in some descriptions they refer to a shoulder wrapping instead. One glossary taken as universal misreads half the photographs. Clothing is therefore identified here by its function — the skirt that is pleated, the cloth that crosses the chest, the wrap that holds the waist — because the sources do not support one fixed vocabulary.
 
 ## [ne] महिलाका पोसाक र गहना
 
@@ -66,7 +66,7 @@ Garment names need care. Terms such as ghalek, or ghalek-type words, should not 
 
 मार्गदर्शिकाले फराकिलो प्लेटेड परम्परागत स्कर्टलाई किनेर लुङ्गीका रूपमा प्रयोग गरिने कपडाबाट छुट्याउँछ, र त्यो भेदले शैलीजत्तिकै अर्थतन्त्र पनि अभिलेख गर्छ: प्लेटेड स्कर्ट पुरानो रूप हो, किनेको कपडा सस्तो र पछिको, र दुवै एउटै दशकमा एउटै गाउँमा देखिन्छन्। उही स्रोतले सुनका गहना र टर्कीज तथा अरू अर्ध-बहुमूल्य हारको उल्लेख गर्छ, र तिनलाई गाउँमा बनेको कुनै वस्तुसँग होइन, व्यापार र सहरका बजारसँग जोड्छ — ढुङ्गा ती बाटोहरूबाट आए जसले नुन, अन्न र, पछि, सिपाहीको तलब बोके।
 
-पोसाकका नाममा होसियारी चाहिन्छ। घलेक वा घलेक-जातिका शब्दलाई हरेक विवरणमा ब्लाउज भनेर नबुझ्नुहोस्, किनकि कतिपय वर्णनमा तिनले काँधमा बेर्ने कपडालाई जनाउँछन्। एउटै शब्दकोशलाई सर्वव्यापी मान्ने पाठकले आधा तस्बिर गलत पढ्छ। जहाँ शब्दावलीमा स्थानीय पुष्टि चाहिन्छ, यो अध्यायले पोसाकलाई त्यसको कामअनुसार चिनाउँछ — प्लेटेड स्कर्ट, छाती पार गर्ने कपडा, कम्मर समात्ने बेर्ना — स्रोतले नदिने स्थिर शब्दावलीको दाबी नगरी।
+पोसाकका नाममा होसियारी चाहिन्छ। घलेक वा घलेक-जातिका शब्दले हरेक विवरणमा ब्लाउज जनाउँदैनन्, किनकि कतिपय वर्णनमा तिनले काँधमा बेर्ने कपडालाई जनाउँछन्। एउटै शब्दकोशलाई सर्वव्यापी मान्दा आधा तस्बिर गलत पढिन्छ। त्यसैले पोसाक त्यसको कामअनुसार चिनाइन्छ — प्लेटेड स्कर्ट, छाती पार गर्ने कपडा, कम्मर समात्ने बेर्ना — किनकि स्रोतले एउटै स्थिर शब्दावली दिँदैन।
 
 भेल्भेट किनेको कपडा हो, र त्यो पनि एउटा तथ्य हो: आजको पोसाकको रङ र चमक बजारले दिन्छ, आकार भने घरले। कसले इस्त्री गर्छ, कसले पिन लगाउँछ, कसले अन्तिम पटक शिरको कपडा ठीक पार्छ — यी सबै प्रश्नको जवाफ घरभित्रै हुन्छ, र त्यही जवाफले तस्बिरमा देखिने सफासुग्घरको व्याख्या गर्छ।
 
@@ -88,7 +88,7 @@ Its practical role therefore matters to how the object is read. A familiar festi
 
 त्यसैले यसको व्यावहारिक भूमिका वस्तु पढ्ने तरिकासँग जोडिन्छ। परिचित चाडको रूप सजावट मात्र होइन, बोक्ने आवश्यकताबाट बन्यो, र त्यही होसियारी सजावटका सामानमा पनि लागू हुन्छ। पोसाकमा देखिने खुकुरी वा टोपी सैनिक सेवाको प्रमाण होइन, न हरेक गुरुङ पुरुषले लगाउनैपर्ने वस्तु हो; दुवै परिवारले राख्न वा नराख्न सक्ने तत्त्व हुन्, र तस्बिरले नियम होइन, छनोट देखाउँछ।
 
-कुनै पनि वस्तुको सुरक्षित पढाइ भनेको यो सोध्नु हो: सजावट बन्नुअघि यसले के काम गर्थ्यो। त्यो प्रश्न सोध्ने पाठकले भाङ्ग्रालाई पोसाकको सजावट होइन, बोक्ने औजारका रूपमा देख्न थाल्छ — र त्यसपछि चाडमा त्यो फेरि किन लगाइन्छ भन्ने पनि बुझ्छ।
+कुनै वस्तुको सुरक्षित पढाइ यो प्रश्नबाट सुरु हुन्छ: सजावट बन्नुअघि यसले के काम गर्थ्यो। त्यो प्रश्न सोध्दा भाङ्ग्रा पोसाकको सजावट होइन, बोक्ने औजार देखिन्छ — र चाडमा त्यो फेरि किन लगाइन्छ भन्ने पनि बुझिन्छ।
 
 बोक्ने कपडाको तरिका पनि सिकाइन्छ: कहाँ गाँठो पार्ने, कति कसेर बाँध्ने, भारी बिसाउँदा कसरी एकै तानले फुकाल्ने। चाडको जुलुसमा किशोरले भाङ्ग्रा लगाउँदा उनी त्यही सीप देखाइरहेका हुन्छन् जो उनका बुबाले बोझ बोक्दा सिकेका थिए, भले त्यहाँ बोक्ने केही नहोस्।
 
@@ -100,7 +100,7 @@ Look closely at an old garment and the material tells a second history, one that
 
 Some household textiles were woven at home; others were bought. Cotton cloth, imported wool and ready-made garments came from bazaars and later from shops, and a single outfit may combine both in a way that no photograph can sort out: a home-woven skirt with a blouse of imported velvet, nettle fibre next to chemical dye, a machine-stitched seam inside a hand-pleated panel. As materials changed, familiar forms stayed meaningful, which is how clothing survives an economy — the shape absorbs the new cloth and keeps its name.
 
-This is also where a reader should slow down. Without examining the fibre or knowing who made the garment, a photograph cannot establish whether an item is handwoven nettle, wool, cotton or a modern substitute. Catalogues that caption such images as "traditional dress" are describing a look rather than a material, and the material is where the labour, the trade and the date actually live.
+Without examining the fibre or knowing who made the garment, a photograph cannot establish whether an item is handwoven nettle, wool, cotton or a modern substitute. Catalogues that caption such images as "traditional dress" are describing a look rather than a material, and the material is where the labour, the trade and the date actually live.
 
 ## [ne] सामग्रीले अर्को इतिहास बताउँछ
 
@@ -108,9 +108,9 @@ This is also where a reader should slow down. Without examining the fibre or kno
 
 केही घरेलु कपडा घरमै बुनिन्थ्यो; अरू किनिन्थ्यो। कपास, आयातित ऊन र तयार पोसाक बजार र पछि पसलबाट आए, र एउटै पोसाकले दुवै मिसाउन सक्छ, जुन कुनै तस्बिरले छुट्याउन सक्दैन: घरमै बुनेको स्कर्टसँग आयातित भेल्भेटको ब्लाउज, सिस्नोको रेसासँग रासायनिक रङ, हातले प्लेट पारेको पट्टीभित्र मेसिनको सिलाइ। कपडा बदलिँदै जाँदा परिचित रूपहरू अर्थपूर्ण रहे, र यसरी नै पोसाकले अर्थतन्त्रलाई जोगाउँछ — आकारले नयाँ कपडा ग्रहण गर्छ र आफ्नो नाम राख्छ।
 
-यहीँ पाठकले ढिलो गर्नुपर्छ। रेसा नहेरी वा बुन्नेलाई नचिनी तस्बिरले वस्तु हातले बुनेको सिस्नो, ऊन, कपास वा आधुनिक विकल्प हो भनी स्थापित गर्न सक्दैन। यस्ता तस्बिरलाई "परम्परागत पोसाक" भनेर लेखिने सूचीले रूपको वर्णन गर्छ, सामग्रीको होइन — र श्रम, व्यापार र मिति सामग्रीमै बस्छन्।
+रेसा नहेरी वा बुन्नेलाई नचिनी तस्बिरले वस्तु हातले बुनेको सिस्नो, ऊन, कपास वा आधुनिक विकल्प हो भनी स्थापित गर्न सक्दैन। यस्ता तस्बिरलाई "परम्परागत पोसाक" भनेर लेखिने सूचीले रूपको वर्णन गर्छ, सामग्रीको होइन — र श्रम, व्यापार र मिति सामग्रीमै बस्छन्।
 
-सिस्नो प्रशोधनको आफ्नै मौसम छ, र त्यसले पोसाकको कामको लय तोक्छ: बोट काटिने बेला, गलाउने पोखरी, कात्ने साँझ, बुन्ने महिना। यी चरण थाहा नभएको पाठकले कपडालाई सजावट देख्छ; थाहा भएकोले श्रमको क्यालेन्डर देख्छ।
+सिस्नो प्रशोधनको आफ्नै मौसम छ, र त्यसले पोसाकको कामको लय तोक्छ: बोट काटिने बेला, गलाउने पोखरी, कात्ने साँझ, बुन्ने महिना। यी चरण थाहा नभए कपडा सजावट देखिन्छ; थाहा भए श्रमको क्यालेन्डर देखिन्छ।
 
 आज बजारमा सिस्नोको कपडा भेट्नै गाह्रो छ, त्यसैले पुरानो पोसाक नजिकबाट हेर्न पाउने अवसर दुर्लभ बन्दै छ। संग्रहालय वा पारिवारिक बाकसमा बचेको एउटा टुक्रा कपडा त्यसैले किताबभन्दा बढी बोल्छ।
 

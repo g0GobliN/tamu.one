@@ -92,7 +92,7 @@ Singing and joking created relationships across settlements as well as within a 
 
 [[media:madal-jhyaure-sali-bhena-jau]]
 
-Its social setting could involve age peers, hosts, visitors and work companions together, so the group was not a closed circle of friends. It was closer to an institution with a membership that changed, visitors who had to be received, and a calendar of occasions. A reader who imagines a village disco has the noise right and the structure wrong.
+Its social setting could involve age peers, hosts, visitors and work companions together, so the group was not a closed circle of friends. It was closer to an institution with a membership that changed, visitors who had to be received, and a calendar of occasions. The noise resembles a village disco; the structure does not.
 
 And the structure included work, which is where the modern division between leisure and labour breaks down.
 
@@ -158,13 +158,13 @@ Change came to Rodhi as it came to the villages. Saroj Raj Panta's 2023 study ex
 
 The older guide discusses criticism of Rodhi and the effect of young people leaving villages, and the two concerns are connected. A group whose members are in Pokhara, Kathmandu or the Gulf cannot meet in a host's house; a village with few young adults cannot sustain visits between settlements; and an institution that depended on adult hosts and overnight guests is hard to keep in a town where nobody has a courtyard.
 
-Neither source proves that Rodhi has disappeared everywhere or that one cause explains change in every place. That restraint is not hedging for its own sake. A tradition can be flourishing in one valley and finished in another, and a reader who wants to know about a particular place needs the particular study, not a national verdict.
+Neither source proves that Rodhi has disappeared everywhere or that one cause explains change in every place. A tradition can flourish in one valley and be finished in another, and a particular place needs its own study rather than a national verdict.
 
-What the sources do show is a pattern familiar from the rest of this book: an institution that was embedded in work, housing and neighbourliness struggles when all three change at once, and adapts by becoming something more deliberate and less ordinary.
+What the sources do show is a pattern met elsewhere in Gurung history: an institution embedded in work, housing and neighbourliness struggles when all three change at once, and adapts by becoming something more deliberate and less ordinary.
 
 Which raises the question of how it should be remembered.
 
-Local studies of this kind are worth more than any general survey, because they can say which year, which ward and which families, and because a reader from Ghandruk can check them against what her grandmother says.
+Local studies of this kind are worth more than any general survey, because they can say which year, which ward and which families, and because a Ghandruk family can check them against what a grandmother says.
 
 What the Ghandruk study can do that a general essay cannot is show sequence: which change came first, which households were affected, and what the institution looked like in the decade between.
 
@@ -184,7 +184,7 @@ A study of one ward in one district is also a corrective to the assumption that 
 
 घान्द्रुकको अध्ययनले सामान्य निबन्धले नसक्ने काम गर्छ: क्रम देखाउँछ — कुन परिवर्तन पहिले आयो, कुन घर प्रभावित भए, र बीचको दशकमा संस्था कस्तो देखिन्थ्यो।
 
-यस किसिमका स्थानीय अध्ययन कुनै सामान्य सर्वेक्षणभन्दा मूल्यवान् हुन्छन्, किनकि तिनले कुन वर्ष, कुन वडा र कुन परिवार भन्न सक्छन्, र घान्द्रुककी पाठकले हजुरआमाको भनाइसँग भिडाएर जाँच्न सक्छिन्।
+यस किसिमका स्थानीय अध्ययन कुनै सामान्य सर्वेक्षणभन्दा मूल्यवान् हुन्छन्, किनकि तिनले कुन वर्ष, कुन वडा र कुन परिवार भन्न सक्छन्, र घान्द्रुकको परिवारले हजुरआमाको भनाइसँग भिडाएर जाँच्न सक्छ।
 
 रूपान्तरणको क्रम बुझ्न गाह्रो हुनुको कारण यो हो कि संस्था एकैचोटि बन्द भएन; पहिले भेला कम हुँदै गयो, पछि आयोजक पाउन गाह्रो भयो, र अन्तिममा नाम मात्र बाँकी रह्यो।
 

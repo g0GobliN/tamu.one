@@ -55,7 +55,7 @@ Moisala distinguishes the complete annual performance, called sari or sati Ghatu
 
 Her account places the full narrative at Baisakh Purnima, around the spring full moon, and links the occasion to divine favour and the rice crop. Harrison and Macfarlane's notes also describe opening observances near Shree Panchami and the complete performance at Baisakh Purnima. The calendar is therefore not a single date but a season with a beginning, and the agricultural logic is not decorative: a rite that asks for divine favour and concerns the rice crop belongs to the weeks when the crop's fate is being decided.
 
-These accounts stay locally attributed rather than compressed into one fixed Gregorian date or duration, and that restraint is deliberate. A festival tied to a full moon and to agricultural work moves with both, and a book that printed one date would be wrong in most villages in most years. What a reader needs is the sequence and the reason for it, not a date that looks precise and travels badly.
+These accounts stay locally attributed rather than compressed into one fixed Gregorian date or duration. A festival tied to a full moon and to agricultural work moves with both, and any printed date is wrong in most villages in most years. The sequence and its reason travel; a date does not.
 
 The story the dancers carry through that sequence is a royal one.
 
@@ -69,7 +69,7 @@ Moisala ले पूरा वार्षिक प्रस्तुति �
 
 उनको विवरणले पूरा कथा बैशाख पूर्णिमामा राख्छ, वसन्तको पूर्ण चन्द्रवरपर, र त्यो अवसरलाई दैवी कृपा तथा धानबालीसँग जोड्छ। Harrison र Macfarlane का टिप्पणीले पनि श्रीपञ्चमीनिर सुरुको विधि र बैशाख पूर्णिमामा पूरा प्रस्तुति वर्णन गर्छन्। त्यसैले पात्रो एउटा मिति होइन, सुरुवात भएको ऋतु हो, र कृषि-तर्क सजावट होइन: दैवी कृपा माग्ने र धानसँग सम्बन्धित विधि त्यही हप्तामा पर्छ जब बालीको भाग्य तय हुँदै हुन्छ।
 
-यी विवरण स्थानीय रूपमा जोडिएका छन्, एउटै ग्रेगोरियन मिति वा अवधिमा खुम्च्याइएका होइनन्, र त्यो संयम जानाजान हो। पूर्ण चन्द्र र कृषि-कामसँग बाँधिएको चाड दुवैसँग सर्छ, र एउटै मिति छाप्ने किताब धेरै गाउँमा धेरै वर्ष गलत हुन्छ। पाठकलाई चाहिने कुरा क्रम र त्यसको कारण हो, ठ्याक्कै देखिने तर नमिल्ने मिति होइन।
+यी विवरण स्थानीय रूपमा जोडिएका छन्, एउटै ग्रेगोरियन मिति वा अवधिमा खुम्च्याइएका होइनन्। पूर्ण चन्द्र र कृषि-कामसँग बाँधिएको चाड दुवैसँग सर्छ, र एउटै मिति छाप्ने किताब धेरै गाउँमा धेरै वर्ष गलत हुन्छ। क्रम र त्यसको कारण सर्छ; मिति सर्दैन।
 
 विवाहमा देखाइने अंश फेरि फरक सामाजिक कर्म हो: त्यो अरू कसैको उत्सवभित्र पस्छ, सहरको हल वा आँगनमा, र कथालाई बोक्छ तर पूरा विधिको दायित्व बोक्दैन।
 
@@ -81,7 +81,7 @@ Moisala ले पूरा वार्षिक प्रस्तुति �
 
 The story the dancers carry is royal. In Moisala's account it concerns King Pashuram, also rendered Pasram, Queen Yamavati and their son; Harrison and Macfarlane record forms such as Parasuram and Yampawoti, while an older account gives Satyawati. The names drift between sources, and the drift is informative: it shows a narrative transmitted by performance rather than fixed by print.
 
-The narrative includes the king's death and the queen's immolation — the motif known as sati — and this is the place where a reader is most likely to draw a wrong conclusion. Telling or dancing that story is not proof that Gurung communities practised widow immolation, and it is not proof that the characters are independently verified historical rulers. A community can carry a story about a queen who chose to die without that story describing its own marriage customs, in the same way that a European ballad about a king does not describe the constitution.
+The narrative includes the king's death and the queen's immolation — the motif known as sati. Telling or dancing that story is not proof that Gurung communities practised widow immolation, nor that the characters were independently verified historical rulers. A community can carry a story about a queen who chose to die without that story describing its own marriage customs, as a European ballad about a king does not describe a constitution.
 
 Names and interpretations vary with the performance and its documentation, and the variation should be kept visible rather than resolved. What is stable is the shape of the story: a king, a queen, a son, a death, and a consequence. Around that shape the performance arranges the material of ordinary life, which is what makes it more than a legend.
 
@@ -97,7 +97,7 @@ An older account that gives the queen as Satyawati is not necessarily later or w
 
 नर्तकले बोक्ने कथा राजकीय हो। Moisala को विवरणमा त्यो राजा पशुराम, जसलाई पासराम पनि भनिन्छ, रानी यमावती र तिनका छोरासँग सम्बन्धित छ; Harrison र Macfarlane ले पारसुराम र याम्पावोतीजस्ता रूप लेख्छन्, जबकि एउटा पुरानो विवरणले सत्यवती दिन्छ। नाम सर्नु आफैँमा सूचना हो: यो कथा प्रिन्टले स्थिर गरेको होइन, प्रस्तुतिले बोकेको हो।
 
-कथामा राजाको मृत्यु र रानीको जीवितै जल्ने प्रसंग छ — सती भनेर चिनिने प्रेरणा — र यही ठाउँमा पाठकले सबैभन्दा ठूलो गलत निष्कर्ष निकाल्न सक्छ। त्यो कथा भन्नु वा नाच्नु गुरुङ समुदायले विधवा जलाउने चलन पाल्यो भन्ने प्रमाण होइन, न ती पात्र प्रमाणित ऐतिहासिक शासक हुन्। समुदायले आफ्नो विवाह-चलन वर्णन नगर्ने कथा बोक्न सक्छ, जसरी युरोपेली लोकगीतमा राजाको कथा हुँदैमा त्यो संविधानको वर्णन हुँदैन।
+कथामा राजाको मृत्यु र रानीको जीवितै जल्ने प्रसंग छ — सती भनेर चिनिने प्रेरणा। त्यो कथा भन्नु वा नाच्नु गुरुङ समुदायले विधवा जलाउने चलन पाल्यो भन्ने प्रमाण होइन, न ती पात्र प्रमाणित ऐतिहासिक शासक हुन्। समुदायले आफ्नो विवाह-चलन वर्णन नगर्ने कथा बोक्न सक्छ, जसरी युरोपेली लोकगीतमा राजाको कथा हुँदैमा त्यो संविधानको वर्णन हुँदैन।
 
 नाम र व्याख्या प्रस्तुति तथा अभिलेखअनुसार फरक पर्छ, र त्यो भिन्नता मेटाउनुभन्दा देखिने गरी राख्नु राम्रो। स्थिर कुरा कथाको आकार हो: राजा, रानी, छोरा, मृत्यु र त्यसको परिणाम। त्यही आकारवरपर प्रस्तुतिले दैनिक जीवनको सामग्री मिलाउँछ, र त्यसैले यो किंवदन्तीभन्दा बढी हुन्छ।
 
@@ -105,7 +105,7 @@ An older account that gives the queen as Satyawati is not necessarily later or w
 
 रूपहरू जोगाउनु शास्त्रीयता होइन। जसको परिवारले रानीलाई सत्यवती भन्छ, उसले यमावती भन्ने पाठको बिग्रेको संस्करण पढिरहेको छैन; उसले एउटा संस्करण बोकिरहेको छ, र मौखिक परम्परा संस्करणहरूकै बन्छ।
 
-तीन नाम भेट्दा पाठक अलमलिनु स्वाभाविक हो, तर अलमल नै सही अवस्था हो: एउटै कथाका धेरै नाम हुनु भनेको कथा धेरै ठाउँमा बाँचेको प्रमाण हो।
+तीन नाम भेट्दा अलमल हुनु स्वाभाविक हो, र अलमल नै सही अवस्था हो: एउटै कथाका धेरै नाम हुनु भनेको कथा धेरै ठाउँमा बाँचेको प्रमाण हो।
 
 ## [en] Everyday life within the narrative
 
@@ -143,7 +143,7 @@ The guru has a special role, initiating sections and explaining words that other
 
 Moisala could not identify the performance language simply as ordinary Gurung or Nepali, and other local accounts identify an older Nepali form. The difference is worth keeping, because it warns against publishing an invented standard translation based on how a performance looks. A translator who has not resolved which language is being sung cannot produce a version that is faithful to anything except his own expectation.
 
-Which is why this chapter describes the performance's structure and refuses to supply lyrics it cannot source.
+The words of the sung episodes belong to the performers, and no version of them is printed here. What follows is the structure those words sit in.
 
 The movement is learned by watching and by being corrected, not from notation, which is why a tradition of this kind lives in bodies and in the patience of a guru rather than in a book that could be consulted when the last teacher dies.
 
@@ -157,7 +157,7 @@ A drum pattern that answers the dancers is a conversation, and it means the drum
 
 Moisala ले प्रस्तुतिको भाषा साधारण गुरुङ वा नेपाली भनेर चिन्न सकिनन्, र अरू स्थानीय विवरणले पुरानो नेपाली रूप भन्छन्। यो भेद राख्नु जरुरी छ, किनकि यसले प्रस्तुतिको देखावटका आधारमा काल्पनिक मानक अनुवाद छाप्नबाट रोक्छ। कुन भाषा गाइँदै छ भन्ने नटुङ्ग्याएको अनुवादकले आफ्नै अपेक्षाबाहेक कुनै कुराप्रति इमानदार हुन सक्दैन।
 
-त्यसैले यो अध्याय प्रस्तुतिको ढाँचा वर्णन गर्छ र स्रोत नभएका गीतका शब्द दिन इन्कार गर्छ। मादलको ताल जवाफ हो, र त्यसको अर्थ मादलवालाले पनि नर्तकजत्तिकै ध्यान दिनुपर्छ भन्ने हो; स्थिर बिटले सबैलाई ध्यान दिन छाड्न दिन्थ्यो।
+गाइने प्रसंगका शब्द कलाकारसँगै रहन्छन्, र यहाँ तिनको कुनै संस्करण छापिएको छैन। अब वर्णन गरिने कुरा ती शब्द बस्ने ढाँचा हो। मादलको ताल जवाफ हो, र त्यसको अर्थ मादलवालाले पनि नर्तकजत्तिकै ध्यान दिनुपर्छ भन्ने हो; स्थिर बिटले सबैलाई ध्यान दिन छाड्न दिन्थ्यो।
 
 नर्तकलाई जवाफ दिने ताल कुराकानी हो, र त्यसको अर्थ मादलवालाले पनि नर्तकजत्तिकै ध्यान दिनुपर्छ भन्ने हो; स्थिर बिटले सबैलाई ध्यान दिन छाड्न दिन्थ्यो।
 
@@ -169,7 +169,7 @@ The sources also describe divine presence or possession in some performances, an
 
 The distinction between kinds of Ghatu matters here too. Festival presentations, selected episodes and full village observances are not interchangeable, and a description that blends them produces a tradition nobody practises. A permitted recording should name the performers, place, date and type of performance, because without those four details the recording cannot be used responsibly by anyone later.
 
-The photograph on this page shows Ghatu performers at a Kathmandu Lhosar gathering; it is not evidence of the full annual ceremony described in the research. A stage in a city hall and a courtyard at Baisakh Purnima are two different events that share dancers, songs and a name.
+The photograph shows Ghatu performers at a Kathmandu Lhosar gathering, not the full annual ceremony. A city hall stage and a courtyard at Baisakh Purnima are two different events that share dancers, songs and a name.
 
 The next chapter turns to a gathering that was less a performance than a way of growing up.
 
@@ -183,7 +183,7 @@ Naming the type of performance is the difference between a record and a rumour, 
 
 घाटुका किसिमको भेद पनि यहीँ महत्त्वपूर्ण हुन्छ। चाडपर्वको प्रस्तुति, छानिएका प्रसंग र गाउँको पूरा विधि एकअर्काका विकल्प होइनन्, र तिनलाई मिसाउने वर्णनले कसैले नगर्ने परम्परा बनाउँछ। अनुमति पाएको रेकर्डिङले कलाकार, ठाउँ, मिति र प्रस्तुतिको किसिम खुलाउनुपर्छ, किनकि ती चार विवरणबिना त्यो रेकर्डिङ पछि कसैले जिम्मेवारीसाथ प्रयोग गर्न सक्दैन।
 
-यो पृष्ठको तस्बिर काठमाडौँको ल्होसार भेलामा घाटु कलाकार देखाउँछ; यो अनुसन्धानमा वर्णन गरिएको पूरा वार्षिक विधिको प्रमाण होइन। सहरको हलको मञ्च र बैशाख पूर्णिमाको आँगन एउटै कलाकार, गीत र नाम बाँड्ने दुई फरक घटना हुन्।
+तस्बिरले काठमाडौँको ल्होसार भेलामा घाटु कलाकार देखाउँछ, पूरा वार्षिक विधि होइन। सहरको हलको मञ्च र बैशाख पूर्णिमाको आँगन एउटै कलाकार, गीत र नाम बाँड्ने दुई फरक घटना हुन्।
 
 अर्को अध्याय त्यो भेलातिर जान्छ जो प्रस्तुतिभन्दा कम, र हुर्कने तरिकाभन्दा बढी थियो।
 

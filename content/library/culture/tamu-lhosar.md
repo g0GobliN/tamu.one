@@ -54,11 +54,11 @@ Each year carries an animal: the garuda (eagle), serpent, horse, sheep, monkey, 
 
 A cycle of twelve does something a linear calendar does not: the same animal returns every twelve years and gathers a generation around it. People speak of "the year the cat came round" as a shared marker, and a person's age can be given as a number of completed cycles rather than a date. The system is precise enough for marriage negotiations and imprecise enough to survive a century of disagreement about dates.
 
-The exact names and their order differ between communities, which is worth remembering before any list is treated as the standard one. A reader who finds a different order in another book has not found an error; they have found another valley's version.
+The exact names and their order differ between communities, and no list is the standard one. A different order in another book is another valley's version, not an error.
 
 The cycle is also a moral vocabulary. A year can be described as favourable or difficult, and a person born under one animal may be advised to take care in the year that returns to it. That is not fatalism; it is a way of marking time with attention, and it gives families a language for caution that does not require anyone to be blamed.
 
-A reader who wants to place a grandparent in the cycle needs only the animal and a rough sense of the decade, which is exactly the information an oral culture keeps. The system is not a lesser calendar; it is a calendar fitted to the way knowledge was held.
+Placing a person in the cycle takes only the animal and a rough decade — exactly the information an oral culture keeps. The system is not a lesser calendar; it is a calendar fitted to the way knowledge was held.
 
 ## [ne] बाह्र वर्षे चक्र
 
@@ -68,11 +68,11 @@ A reader who wants to place a grandparent in the cycle needs only the animal and
 
 बाह्रको चक्रले रेखीय पात्रोले नगर्ने काम गर्छ: उही जनावर हरेक बाह्र वर्षमा फर्कन्छ र वरपर एउटा पुस्ता जम्मा गर्छ। मानिस "बिरालो फर्केको वर्ष" भनेर साझा चिनारका रूपमा बोल्छन्, र व्यक्तिको उमेर मितिभन्दा पूरा भएका चक्रको सङ्ख्याका रूपमा दिन सकिन्छ। यो प्रणाली विवाह-वार्ताका लागि पर्याप्त सूक्ष्म र मितिबारेको शताब्दीको असहमति पार गर्न पर्याप्त असूक्ष्म छ।
 
-ठ्याक्कै नाम र तिनको क्रम समुदायअनुसार फरक पर्छ, र कुनै सूचीलाई मानक मान्नुअघि त्यो सम्झन लायक छ। अर्को किताबमा फरक क्रम भेट्ने पाठकले गल्ती भेटेको होइन; अर्को उपत्यकाको संस्करण भेटेको हो।
+ठ्याक्कै नाम र तिनको क्रम समुदायअनुसार फरक पर्छ, र कुनै सूची मानक होइन। अर्को किताबमा फरक क्रम भेट्नु गल्ती होइन, अर्को उपत्यकाको संस्करण हो।
 
 चक्र मनोबलको शब्दावली पनि हो। वर्षलाई अनुकूल वा कठिन भन्न सकिन्छ, र एउटा जनावरमा जन्मेकालाई त्यही फर्कने वर्षमा होसियार बस्न सल्लाह दिन सकिन्छ। त्यो नियतिवाद होइन; ध्यानसहित समय चिन्ह लगाउने तरिका हो, र यसले परिवारलाई कसैलाई दोष नदिई सतर्कताको भाषा दिन्छ।
 
-हजुरबुबा-हजुरआमालाई चक्रमा राख्न चाहने पाठकलाई जनावर र दशकको मोटो अनुमान मात्र चाहिन्छ, जो ठ्याक्कै मौखिक संस्कृतिले राख्ने सूचना हो। यो प्रणाली कमजोर पात्रो होइन; ज्ञान कसरी राखिन्थ्यो त्यसैअनुसार बनेको पात्रो हो।
+कसैलाई चक्रमा राख्न जनावर र दशकको मोटो अनुमान मात्र चाहिन्छ — ठ्याक्कै मौखिक संस्कृतिले राख्ने सूचना। यो प्रणाली कमजोर पात्रो होइन; ज्ञान कसरी राखिन्थ्यो त्यसैअनुसार बनेको पात्रो हो।
 
 यही कारण पात्रो कसैको स्वामित्व होइन। समुदायले यसलाई लेख्न नपरी बोक्यो, र त्यसैले विद्यालयको पात्रो, सरकारी बिदा र परिवारको सम्झना तीनैमा एकैसाथ चल्न सक्यो।
 
@@ -114,7 +114,7 @@ The large public Lhosar events in Kathmandu, Pokhara and London are fairly recen
 
 They grew alongside indigenous-rights and community movements from the late twentieth century onward, and village observances and urban festivals now sit side by side, each place celebrating in its own way. A committee in Kathmandu rents a ground and prints a programme; a family in a village lights a lamp and visits a shrine.
 
-That growth is not a corruption of an older rite, and it is not simply a revival either. A public festival does work a household observance cannot: it puts the community in a hall, in front of officials and cameras, and it gives second-generation children a reason to learn a dance and a language they might otherwise lose. It also creates a platform for the political arguments described in the earlier chapters about names and recognition.
+That growth is not a corruption of an older rite, and it is not simply a revival either. A public festival does work a household observance cannot: it puts the community in a hall, in front of officials and cameras, and it gives second-generation children a reason to learn a dance and a language they might otherwise lose. It also creates a platform for the political arguments about names and recognition.
 
 What it cannot do is replace the household rite, which is where the year is actually turned. The organisers know this, which is why the programmes so often include a blessing before the speeches. The calendar also does something quieter than either: it counts people.
 
