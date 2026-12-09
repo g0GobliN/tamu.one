@@ -14,7 +14,6 @@ export const en = {
     homeland: "Homeland",
     diaspora: "Diaspora",
     archive: "The Archive",
-    listening: "Listening room",
     help: "Help",
     mainLabel: "Main navigation",
     mobileLabel: "Mobile navigation",

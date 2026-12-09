@@ -12,7 +12,6 @@ export const ne: Ui = {
     homeland: "मातृभूमि",
     diaspora: "प्रवास",
     archive: "अभिलेख",
-    listening: "सुन्ने कोठा",
     help: "सहयोग",
     mainLabel: "मुख्य नेभिगेसन",
     mobileLabel: "मोबाइल नेभिगेसन",

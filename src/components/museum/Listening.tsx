@@ -1,5 +1,3 @@
-import { ArrowUpRight } from "lucide-react";
-
 import { listeningItems, listeningPage, localizeListening } from "@/data/listening";
 import { useLocale, useUi } from "@/i18n";
 
@@ -15,37 +13,26 @@ export function Listening() {
   const items = listeningItems.map((item) => localizeListening(item, locale));
 
   return (
-    <main id="main-content" tabIndex={-1} className="library-page">
-      <section className="page-heading">
-        <span className="eyebrow">{page.eyebrow}</span>
-        <h1>{page.title}</h1>
-        <p>{page.intro}</p>
-      </section>
-      <section className="library-content">
-        <ol className="recent-list">
-          {items.map((item) => (
-            <li key={item.id}>
-              <a className="recent-item" href={item.url} target="_blank" rel="noreferrer">
-                <span className="recent-copy">
-                  <span className="eyebrow">
-                    {item.kind === "video" ? ui.listening.video : ui.listening.audio} · {item.year}
-                  </span>
-                  <h2>{item.title}</h2>
-                  <p>{item.summary}</p>
-                  <p>
-                    <small>
-                      {item.holder} · {item.place} · {item.rights}
-                    </small>
-                  </p>
-                  <p>{item.note}</p>
-                </span>
-                <ArrowUpRight size={18} aria-hidden="true" />
-              </a>
-            </li>
-          ))}
-        </ol>
-        <p className="research-note">{page.note}</p>
-      </section>
+    <main id="main-content" tabIndex={-1} className="prose-page">
+      <span className="eyebrow">{page.eyebrow}</span>
+      <h1 style={{ fontSize: "clamp(2.8rem,7vw,5rem)", margin: "1rem 0" }}>{page.title}</h1>
+      <p>{page.intro}</p>
+      <div className="source-list">
+        {items.map((item) => (
+          <a key={item.id} href={item.url} target="_blank" rel="noreferrer">
+            <strong>{item.title}</strong>
+            {item.summary}
+            <br />
+            <small>
+              {item.kind === "video" ? ui.listening.video : ui.listening.audio} · {item.year} ·{" "}
+              {item.holder} · {item.place} · {item.rights}
+            </small>
+            <br />
+            <small>{item.note}</small>
+          </a>
+        ))}
+      </div>
+      <p className="research-note">{page.note}</p>
     </main>
   );
 }
