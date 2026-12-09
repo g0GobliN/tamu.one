@@ -501,6 +501,22 @@
     }
   },
   {
+    "year": "1917",
+    "sort": 1917,
+    "era": "Modern",
+    "slugs": [
+      "hearing-tamu-kyi"
+    ],
+    "en": {
+      "title": "The first recordings of Tamu Kyi",
+      "text": "In Berlin, a speaker from Nepal named Hari Prasad records short samples of Gurung speech onto wax discs for a comparative phonetics project, and a singer named Motilal records a Gurung song. The discs survive in the Humboldt University Lautarchiv, closed to open download."
+    },
+    "ne": {
+      "title": "तामु क्यिका पहिलो रेकर्डिङ",
+      "text": "बर्लिनमा नेपालका हरिप्रसाद नामका वक्ताले तुलनात्मक ध्वनिविज्ञानको परियोजनाका लागि मोमका डिस्कमा तामु क्यिका छोटा नमुना रेकर्ड गर्छन्, र मोतीलाल नामका गायकले गुरुङ गीत रेकर्ड गर्छन्। ती डिस्क हुम्बोल्ट विश्वविद्यालयको लाउटार्किभमा छन्, खुला डाउनलोडका लागि बन्द।"
+    }
+  },
+  {
     "year": "1939–1945",
     "sort": 1939,
     "era": "Gurkha era",
