@@ -1642,40 +1642,6 @@ section {
   background: var(--card);
   overflow: hidden;
 }
-.media-controls {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem 1rem;
-  padding: 0.85rem 1.15rem;
-  border-bottom: 1px solid var(--border);
-}
-.media-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.5rem 1rem;
-  border: 1px solid var(--primary);
-  border-radius: 999px;
-  background: var(--primary);
-  color: var(--primary-foreground);
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-.media-toggle:hover {
-  filter: brightness(1.08);
-}
-.media-toggle:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 2px;
-}
-.media-file-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: 0.78rem;
-}
 .media-silent-note {
   font-size: 0.8rem;
   font-style: italic;
@@ -1684,16 +1650,28 @@ section {
 }
 .media-frame {
   background: #000;
+  overflow: hidden;
 }
-.media-frame audio {
-  display: block;
-  width: 100%;
-  padding: 0.9rem 1rem;
+/* The audio bar is the first thing in its figure, so it keeps a little air
+   above and below. The padding sits on the frame, never on the element: a
+   padded audio box squeezes the browser's own controls, and on a narrow screen
+   their right end is clipped. */
+.media-frame-audio {
+  padding: 0.7rem 0;
   background: var(--muted);
 }
+.media-frame audio,
 .media-frame video {
   display: block;
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  background: var(--muted);
+}
+.media-frame audio {
+  height: 54px;
+}
+.media-frame video {
   max-height: 70vh;
   background: #000;
 }

@@ -125,12 +125,11 @@ Each entry keeps `id`, `kind` (`audio` or `video`), `src`, `duration`, both lang
 silence can set `startAtSeconds`, and playback then begins at that offset the first time
 the reader presses play; the duration and scrubber still come from the file. Recordings
 play from this site with the browser's own player — there is no third-party embed and no
-tracker. Each one has a play/stop button and a direct link to the file, so it can still be
-heard if a browser mishandles the inline player. The button and the player are plain
-server-rendered markup driven by `src/lib/media-controls.js`, which is inlined into the
-page head: the first click plays, even before the site's own JavaScript has loaded, and
-React does not re-render either element (reapplying a media element's attributes reloads
-the file and silences playback).
+tracker, and no second set of controls beside it. The player is plain server-rendered
+markup, and React does not re-render it (reapplying a media element's attributes reloads
+the file and silences playback). The only script involved is `src/lib/media-controls.js`,
+inlined into the page head: it moves playback past a silent lead-in the first time the
+reader presses the browser's own play control.
 
 `content/listening.json` is a different catalogue: recordings of Tamu speech and
 Gurung song that belong to other archives. Each entry keeps the holder, place, year,
