@@ -54,8 +54,8 @@ ELA ले गुरुङलाई तामाङ्गिक समूहम�
 
 ## [en] How regional knowledge can be recorded
 
-A useful word record names the speaker, village or variety, meaning and context of use. Different pronunciations should be retained rather than silently corrected into a single form. ELA’s work with Sikles speakers offers a documented example of this approach: spoken texts, dialogues and interviews support both grammatical research and a developing lexicon. The material described here is an introduction to that work, not a claim that a complete community-approved standard dictionary already exists in this archive.
+A useful word record names the speaker, village or variety, meaning and context of use. Different pronunciations should be retained rather than silently corrected into a single form. ELA’s work with Sikles speakers offers a documented example of this approach: spoken texts, dialogues and interviews support both grammatical research and a developing lexicon. No complete, community-approved standard dictionary has yet been published.
 
 ## [ne] क्षेत्रीय ज्ञान कसरी अभिलेख गर्ने
 
-उपयोगी शब्द-अभिलेखले वक्ता, गाउँ वा बोली, अर्थ र प्रयोगको परिवेश खुलाउँछ। फरक उच्चारणलाई चुपचाप एउटै रूपमा सुधार्नुभन्दा जोगाउनुपर्छ। सिक्लेसका वक्तासँगको ELA को काम यो दृष्टिकोणको अभिलेखित उदाहरण हो: बोलिने पाठ, संवाद र अन्तर्वार्ताले व्याकरण-अनुसन्धान र बढ्दो शब्द-भण्डार दुवैलाई सघाउँछ। यहाँ वर्णन गरिएको सामग्री त्यस कामको परिचय हो, यो अभिलेखमा सम्पूर्ण समुदाय-स्वीकृत मानक शब्दकोश पहिले नै छ भन्ने दाबी होइन।
+उपयोगी शब्द-अभिलेखले वक्ता, गाउँ वा बोली, अर्थ र प्रयोगको परिवेश खुलाउँछ। फरक उच्चारणलाई चुपचाप एउटै रूपमा सुधार्नुभन्दा जोगाउनुपर्छ। सिक्लेसका वक्तासँगको ELA को काम यो दृष्टिकोणको अभिलेखित उदाहरण हो: बोलिने पाठ, संवाद र अन्तर्वार्ताले व्याकरण-अनुसन्धान र बढ्दो शब्द-भण्डार दुवैलाई सघाउँछ। सम्पूर्ण समुदाय-स्वीकृत मानक शब्दकोश अझै प्रकाशित भएको छैन।

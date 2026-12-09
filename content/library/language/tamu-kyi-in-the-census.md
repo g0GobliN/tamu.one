@@ -46,7 +46,7 @@ The census report publishes a retention rate: the share of the ethnic population
 
 The shape matters more than any single point. Retention rose sharply between 1991 and 2001, held almost exactly steady for the next decade, and then fell by two points. A fall of two points is small in absolute terms and large in what it represents: in 2021 there were about 215,700 people who identified as Gurung and did not report Gurung as their mother tongue.
 
-The 1991–2001 rise is the part that deserves caution. A jump of nearly twelve points in a decade is too large to be read as a sudden change in what families spoke, and it is more honestly treated as a change in what people reported. The report publishes the series without explaining that movement, and this chapter will not invent an explanation for it. What can be said is that comparisons across the whole series assume the question meant the same thing each time, and that assumption is exactly what a jump of that size puts in doubt.
+The 1991–2001 rise is the part that deserves caution. A jump of nearly twelve points in a decade is too large to be read as a sudden change in what families spoke, and it is more honestly treated as a change in what people reported. The report publishes the series without explaining that movement, and no explanation for it has been established. What can be said is that comparisons across the whole series assume the question meant the same thing each time, and that assumption is exactly what a jump of that size puts in doubt.
 
 ## [en] What the count cannot say
 
@@ -84,7 +84,7 @@ Do not divide the speaker count by the population count and call the result a pe
 
 कुनै एउटा बिन्दुभन्दा ढाँचा महत्त्वपूर्ण छ। सन् १९९१ र २००१ बीच कायम-दर तीव्र रूपमा बढ्यो, त्यसपछिको दशकमा लगभग उही रह्यो, र त्यसपछि दुई बिन्दुले घट्यो। दुई बिन्दुको ह्रास सङ्ख्यामा सानो देखिन्छ, तर यसले प्रतिनिधित्व गर्ने कुरामा ठूलो छ: सन् २०२१ मा करिब २,१५,७०० जनाले आफूलाई गुरुङ भने तर गुरुङलाई मातृभाषा बताएनन्।
 
-सन् १९९१–२००१ को वृद्धि होसियारी चाहिने भाग हो। एक दशकमा करिब बाह्र बिन्दुको उफान परिवारले बोल्ने भाषामा अचानक भएको परिवर्तन मान्न सकिँदैन; त्यसलाई मानिसले बताएको कुरामा भएको परिवर्तनका रूपमा पढ्नु बढी इमानदार हुन्छ। प्रतिवेदनले त्यो हलचलको व्याख्या नगरी शृंखला प्रकाशित गर्छ, र यो अध्यायले त्यसको व्याख्या बनाउँदैन। यति भन्न सकिन्छ: पूरै शृंखलालाई तुलना गर्दा प्रश्नको अर्थ हरेक पटक उही थियो भन्ने मानिन्छ, र यति ठूलो उफानले त्यही मान्यतामाथि प्रश्न उठाउँछ।
+सन् १९९१–२००१ को वृद्धि होसियारी चाहिने भाग हो। एक दशकमा करिब बाह्र बिन्दुको उफान परिवारले बोल्ने भाषामा अचानक भएको परिवर्तन मान्न सकिँदैन; त्यसलाई मानिसले बताएको कुरामा भएको परिवर्तनका रूपमा पढ्नु बढी इमानदार हुन्छ। प्रतिवेदनले त्यो हलचलको व्याख्या नगरी शृंखला प्रकाशित गर्छ, र त्यसको कुनै व्याख्या स्थापित भएको छैन। यति भन्न सकिन्छ: पूरै शृंखलालाई तुलना गर्दा प्रश्नको अर्थ हरेक पटक उही थियो भन्ने मानिन्छ, र यति ठूलो उफानले त्यही मान्यतामाथि प्रश्न उठाउँछ।
 
 ## [ne] गन्तीले के भन्न सक्दैन
 

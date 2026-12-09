@@ -24,7 +24,7 @@ Say the word for a ritual specialist aloud in three villages and you may hear th
 
 Terminology varies between publications and between communities, and this chapter keeps these spellings with the sources that use them rather than combining them into an invented standard vocabulary. The caution is not fussiness. A standardised spelling looks authoritative, and it can quietly erase the fact that these are regional traditions with regional names — that a specialist in one valley is not simply a misspelled version of a specialist in another.
 
-The differences are part of what a reader needs to know, because they explain why descriptions of Gurung ritual life so often seem to disagree. They are not disagreeing about the work. They are naming it from different places. Different names, but the work described is the same kind of work: someone who knows the texts, holds the drum, and is authorised to speak to what cannot be seen.
+The differences explain why descriptions of Gurung ritual life so often seem to disagree. They are not disagreeing about the work. They are naming it from different places. Different names, but the work described is the same kind of work: someone who knows the texts, holds the drum, and is authorised to speak to what cannot be seen.
 
 That work is easiest to see at a death, where the specialist is also a guide.
 
@@ -32,9 +32,9 @@ That work is easiest to see at a death, where the specialist is also a guide.
 
 कुनै कर्मकाण्डी विशेषज्ञको नाम तीन गाउँमा गएर बोल्नुहोस्, तपाईंले तीन फरक शब्द सुन्न सक्नुहुन्छ। तामु कर्मकाण्डी विशेषज्ञबारे लेख्ने पहिलो कठिनाई तिनका नाम हो, र त्यहीँबाट तामु कर्मकाण्डी जीवनको कुनै पनि वर्णन सुरु हुनुपर्छ। Pettigrew ले pachyu र klehbri लेख्छिन्; Mumford ले Ghyabre र Paju लेख्छन्। तेस्रो हिज्जे सामुदायिक प्रकाशनमा आउँछ, चौथो पुरानो नृवंश-विवरणमा, र हरेक आफ्नो ठाउँमा सही छ।
 
-शब्दावली प्रकाशन र समुदायअनुसार फरक पर्छ, र यो अध्यायले यी हिज्जे आफ्ना स्रोतसँगै राखेको छ, काल्पनिक मानक शब्दावलीमा मिलाइएका होइन। होसियारी शिष्टाचार होइन। मानकीकृत हिज्जे अधिकारिक देखिन्छ, र यसले चुपचाप यो तथ्य मेट्न सक्छ कि यी क्षेत्रीय परम्परा हुन्, क्षेत्रीय नामसहित — एउटा उपत्यकाको विशेषज्ञ अर्को उपत्यकाको विशेषज्ञको गलत हिज्जे मात्र होइन।
+शब्दावली प्रकाशन र समुदायअनुसार फरक पर्छ, र यी हिज्जे आफ्ना स्रोतसँगै राखिएका छन्, काल्पनिक मानक शब्दावलीमा मिलाइएका होइन। होसियारी शिष्टाचार होइन। मानकीकृत हिज्जे अधिकारिक देखिन्छ, र यसले चुपचाप यो तथ्य मेट्न सक्छ कि यी क्षेत्रीय परम्परा हुन्, क्षेत्रीय नामसहित — एउटा उपत्यकाको विशेषज्ञ अर्को उपत्यकाको विशेषज्ञको गलत हिज्जे मात्र होइन।
 
-भेद पाठकलाई थाहा हुनैपर्ने कुरा हो, किनकि यसैले बुझाउँछ कि गुरुङ कर्मकाण्डबारेका विवरण किन प्रायः असहमत देखिन्छन्। तिनीहरू कामबारे असहमत छैनन्। तिनीहरू फरक ठाउँबाट त्यसको नाम लिइरहेका छन्। नाम फरक छन्, तर वर्णन गरिएको काम एउटै किसिमको काम हो: कोही जसलाई पाठ थाहा छ, जसको हातमा ढोल छ, र जसलाई देखिन नसक्नेसँग बोल्ने अधिकार छ।
+भेदले नै बुझाउँछ कि गुरुङ कर्मकाण्डबारेका विवरण किन प्रायः असहमत देखिन्छन्। तिनीहरू कामबारे असहमत छैनन्। तिनीहरू फरक ठाउँबाट त्यसको नाम लिइरहेका छन्। नाम फरक छन्, तर वर्णन गरिएको काम एउटै किसिमको काम हो: कोही जसलाई पाठ थाहा छ, जसको हातमा ढोल छ, र जसलाई देखिन नसक्नेसँग बोल्ने अधिकार छ।
 
 त्यो काम सबैभन्दा सजिलै मृत्युमा देखिन्छ, जहाँ विशेषज्ञ मार्गदर्शक पनि हुन्छन्।
 
@@ -42,9 +42,9 @@ That work is easiest to see at a death, where the specialist is also a guide.
 
 नामको फरकले एउटा ठूलो कुरा पनि देखाउँछ: यो परम्परा लिखित मानकबाट होइन, मुखबाट सरेको हो। एउटै पदको धेरै नाम हुनु भनेको धेरै ठाउँमा धेरै गुरुले सिकाएको प्रमाण हो, र त्यो प्रमाणले नै यसलाई जोगाएको छ।
 
-यसैले यहाँ "पाच्यु" लेखिँदा त्यो एउटा स्थानीय परम्पराको नाम हो, सबै तामुको एउटै पद होइन। पाठकले यो भेद सम्झेमा बाँकी अध्याय धेरै सजिलो हुन्छ।
+यसैले यहाँ "पाच्यु" लेखिँदा त्यो एउटा स्थानीय परम्पराको नाम हो, सबै तामुको एउटै पद होइन। यो भेद सम्झिए बाँकी वर्णन धेरै सजिलो हुन्छ।
 
-यो अध्याय ती नामहरू मिलाउन लेखिएको होइन, बुझ्न लेखिएको हो। जसले एउटा नाम सुन्छ र अर्को गाउँमा अर्कै नाम सुन्छ, उसले दुई फरक परम्परा भेटेको हुन्छ, दुई फरक हिज्जे होइन।
+ती नाम मिलाउने काम होइन, बुझ्ने काम हो। जसले एउटा नाम सुन्छ र अर्को गाउँमा अर्कै नाम सुन्छ, उसले दुई फरक परम्परा भेटेको हुन्छ, दुई फरक हिज्जे होइन।
 
 ## [en] Guidance and sacred geography
 
@@ -88,13 +88,13 @@ What can be described is the people who hold that knowledge — how they are cho
 
 यो भेद दुवैतिर महत्त्वपूर्ण छ, र अभिलेखहरू प्रायः दुईमध्ये एउटा तरिकाले गल्ती गर्ने हुँदा स्पष्ट भन्नुपर्छ। आफूले भेटेको सबै पुनरुत्पादन गर्ने अभिलेखले पाठ जोगाउन सक्छ र त्यो बोक्ने मानिसबाट खोस्न पनि सक्छ, विशेषज्ञको उत्तराधिकारलाई जोकोहीले पढ्न सक्ने कागजमा बदलेर। केही नछाप्ने अभिलेखले ज्ञान अभिलेखबिनै छाड्छ र त्यो अन्तिम विशेषज्ञसँगै हराउन सक्छ, जुन कर्मकाण्डी भाषाको सङ्ग्रह कसैले निर्णय नगरी सकिने तरिका हो।
 
-यो पुस्तकको अडान भनेको विधि केका लागि हो, कसले गर्छ र कसरी चल्छ भन्ने वर्णन गर्ने, र शब्दहरू विशेषज्ञसँगै छाड्ने हो। यो सीमा हो, र यसले पाठकलाई केही गुमाउँछ: यहाँ तपाईंले वाचन भेट्नुहुन्न, न शिक्षकबिना पछ्याउन सकिने चरण-दर-चरण विधि भेट्नुहुन्छ। भेटिने कुरा मृत्युमा के हुन्छ बुझ्न पुग्ने मात्र हो, र बाँकी किन नछापियो भन्ने थाहा पाउन पुग्ने सम्मान पनि।
+विधि केका लागि हो, कसले गर्छ र कसरी चल्छ भन्ने वर्णन गरिन्छ, र शब्दहरू विशेषज्ञसँगै छाडिन्छन्। यो सीमा हो: यहाँ वाचन भेटिँदैन, न शिक्षकबिना पछ्याउन सकिने चरण-दर-चरण विधि भेटिन्छ। भेटिने कुरा मृत्युमा के हुन्छ बुझ्न पुग्ने मात्र हो, र बाँकी किन नछापियो भन्ने थाहा पाउन पुग्ने सम्मान पनि।
 
 वर्णन गर्न सकिने कुरा त्यो ज्ञान बोक्ने मानिस हुन् — तिनी कसरी छानिन्छन्, के सिक्छन् र के गर्न भनिन्छ।
 
 दुईतिरको गल्तीको एउटै मापन छ: पाठ बोक्ने समुदायलाई सोध्नु। यदि प्रकाशनले समुदायलाई आफ्नै वाचन पराइको कागजबाट पढ्नुपर्ने बनायो भने केही बिग्रियो; यदि प्रकाशनले ज्ञान नै हराउन दियो भने पनि केही बिग्रियो।
 
-अनुमतिको सवालमा समुदायभित्रै पनि फरक मत हुन्छ: कसैलाई सबै खुला होस् भन्ने लाग्छ, कसैलाई केही नलेखियोस्। यो पुस्तकले दोस्रो पक्षलाई बढी ठाउँ दिएको छ, किनकि फर्काउन नसकिने गल्ती प्रकाशनमा हुन्छ, चुप लाग्नुमा होइन।
+अनुमतिको सवालमा समुदायभित्रै पनि फरक मत हुन्छ: कसैलाई सबै खुला होस् भन्ने लाग्छ, कसैलाई केही नलेखियोस्। यहाँ दोस्रो पक्षलाई बढी ठाउँ दिइएको छ, किनकि फर्काउन नसकिने गल्ती प्रकाशनमा हुन्छ, चुप लाग्नुमा होइन।
 
 ## [en] Becoming a specialist
 
@@ -122,7 +122,7 @@ And their number is falling. The death of a senior specialist can take an irrepl
 
 ## [en] A world of owners, ancestors and spirits
 
-The Tamu ritual world is crowded, and a reader needs a rough map of who is in it. There are ancestors, whose proper treatment is the foundation of family well-being and whose neglect shows up as illness or misfortune. There are local owners or guardians of land, water, forests and passes, who must be acknowledged when people build, clear or cross — beings attached to places rather than to lineages. There are spirits capable of causing illness or misfortune, and there are high deities whose names and ranks vary between villages, so that a pantheon described in one valley is not automatically the pantheon of the next.
+The Tamu ritual world is crowded, and a rough map of who is in it helps. There are ancestors, whose proper treatment is the foundation of family well-being and whose neglect shows up as illness or misfortune. There are local owners or guardians of land, water, forests and passes, who must be acknowledged when people build, clear or cross — beings attached to places rather than to lineages. There are spirits capable of causing illness or misfortune, and there are high deities whose names and ranks vary between villages, so that a pantheon described in one valley is not automatically the pantheon of the next.
 
 The specialist's task is rarely to defeat these beings. It is to establish what has been disturbed, who is owed what, and how the relationship can be restored through offering, recitation and sacrifice. A landslide that takes a field, a fever that will not break, a bride who cannot settle in her husband's house — each is a case to be heard, with a plaintiff, a defendant and a remedy.
 
@@ -132,7 +132,7 @@ Which is why the diagnosis matters more than the drama. Before anything can be c
 
 ## [ne] मालिक, पुर्खा र आत्माको संसार
 
-तामु कर्मकाण्डी संसार भरिएको छ, र पाठकलाई को को छन् भन्ने कुनै नक्सा चाहिन्छ। पुर्खा छन्, जसको उचित व्यवहार पारिवारिक कल्याणको आधार हो र जसको उपेक्षा रोग वा अमंगलका रूपमा देखिन्छ। जग्गा, पानी, वन र भञ्ज्याङका स्थानीय मालिक वा संरक्षक छन्, जो वंशसँग होइन, ठाउँसँग जोडिएका हुन्छन् र जसलाई घर बनाउँदा, जङ्गल फाँड्दा वा बाटो काट्दा सम्झनुपर्छ। रोग वा अमंगल ल्याउन सक्ने आत्मा छन्, र गाउँअनुसार नाम र दर्जा फरक पर्ने उच्च देवता छन् — एउटा उपत्यकामा वर्णन गरिएको देवताको सूची अर्को उपत्यकाको सूची होइन।
+तामु कर्मकाण्डी संसार भरिएको छ, र को को छन् भन्ने मोटो नक्साले सघाउँछ। पुर्खा छन्, जसको उचित व्यवहार पारिवारिक कल्याणको आधार हो र जसको उपेक्षा रोग वा अमंगलका रूपमा देखिन्छ। जग्गा, पानी, वन र भञ्ज्याङका स्थानीय मालिक वा संरक्षक छन्, जो वंशसँग होइन, ठाउँसँग जोडिएका हुन्छन् र जसलाई घर बनाउँदा, जङ्गल फाँड्दा वा बाटो काट्दा सम्झनुपर्छ। रोग वा अमंगल ल्याउन सक्ने आत्मा छन्, र गाउँअनुसार नाम र दर्जा फरक पर्ने उच्च देवता छन् — एउटा उपत्यकामा वर्णन गरिएको देवताको सूची अर्को उपत्यकाको सूची होइन।
 
 विशेषज्ञको काम तिनलाई हराउनु विरलै हो। काम हो: के बिग्रियो, कसलाई के दिनुपर्छ, र चढावा, वाचन र बलिले सम्बन्ध कसरी पुनर्स्थापित गर्ने भन्ने स्थापित गर्नु। बारी बगाएको पहिरो, नछाडेको ज्वरो, पतिको घरमा नबस्ने बुहारी — हरेक वादी, प्रतिवादी र उपचारसहित सुनुवाइ गर्नुपर्ने मुद्दा हो।
 
@@ -186,7 +186,7 @@ The largest of those rites, the one staged for a death and lasting for days, has
 
 यसले अभिलेखका लागि साँचो तनाव बनाउँछ, र त्यसलाई टुङ्ग्याउनुभन्दा नाम लिनु राम्रो। पाठ प्रकाशित गर्दा जोगिन पनि सक्छ र त्यो बोक्ने मानिसको नियन्त्रणबाट निस्कन पनि सक्छ। दुवैतिरको स्वार्थ साँचो छ: विद्वान् चाहन्छन् अभिलेख रहोस्, विशेषज्ञ चाहन्छन् ज्ञान उनकै रहोस्, र समुदायले दुवै एकैचोटि चाहन सक्छ।
 
-यो पुस्तकालयले लिने अडान भनेको विधिको अस्तित्व र उद्देश्य वर्णन गर्ने, विशेषज्ञ र तिनका भूमिकाको नाम लिने, तर कर्मकाण्डी सूत्र वा चरण-दर-चरण निर्देशन नदोहोर्‍याउने हो। ज्ञान आफैँ चाहिनेले सम्बन्धले माग्ने सम्मान र पारस्परिकतासहित विशेषज्ञ खोज्नुपर्छ — जसमा तिर्न तयार हुनु, पर्खन तयार हुनु, र "अहिले दिइँदैन" भन्ने जवाफ सुन्न तयार हुनु पर्छ।
+यहाँको अडान: विधिको अस्तित्व र उद्देश्य वर्णन गर्ने, विशेषज्ञ र तिनका भूमिकाको नाम लिने, तर कर्मकाण्डी सूत्र वा चरण-दर-चरण निर्देशन नदोहोर्‍याउने। ज्ञान आफैँ चाहिनेले सम्बन्धले माग्ने सम्मान र पारस्परिकतासहित विशेषज्ञ खोज्नुपर्छ — जसमा तिर्न तयार हुनु, पर्खन तयार हुनु, र "अहिले दिइँदैन" भन्ने जवाफ सुन्न तयार हुनु पर्छ।
 
 तीमध्ये सबैभन्दा ठूलो विधि, मृत्युपछि दिनौँ चल्ने, को आफ्नै अध्याय छ।
 

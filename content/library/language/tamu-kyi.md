@@ -45,7 +45,7 @@ Where the language sits among its neighbours is a separate question, and it is a
 
 ## [en] Linguistic relationships
 
-Glottolog catalogues Gurung under guru1261, with the ISO identifier gvr, inside the Sino-Tibetan family, and ELA describes its Tamangic relationships with Tamang, Thakali, Manange, Nar Phu and Chantyal. These are the names a reader will meet in catalogues, and they are useful precisely because they are technical: they say what has been compared with what.
+Glottolog catalogues Gurung under guru1261, with the ISO identifier gvr, inside the Sino-Tibetan family, and ELA describes its Tamangic relationships with Tamang, Thakali, Manange, Nar Phu and Chantyal. Catalogues use these names, and their technical form is the point: each states what has been compared with what.
 
 Such classifications concern historical relationships between languages. They do not establish a single ancestral birthplace for all Gurungs, and they do not erase the separate identities of neighbouring peoples. That Tamang and Gurung are related languages does not make Tamang and Gurung one community, any more than French and Italian are one nation.
 
@@ -57,7 +57,7 @@ Within the language, the variation is local.
 
 ## [ne] भाषिक सम्बन्ध
 
-Glottolog ले गुरुङलाई guru1261 अन्तर्गत, ISO पहिचान gvr सहित, चिनियाँ-तिब्बती परिवारभित्र राख्छ, र ELA ले तामाङ, थकाली, मनाङ्गे, नार फु र चान्त्यालसँगको तामाङ्गिक सम्बन्ध वर्णन गर्छ। यी नाम पाठकले सूचीमा भेट्ने नाम हुन्, र ती उपयोगी छन् किनकि तिनले केसँग के तुलना गरियो भन्ने बताउँछन्।
+Glottolog ले गुरुङलाई guru1261 अन्तर्गत, ISO पहिचान gvr सहित, चिनियाँ-तिब्बती परिवारभित्र राख्छ, र ELA ले तामाङ, थकाली, मनाङ्गे, नार फु र चान्त्यालसँगको तामाङ्गिक सम्बन्ध वर्णन गर्छ। सूचीहरूमा यही नाम भेटिन्छन्, र तिनको प्राविधिक रूप नै कामको हो: प्रत्येकले केसँग के तुलना गरियो भन्ने बताउँछ।
 
 यस्तो वर्गीकरण भाषाबीचको ऐतिहासिक सम्बन्धसँग सम्बन्धित छ। यसले सबै गुरुङको एउटै पुर्ख्यौली जन्मस्थान स्थापित गर्दैन, न छिमेकी जनताको छुट्टै पहिचान मेट्छ। तामाङ र गुरुङ सम्बन्धित भाषा हुनुले तामाङ र गुरुङ एउटै समुदाय हुन्छ भन्ने होइन, जसरी फ्रेन्च र इटालियन एउटै राष्ट्र हुँदैनन्।
 
@@ -97,9 +97,9 @@ The record begins with books: the 1977 Gurung–Nepali–English dictionary by W
 
 ELA's own project with Narayan Gurung began in 2013, producing spoken-text documentation and linguistic studies. The shift from dictionary to spoken text is significant: a dictionary records words, while a recorded story records grammar, intonation, hesitation and the way a speaker actually builds a sentence.
 
-These are verifiable routes towards language learning and research, and this archive has not reproduced a dictionary wholesale or invented translations and pronunciation recordings. That restraint is the same one applied to ritual texts elsewhere in this book: the material belongs to the people who made it, and a bad copy is worse than no copy.
+These are verifiable routes into learning and research. No dictionary is reproduced wholesale here, and no translation or pronunciation has been invented. The material belongs to the people who made it, and a bad copy is worse than none.
 
-What a reader can do with these sources is begin, and beginning is the point of a record.
+With these sources, anyone can begin.
 
 Writing has its own history here, and a recent one.
 
@@ -111,7 +111,7 @@ ELA को नारायण गुरुङसँगको परियोज�
 
 यी भाषा सिक्ने र अनुसन्धान गर्ने प्रमाणित बाटो हुन्, र यो सङ्ग्रहले शब्दकोश जस्ताको तस्तै दोहोर्‍याएको छैन, न काल्पनिक अनुवाद र उच्चारण-रेकर्डिङ बनाएको छ। त्यो संयम यही पुस्तकमा कर्मकाण्डी पाठमा लागू गरिएको जस्तै हो: सामग्री बनाउनेको हो, र नराम्रो प्रतिलिपि नभएकोभन्दा खराब हुन्छ।
 
-यी स्रोतले पाठकले गर्न सक्ने काम सुरु गर्नु हो, र सुरु गर्नु नै अभिलेखको उद्देश्य हो।
+यी स्रोतले जो कोहीलाई सुरु गर्न दिन्छ।
 
 लेखनको आफ्नै इतिहास छ, र त्यो नयाँ छ।
 
@@ -123,7 +123,7 @@ Translation Commons reports subsequent work on fonts, keyboards and trainer work
 
 Writing support enables messages, publications and learning materials, but literacy in a script is distinct from conversational fluency. A child may read Khema and not speak Tamu kyi, or speak it fluently and never learn the letters, and both situations are common enough that neither should be treated as the norm.
 
-The conventions of earlier documentation still matter for reading the language's research history, because the dictionaries and grammars were written in other systems, and a reader who knows only the new script will find the old books closed.
+The conventions of earlier documentation still matter for the language's research history, because the dictionaries and grammars were written in other systems, and someone who knows only the new script finds the old books closed.
 
 Whether any of this is passed on is a family decision before it is a policy one.
 
@@ -135,7 +135,7 @@ Translation Commons ले फन्ट, किबोर्ड र प्रश�
 
 लेखन-समर्थनले सन्देश, प्रकाशन र सिकाइ-सामग्री सम्भव बनाउँछ, तर लिपिको साक्षरता र संवादको धाराप्रवाह फरक कुरा हुन्। बालबालिकाले खेमा पढेर पनि तामु क्यि नबोल्न सक्छ, वा राम्ररी बोलेर अक्षर कहिल्यै नसिक्न सक्छ, र दुवै अवस्था यति सामान्य छन् कि कुनैलाई मानक मान्नु हुँदैन।
 
-पुराना अभिलेखका परम्परा भाषाको अनुसन्धान-इतिहास पढ्न अझै महत्त्वपूर्ण छन्, किनकि शब्दकोश र व्याकरण अरू प्रणालीमा लेखिएका थिए, र नयाँ लिपि मात्र जान्ने पाठकलाई पुराना किताब बन्द देखिन्छन्।
+पुराना अभिलेखका परम्परा भाषाको अनुसन्धान-इतिहास पढ्न अझै महत्त्वपूर्ण छन्, किनकि शब्दकोश र व्याकरण अरू प्रणालीमा लेखिएका थिए, र नयाँ लिपि मात्र जान्नेलाई पुराना किताब बन्द देखिन्छन्।
 
 यीमध्ये केही हस्तान्तरण हुन्छ कि भन्ने कुरा नीतिभन्दा पहिले परिवारको निर्णय हो।
 
@@ -221,7 +221,7 @@ Recording an elder telling a story, transcribing it slowly and asking about each
 
 The most successful community classes combine a fluent teacher, a consistent script and a reason to use the language outside the classroom — a song, a ceremony, a group chat. A language learned for a test is forgotten after the test; a language used to talk to somebody is kept.
 
-Which is where this chapter, and the book's account of the language, has to leave the reader: with a person to talk to.
+The language lives in the person who speaks it.
 
 ## [ne] परिपक्व उमेरमा सिक्नु
 
@@ -233,4 +233,4 @@ Which is where this chapter, and the book's account of the language, has to leav
 
 सबैभन्दा सफल सामुदायिक कक्षाले धाराप्रवाह शिक्षक, एकरूप लिपि र कक्षाबाहिर भाषा प्रयोग गर्ने कारण एकै ठाउँमा राख्छ — एउटा गीत, एउटा कर्म, एउटा समूह-च्याट। परीक्षाका लागि सिकेको भाषा परीक्षापछि बिर्सिन्छ; कसैसँग बोल्न सिकेको भाषा रहन्छ।
 
-यहीँ यो अध्याय, र भाषाबारेको पुस्तकको वर्णन, पाठकलाई छाड्नुपर्छ: बोल्ने एक जना मानिससँग।
+भाषा बोल्ने मानिससँगै बाँच्छ।
