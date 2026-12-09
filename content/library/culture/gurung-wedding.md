@@ -18,6 +18,7 @@ sources:
   - world
   - guide
   - museum-nepal
+  - macfarlane76
   - muluki-ain
   - civil-code
 sourceNote.pung: pp. 47–55, on the pung rite and its changes
@@ -26,6 +27,7 @@ sourceNote.pignede: ch. IX, pp. 223–246
 sourceNote.world: “Weddings”, pp. 223–231
 sourceNote.guide: pp. 8–10
 sourceNote.museum-nepal: the summary of Gurung marriage and betrothal
+sourceNote.macfarlane76: the kinship chapter, on cross-cousin marriage and clan exogamy
 sourceNote.muluki-ain: introduction and the marriage chapters, arts. 99–106
 sourceNote.civil-code: ss. 70–76, on consent, custom and registration
 titleEn: The wedding: pung, the bride's journey and the feast
@@ -41,6 +43,14 @@ Gurung sources describe marriage in three forms: *magi biwaha*, arranged by the 
 ## [ne] विवाहका तीन बाटो
 
 गुरुङ स्रोतले विवाहका तीन रूप बताउँछन्: परिवारले मिलाएर गरिने *मागी विवाह*; *चोरी विवाह*, अर्थात् भागेर वा प्रेम गरेर गरिने विवाह; र अर्काको श्रीमती लिएर क्षतिपूर्ति दिइने *जारी विवाह*। पुराना विवरणमा मागी विवाह सबैभन्दा प्रचलित र सबैभन्दा धेरै विधि गरिने रूप थियो, भागेर विवाह कम हुन्थ्यो तर मान्य थियो। अर्नेस्टिन म्याकह्युको फिल्डवर्क उद्धृत गर्दै स्ट्यान ममफोर्ड लेख्छन्, मागी विवाहमा युवतीलाई त्यो दिनसम्म भनिँदैनथ्यो, जब वरपक्ष आएर उनलाई लिएर जान्थे — नृवंश-विवरणले यसलाई नक्कली अपहरण भन्छ। गोर्खाको बेनीगाउँमा गरिएको अध्ययनले पछि प्रेम विवाह नै सामान्य रूप बनेको पाएको छ, र आफन्तमार्फत बाबुआमालाई अनौपचारिक रूपमा खबर गरिन्छ। यी कुनै पनि कुराले हरेक परिवारलाई वर्णन गर्दैनन्, र अहिले कसरी विवाह गर्नुपर्छ भन्ने नियम पनि दिँदैनन्।
+
+## [en] Whom a Gurung could marry
+
+The system had two rules and one argument. Gurungs married Gurungs, and inside that a person married outside their own clan: the *thar* was exogamous, and the ban reached parallel kin, the children of two brothers or of two sisters. Cross-cousins were the other case. Pignède reports that a man could marry either his mother's brother's daughter or his father's sister's daughter, that he usually chose the mother's brother's daughter when he married a cousin, and that no rule forced him to marry a cousin at all. Macfarlane, reading the same material, argues the system was more symmetrical than that, with marriages to the father's sister's children happening just as often, and Glover found no expressed preference in the Ghachok area. Later village work records the practice fading: the Benigaon study found cross-cousin marriage known but suspended there for two decades. Outside the kin rules stood marriages to other groups, which the 1854 law classified as a different kind of union again.
+
+## [ne] गुरुङले कसलाई बिहे गर्न सक्थे
+
+व्यवस्थाका दुई नियम र एउटा बहस थियो। गुरुङले गुरुङसँगै बिहे गर्थे, र त्यभित्र आफ्नै कुल बाहिर: *थर* बहिर्विवाही थियो, र त्यो रोक दुई दाजु वा दुई दिदीबहिनीका छोराछोरीसम्म पनि पुग्थ्यो। मामा-छोरी र फुपू-छोरा अर्को कुरा थिए। पिन्येद लेख्छन्, पुरुषले मामाकी छोरी वा फुपूकी छोरी दुवैसँग बिहे गर्न सक्थे, नातेदारसँग बिहे गर्दा प्रायः मामाकी छोरी रोज्थे, तर नातेदारसँगै बिहे गर्नुपर्ने कुनै नियम थिएन। त्यही सामग्री पढेर म्याकफर्लेन भन्छन्, व्यवस्था पिन्येदले भनेजति एकतर्फी थिएन र फुपूका छोराछोरीसँग पनि उत्तिकै बिहे हुन्थे; घाचोक क्षेत्रमा ग्लोभरले त्यस्तो कुनै रोजाइ व्यक्त गरेको पाएनन्। पछिको गाउँ अध्ययनले यो चलन घट्दै गएको लेख्छ: बेनीगाउँमा मामा-छोरी विवाह चिनिन्छ तर दुई दशकदेखि भएको छैन। नाताका यी नियमबाहिर अरू समूहसँग हुने विवाह पर्थे, जसलाई सन् १८५४ को कानुनले फरक किसिमको सम्बन्ध मान्यो।
 
 ## [en] Betrothal: the pung
 
