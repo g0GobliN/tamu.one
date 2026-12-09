@@ -702,5 +702,21 @@
     "year": "Undated · consulted December 2026",
     "url": "https://globalrecordings.net/en/language/4159",
     "kind": "Audio recordings"
+  },
+  {
+    "id": "temple-goth",
+    "author": "M. L. Temple",
+    "title": "The ruins of Khola Songbre (European Bulletin of Himalayan Research 5)",
+    "year": "1993",
+    "url": "https://linguae.weebly.com/uploads/3/6/5/7/3657496/temple_m_l_1993_ebhr_no_5_pp_43-48.pdf",
+    "kind": "Field note"
+  },
+  {
+    "id": "shrestha-lamjung",
+    "author": "Milan K. Shrestha",
+    "title": "Smallholders, Mountain Agriculture and Land Change in Lamjung District, Nepal (PhD dissertation, University of Georgia)",
+    "year": "2007",
+    "url": "https://openscholar.uga.edu/nanna/record/13054/files/shrestha_milan_k_200708_phd.pdf",
+    "kind": "Doctoral dissertation"
   }
 ]

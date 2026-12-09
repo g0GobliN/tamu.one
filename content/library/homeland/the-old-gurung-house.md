@@ -19,6 +19,8 @@ sources:
   - world
   - rising-nepal-barpak
   - nepali-times-laprak
+  - temple-goth
+  - shrestha-lamjung
 sourceNote.pignede: ch. V, “The House” and “The Fire”, pp. 68–76
 sourceNote.guide: pp. 5–6, on building materials and the use of the storeys
 sourceNote.macfarlane76: ch. 6, “Capital assets”, and the table of house types
@@ -26,6 +28,8 @@ sourceNote.bista: the Gurung chapter, on the shape and clustering of village hou
 sourceNote.world: the sections on building, thatching and returning to the villages
 sourceNote.rising-nepal-barpak: the count of rebuilt houses in Barpak
 sourceNote.nepali-times-laprak: the report on the replacement village at Gupsipakha
+sourceNote.temple-goth: the stone base, stakes and bamboo mats of a herder's shelter
+sourceNote.shrestha-lamjung: the herding calendar and the loads of butter and cheese carried home
 titleEn: The old Gurung house: mud, stone and the fire that never went out
 summaryEn: How a Gurung house was built and lived in before concrete — the grain storey, the hearth, the rites, and what changed after 1950.
 titleNe: पुरानो गुरुङ घर: माटो, ढुङ्गा र कहिल्यै ननिभ्ने आगो
@@ -50,11 +54,27 @@ Nearly every account notes the same arrangement. The household cooks, eats and s
 
 ## [en] Cattle next door, not underneath
 
-A common description puts the animals on the ground floor and the family above. The ethnography is more careful. Cattle were kept in sheds built beside the living house, or in the ground level of a stone annex that also held firewood; buffaloes were often tethered to stakes outside overnight. The grain sat above the family, not above the cattle. Houses stood on flat terraces, following the contour, with the hillside at their back and the door opening towards the valley. Local studies report that the houses at Sikles face east. Kin built beside kin, and a *nasa* could be a hamlet of a few houses or a settlement of several hundred.
+A common description puts the animals on the ground floor and the family above. The ethnography is more careful. In the two-storey stone house Pignède describes, the lower part held firewood, and buffaloes and oxen were sheltered there during the monsoon; the family lived on the floor above, with the grain in the loft. Other cattle stood in sheds beside the living house, in the ground level of a stone annex, or were tethered to stakes outside overnight. Wherever the byre sat, the grain stayed above the family, not above the animals. Houses stood on flat terraces, following the contour, with the hillside at their back and the door opening towards the valley. Local studies report that the houses at Sikles face east. Kin built beside kin, and a *nasa* could be a hamlet of a few houses or a settlement of several hundred.
 
 ## [ne] गाईभैँसी छेउमा, तल होइन
 
-सामान्य वर्णनले जनावर तल्लो तला र परिवार माथि भन्ने गर्छ। नृवंश-विवरण अझ सतर्क छ। गाईभैँसी बस्ने घरको छेउमा बनेको गोठमा, वा दाउरा पनि राखिने ढुङ्गाको थप भवनको तल्लो तलामा राखिन्थे; भैँसी प्रायः रातभर बाहिरै खोटामा बाँधिन्थे। अन्न परिवारमाथि थियो, गाईभैँसीमाथि होइन। घर समतल टारोमा, जमिनको ढाँचा पछ्याउँदै बन्थे — पछाडि डाँडा र अगाडि खोल्सातिर ढोका खुल्ने गरी। सिक्लेसमा घरहरू पूर्व फर्केर बनेका छन् भन्ने स्थानीय अध्ययनले देखाउँछ। नातेदारले नातेदारको छेउमा घर बनाउँथे, र *नासा* भन्नाले केही घरको टोल वा सयौँ घरको बस्ती दुवै बुझिन्थ्यो।
+सामान्य वर्णनले जनावर तल्लो तला र परिवार माथि भन्ने गर्छ। नृवंश-विवरण अझ सतर्क छ। पिन्येदले वर्णन गरेको दुइतले ढुङ्गाको घरमा तल्लो भागमा दाउरा राखिन्थ्यो, र वर्षायाममा भैँसी तथा गोरु त्यहीँ बास्थे; परिवार त्यसभन्दा माथिको तलामा बस्थ्यो र अन्न चिल्लामा। अरू गाईभैँसी घरको छेउमा बनेको गोठमा, वा दाउरा पनि राखिने ढुङ्गाको थप भवनको तल्लो तलामा राखिन्थे, वा रातभर बाहिरै खोटामा बाँधिन्थे। गोठ जहाँ भए पनि अन्न परिवारमाथि थियो, जनावरमाथि होइन। घर समतल टारोमा, जमिनको ढाँचा पछ्याउँदै बन्थे — पछाडि डाँडा र अगाडि खोल्सातिर ढोका खुल्ने गरी। सिक्लेसमा घरहरू पूर्व फर्केर बनेका छन् भन्ने स्थानीय अध्ययनले देखाउँछ। नातेदारले नातेदारको छेउमा घर बनाउँथे, र *नासा* भन्नाले केही घरको टोल वा सयौँ घरको बस्ती दुवै बुझिन्थ्यो।
+
+## [en] Racks, shelves and sacks
+
+What the house held was as practical as its walls. Maize was dried indoors: Pignède records the best cobs tied in bunches of six and hung on strips of wood fixed under the ground-floor ceiling, or outside on long bamboo poles. Above the fire a wooden rack carried meat and fish for smoking, small quantities of grain and the tools that had to stay dry; shelves along the walls held brass dishes and jugs, and the large pots and baskets for grain, water, oil and millet spirit stood on the floor. The two-storey stone house also kept the *kuni*, the wooden device for husking rice, on its ground floor, and the loft above held straw, implements and, in a rich lama's house, a small shrine room of its own.
+
+## [ne] पिर्का, ताक र बोरा
+
+घरभित्र राखिने कुरा गारोजत्तिकै व्यवहारिक थिए। मकै घरभित्रै सुकाइन्थ्यो: पिन्येदले सबैभन्दा राम्रा घोगा छ-छको बुच्चामा बाँधेर तल्लो तलाको सिलिङमुनि टाँसिएका काठका पट्टीमा झुन्ड्याइने, वा बाहिर लामो बाँसको डोरीमा राखिने लेख्छन्। चुलोमाथिको काठको पिर्काले मासु र माछा धुवाँमा राख्न, थोरै अन्न र सुख्खा राख्नुपर्ने औजार राख्न काम गर्थ्यो; भित्ताभरि पित्तलका थाल र जग राखिन्थे, र अन्न, पानी, तेल र कोदोको रक्सीका ठूला भाँडा तथा डालो भुइँमै रहन्थे। दुइतले ढुङ्गाको घरमा धान कुट्ने काठको *कुनी* पनि तल्लो तलामा हुन्थ्यो, र माथिल्लो चिल्लामा पराल, औजार र धनी लामाको घरमा सानो गुम्बा कोठा पनि।
+
+## [en] The house at the pasture
+
+Cattle that left the village did not leave the household. In April the herds went up to the high pastures, where the melting snow opens grazing the village cannot offer, and the herders built temporary camps and stayed for the summer months, coming down again in October and November. The shelter was a *goth*; the summer pasture itself is *bugani* in Gurung. It was not a house. A goth was a stone base with stakes for rafters, covered with bamboo mats that the herder carried from one pasture to the next, which is why it could be taken down and put up again in a day. Milk was turned into butter and cheese at the camp and carried back to the village in loads. Pignède records a festival in Mangsir, Gairu, for the animals and for the sheds where the cattle lived outside the village: the herding year had rites of its own, kept apart from the house.
+
+## [ne] खर्कको घर
+
+गाउँ छाडेर जाने गाईभैँसी घरपरिवार छाडेर जाँदैनथे। वैशाखमा बथान उच्च खर्कमा जान्थ्यो, जहाँ हिउँ पग्लिएर गाउँले दिन नसक्ने चरण पाइन्छ, र गोठालाले अस्थायी बस्ती बनाएर वर्षायामभर बस्थे, असोज–कात्तिकतिर फेरि तल झर्थे। आश्रयलाई *गोठ* भनिन्थ्यो; खर्कलाई गुरुङमा *बुगानी* भनिन्छ। त्यो घर थिएन। गोठ ढुङ्गाको आधारमा काठका डाँडा गाडेर, गोठालोले खर्कैपिच्छे बोकेर हिँड्ने बाँसको चटाईले छाइन्थ्यो, त्यसैले एक दिनमा भत्काएर फेरि उभ्याउन सकिन्थ्यो। गोठमै दूधबाट नौनी र छुर्पी बनाइन्थ्यो र भारी बोकेर गाउँ फर्काइन्थ्यो। पिन्येदले मंसिरमा गाईभैँसी र गाउँबाहिरका गोठका लागि मनाइने *गाइरु* पर्व लेख्छन्: गोठालोको वर्षको आफ्नै विधि थियो, घरको विधिभन्दा अलग।
 
 ## [en] Building together, and asking first
 
