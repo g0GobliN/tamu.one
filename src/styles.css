@@ -3771,66 +3771,6 @@ html[lang="ne"] .collection-number {
   text-decoration: underline;
 }
 
-/* ---------- Citation panel ---------- */
-.cite-panel {
-  max-width: 42rem;
-  margin-top: 1rem;
-  padding: 1rem 1.1rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--card);
-}
-.cite-panel p {
-  margin: 0.4rem 0 0.9rem;
-  font-size: 0.9rem;
-  line-height: 1.7;
-  overflow-wrap: anywhere;
-}
-.cite-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-/* ---------- Reading size ---------- */
-.reading-size {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.1rem;
-  padding: 0.1rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-}
-.reading-size button {
-  padding: 0.3rem 0.5rem;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--muted-foreground);
-  font-family: inherit;
-  font-size: 0.78rem;
-  line-height: 1;
-  cursor: pointer;
-}
-.reading-size button:hover:not(:disabled) {
-  background: var(--muted);
-  color: var(--foreground);
-}
-.reading-size button:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-.reading-size .reading-size-reset {
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
-}
-html[data-reading-size="sm"] .reading-body {
-  font-size: 1rem;
-}
-html[data-reading-size="lg"] .reading-body {
-  font-size: 1.32rem;
-}
-
 /* ---------- Recently reviewed ---------- */
 .recent-list {
   display: grid;

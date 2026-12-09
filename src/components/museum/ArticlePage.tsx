@@ -7,7 +7,6 @@ import {
   Clock,
   Link2,
   Printer,
-  Quote,
   Search,
   X,
 } from "lucide-react";
@@ -21,13 +20,11 @@ import { sources } from "@/data/heritage";
 import { getMedia } from "@/data/media";
 import { pathFor } from "@/i18n/locales";
 import { absoluteUrl } from "@/lib/seo";
-import { buildCitation } from "@/lib/citation";
 import { bookParts, bookPlace, bookSlugs } from "@/data/book";
 import { localizeMedia } from "@/i18n/media-ne";
 import { ArticleCard } from "./ArticleCard";
 import { AppLink } from "./AppLink";
 import { MediaFigure } from "./MediaFigure";
-import { ReadingSize } from "./ReadingSize";
 import { SaveChapter } from "./SaveChapter";
 
 const BOLD_ITALIC = /(\*\*[^*]+\*\*|_[^_]+_)/g;
@@ -182,16 +179,12 @@ export function ArticlePage({ slug }: { slug: string }) {
   const [query, setQuery] = useState("");
   const [progress, setProgress] = useState(0);
   const [pickerOpen, setPickerOpen] = useState(false);
-  const [citeOpen, setCiteOpen] = useState(false);
-  const [citeCopied, setCiteCopied] = useState(false);
   const pickerRef = useRef<HTMLDivElement>(null);
   const pickerButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     setQuery("");
     setPickerOpen(false);
-    setCiteOpen(false);
-    setCiteCopied(false);
   }, [slug]);
 
   // The chapter list closes the way a menu should: outside click, or Escape back to its button.
@@ -212,16 +205,6 @@ export function ArticlePage({ slug }: { slug: string }) {
       document.removeEventListener("keydown", closeOnEscape);
     };
   }, [pickerOpen]);
-
-  // The citation panel closes on Escape, the same way the chapter menu does.
-  useEffect(() => {
-    if (!citeOpen) return;
-    const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setCiteOpen(false);
-    };
-    document.addEventListener("keydown", closeOnEscape);
-    return () => document.removeEventListener("keydown", closeOnEscape);
-  }, [citeOpen]);
 
   useEffect(() => {
     const onScroll = () => {
@@ -293,24 +276,6 @@ export function ArticlePage({ slug }: { slug: string }) {
   )}&body=${encodeURIComponent(
     `${a.title}\n${absoluteUrl(pathFor(locale, `/library/${a.slug}`))}\n\n`,
   )}`;
-
-  const citation = buildCitation({
-    title: a.title,
-    url: absoluteUrl(pathFor(locale, `/library/${a.slug}`)),
-    reviewed: a.reviewed,
-    locale,
-    archive: ui.article.citeArchive,
-    accessedLabel: ui.article.citeAccessed,
-  });
-
-  const copyCitation = async () => {
-    try {
-      await navigator.clipboard.writeText(citation);
-      setCiteCopied(true);
-    } catch {
-      setCiteCopied(false);
-    }
-  };
 
   return (
     <main id="main-content" tabIndex={-1} className="article-page">
@@ -407,40 +372,9 @@ export function ArticlePage({ slug }: { slug: string }) {
             <Button variant="ghost" size="sm" onClick={() => window.print()}>
               <Printer size={14} /> {ui.article.print}
             </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => setCiteOpen((open) => !open)}
-              aria-expanded={citeOpen}
-              aria-controls="cite-panel"
-            >
-              <Quote size={14} /> {ui.article.cite}
-            </Button>
-            <ReadingSize />
             <SaveChapter slug={a.slug} />
           </div>
         </header>
-
-        {citeOpen && (
-          <div
-            className="cite-panel"
-            id="cite-panel"
-            role="region"
-            aria-label={ui.article.citeTitle}
-          >
-            <span className="eyebrow">{ui.article.citeTitle}</span>
-            <p>{citation}</p>
-            <div className="cite-actions">
-              <Button size="sm" onClick={copyCitation}>
-                {citeCopied ? <Check size={14} /> : <Quote size={14} />}
-                {citeCopied ? ui.article.citeCopied : ui.article.citeCopy}
-              </Button>
-              <Button size="sm" variant="ghost" onClick={() => setCiteOpen(false)}>
-                {ui.article.citeClose}
-              </Button>
-            </div>
-          </div>
-        )}
 
         {photo && (
           <figure className="article-cover">
