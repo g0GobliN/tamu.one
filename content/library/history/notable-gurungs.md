@@ -27,7 +27,7 @@ summaryNe: नेपाल, बेलायत र भारतको फरा�
 
 ## [en] Why a list of names matters
 
-Most Gurung history is the history of ordinary families: farmers, herders, mothers, soldiers and ritual specialists whose names are remembered only in their villages. A few people became known far beyond the hills. Their stories help readers see how Tamu lives connect to the history of Nepal, Britain, India and beyond — and they also show which kinds of achievement the wider world chose to notice. Soldiers were decorated and written about; women who held households together for decades of separation were not. This page names both where the record allows, and it says plainly where the record is thin.
+Most Gurung history is the history of ordinary families: farmers, herders, mothers, soldiers and ritual specialists whose names are remembered only in their villages. A few people became known far beyond the hills. Their stories show how Tamu lives connect to the history of Nepal, Britain, India and beyond — and which kinds of achievement the wider world chose to notice. Soldiers were decorated and written about; women who held households together for decades of separation were not. This page names both where the record allows, and it says plainly where the record is thin.
 
 ## [ne] नामको सूची किन महत्त्वपूर्ण छ
 
@@ -87,7 +87,7 @@ Gurung teachers, social workers, politicians and organisers built schools, villa
 
 ## [en] A list still being written
 
-This page names only a few people. Families and communities hold many more stories of leaders, healers, singers, soldiers, traders and pioneers, especially women whose work was rarely written down: the wives who ran households through decades of military separation, the mothers who sent sons to Bombay and the Gulf, the teachers who kept weekend language classes alive in Aldershot and Hong Kong. These are exactly the stories the archive hopes to collect, and the standard is the one Dilmaya Gurung's record sets: a life does not have to be famous to be worth documenting in full.
+This page names only a few people. Families and communities hold many more stories of leaders, healers, singers, soldiers, traders and pioneers, especially women whose work was rarely written down: the wives who ran households through decades of military separation, the mothers who sent sons to Bombay and the Gulf, the teachers who kept weekend language classes alive in Aldershot and Hong Kong. These are the stories that remain to be collected, and the standard is the one Dilmaya Gurung's record sets: a life does not have to be famous to be worth documenting in full.
 
 ## [ne] अझ लेखिँदै गरेको सूची
 

@@ -27,18 +27,18 @@ sources:
 titleEn: What the ethnographers actually argued
 summaryEn: Bista, Pignède, Höfer, Messerschmidt and Mumford are cited everywhere in writing about Gurungs, often for conclusions they did not reach. This chapter sets out what each of them studied, what they claimed, where they disagreed and why it still matters.
 titleNe: नृवंशविद्हरूले वास्तवमा के तर्क गरे
-summaryNe: बिष्ट, पिग्नेड, हेफर, मेसर्समिट र ममफोर्डलाई गुरुङबारेको लेखाइमा जताततै उद्धृत गरिन्छ — प्रायः तिनले नपुर्‍याएको निष्कर्षका लागि। यो अध्यायले हरेकले के अध्ययन गरे, के दाबी गरे, कहाँ असहमत भए र त्यो किन अझै महत्त्वपूर्ण छ भन्ने राख्छ।
+summaryNe: बिष्ट, पिग्नेड, हेफर, मेसर्समिट र ममफोर्डलाई गुरुङबारेको लेखाइमा जताततै उद्धृत गरिन्छ — प्रायः तिनले नपुर्‍याएको निष्कर्षका लागि। तिनले के अध्ययन गरे, के दाबी गरे र कहाँ असहमत भए भन्ने जान्नु अझै महत्त्वपूर्ण छ।
 ---
 
 ## [en] Why a chapter about the writers
 
 In 1958 a young French anthropologist stepped off the bus at the western end of the Gurung homeland, walked up to a village called Mohoriya, and stayed for five months. He was twenty-six. He died before he could revise what he wrote, and the book he left behind is still the one every later writer on Gurungs has to argue with.
 
-His name was Bernard Pignède, and he is one of the reasons this chapter exists. Between 1958 and the present the Gurungs have been studied by a French structuralist, a Nepali national surveyor, an Austrian-born legal historian, an American ecological anthropologist, a reflexive ethnographer of religion, a Cambridge demographer and a Finnish musicologist, among others. That density is a gift: a reader can compare accounts, set one against another, and watch interpretations change.
+His name was Bernard Pignède. Between 1958 and the present the Gurungs have been studied by a French structuralist, a Nepali national surveyor, an Austrian-born legal historian, an American ecological anthropologist, a reflexive ethnographer of religion, a Cambridge demographer and a Finnish musicologist, among others. That density is a gift: a reader can compare accounts, set one against another, and watch interpretations change.
 
-It is also a hazard. Writers on Gurungs routinely cite Pignède for the four-jat model, Bista for the clan lists, Höfer for caste and Messerschmidt for village change, often without noticing that these authors were answering different questions, working in different places and disagreeing with one another. A quotation lifted from its argument becomes a fact; a fact repeated often enough becomes a tradition. This chapter tries to put the arguments back.
+It is also a hazard. Writers on Gurungs routinely cite Pignède for the four-jat model, Bista for the clan lists, Höfer for caste and Messerschmidt for village change, often without noticing that these authors were answering different questions, working in different places and disagreeing with one another. A quotation lifted from its argument becomes a fact; a fact repeated often enough becomes a tradition. The arguments are worth putting back.
 
-The order is roughly chronological, and the question asked of each writer is the same: what did they set out to explain, what did they find, and what did they get wrong or leave out? The answer is not a scorecard. Every one of these works is still useful, and every one has to be read with its limits in view. Start with the book that most readers met first, the one that gave them the names.
+The writers are taken in rough chronological order, and each is asked the same question: what did they set out to explain, what did they find, and what did they get wrong or leave out? The answer is not a scorecard. Every one of these works is still useful, and every one has to be read with its limits in view. The first is the book most readers met first, the one that gave them the names.
 
 ## [en] Bista, 1967: the book everyone borrowed from
 
@@ -54,7 +54,7 @@ Bernard Pignède carried out his fieldwork among Gurungs in 1958, spending seven
 
 The book is the first extended study of Gurung society, and it set the agenda for everything that followed. Pignède described clan organisation, kinship, marriage, the ritual specialists, the annual cycle and the material life of the villages. He took the four-jat scheme seriously and built a structural argument on it — structural in the simple sense that he looked for the pattern underneath the customs: two priestly clans, lama and lamechane, set against two chiefly clans, ghale and ghotane. The elegance of that model is one reason it travelled so widely.
 
-The other reason is that Pignède recorded the evidence against it. Marriage rules in the central and eastern areas did not fit, the pai clan implied more than four clans, no informant could give a complete list of the sixteen, and some offered ku-gi, nine, instead. A reader who cites Pignède for the four-fold structure without citing his doubts is quoting half the book. His work is best understood as a structural hypothesis offered with unusual honesty about its own difficulties — and that honesty is what makes the book usable. It also sets up the objection the next writer would make: if the model is a pattern rather than a practice, what happens when you watch a village actually arrange a marriage?
+The other reason is that Pignède recorded the evidence against it. Marriage rules in the central and eastern areas did not fit, the pai clan implied more than four clans, no informant could give a complete list of the sixteen, and some offered ku-gi, nine, instead. Citing Pignède for the four-fold structure without his doubts quotes half the book. His work is best understood as a structural hypothesis offered with unusual honesty about its own difficulties — and that honesty is what makes the book usable. It also sets up the objection the next writer would make: if the model is a pattern rather than a practice, what happens when you watch a village actually arrange a marriage?
 
 ## [en] Höfer, 1979: the law behind the label
 
@@ -78,7 +78,7 @@ Stan Royal Mumford's _Himalayan Dialogue: Tibetan Lamas and Gurung Shamans in Ne
 
 The book changed the study of Gurung religion in three ways. It made the relationship between Buddhism and the older shamanic tradition a central question rather than a footnote. It showed that the northern villages, long ignored by researchers working in the south, had a distinctive religious history. And it demonstrated that a reflexive, dialogic ethnography could be written about a Himalayan community without turning the community into an object. Its companion volume, _Spirit Possession and Soul Guidance in a Gurung Death Rite_ (1989), gives a close description of the ritual sequence the larger book interprets.
 
-Mumford's limits are those of his method and his location. Gyasumdo is not representative of the whole homeland, and the dialogue he records is shaped by the particular history of the northern corridor. A reader should not generalise his account of lama–shaman relations to villages in Kaski or Lamjung without checking. But he left the field with a question it had not asked before, one that a different kind of researcher could answer with numbers instead of dialogue: how much of this life had already changed, and when?
+Mumford's limits are those of his method and his location. Gyasumdo is not representative of the whole homeland, and the dialogue he records is shaped by the particular history of the northern corridor. His account of lama–shaman relations should not be generalised to villages in Kaski or Lamjung without checking. But he left the field with a question it had not asked before, one that a different kind of researcher could answer with numbers instead of dialogue: how much of this life had already changed, and when?
 
 ## [en] The Cambridge project: counting a village across fifty years
 
@@ -114,11 +114,11 @@ And cite Gurung scholars as scholars, not as native informants. Mani Raj Gurung'
 
 सन् १९५८ मा एक कान्छा फ्रेन्च नृवंशविद् मातृभूमिको पश्चिमी छेउमा बसबाट ओर्लिए, मोहोरिया भन्ने गाउँसम्म हिँडे, र पाँच महिना बसे। उनी छब्बीस वर्षका थिए। आफूले लेखेको कुरा सुधार्न नपाई उनको मृत्यु भयो, र उनले छोडेको पुस्तक अझै त्यही हो जससँग पछिका हरेक गुरुङ-लेखकले बहस गर्नुपर्छ।
 
-उनको नाम बर्नार्ड पिग्नेड थियो, र यो अध्याय हुनुका कारणमध्ये उनी एक हुन्। सन् १९५८ देखि आजसम्म गुरुङको अध्ययन एक फ्रेन्च संरचनावादी, एक नेपाली राष्ट्रिय सर्वेक्षक, अस्ट्रियामा जन्मेका कानुन-इतिहासकार, एक अमेरिकी पारिस्थितिक नृवंशविद्, धर्मका आत्मचिन्तक नृवंशविद्, क्याम्ब्रिजका जनसाङ्ख्यिकविद् र फिनल्यान्डकी सङ्गीतविद्ले गरेका छन्। त्यो घनत्व वरदान हो: पाठकले विवरण तुलना गर्न, एकलाई अर्कोसँग जाँच्न र व्याख्या कसरी बदलियो देख्न सक्छ।
+उनको नाम बर्नार्ड पिग्नेड थियो। सन् १९५८ देखि आजसम्म गुरुङको अध्ययन एक फ्रेन्च संरचनावादी, एक नेपाली राष्ट्रिय सर्वेक्षक, अस्ट्रियामा जन्मेका कानुन-इतिहासकार, एक अमेरिकी पारिस्थितिक नृवंशविद्, धर्मका आत्मचिन्तक नृवंशविद्, क्याम्ब्रिजका जनसाङ्ख्यिकविद् र फिनल्यान्डकी सङ्गीतविद्ले गरेका छन्। त्यो घनत्व वरदान हो: पाठकले विवरण तुलना गर्न, एकलाई अर्कोसँग जाँच्न र व्याख्या कसरी बदलियो देख्न सक्छ।
 
 यो जोखिम पनि हो। गुरुङबारे लेख्नेहरूले पिग्नेडलाई चार जात मोडेलका लागि, बिष्टलाई क्ले-सूचीका लागि, हेफरलाई जातका लागि र मेसर्समिटलाई गाउँ-परिवर्तनका लागि नियमित उद्धृत गर्छन्, प्रायः यी लेखक फरक प्रश्नको उत्तर दिँदै थिए, फरक ठाउँमा काम गर्दै थिए र एक-अर्कासँग असहमत थिए भन्ने नदेखी। सन्दर्भबाट झिकिएको उद्धरण तथ्य बन्छ, र धेरै दोहोरिएको तथ्य परम्परा बन्छ। यो अध्याय तर्क फर्काउन खोज्छ।
 
-क्रम मोटामोटी कालक्रमिक छ, र हरेक लेखकका लागि सोध्ने प्रश्न एउटै छ: उनले के व्याख्या गर्न खोजे, के भेटे, र के गलत गरे वा छाडे? उत्तर अङ्कतालिका होइन। यी सबै काम उपयोगी छन्, र सबैलाई तिनका सीमासहित पढ्नुपर्छ। सुरु गरौँ त्यो पुस्तकबाट जो धेरै पाठकले पहिले भेटे, र जसले तिनलाई नाम दियो।
+क्रम मोटामोटी कालक्रमिक छ, र हरेक लेखकका लागि सोध्ने प्रश्न एउटै छ: उनले के व्याख्या गर्न खोजे, के भेटे, र के गलत गरे वा छाडे? उत्तर अङ्कतालिका होइन। यी सबै काम उपयोगी छन्, र सबैलाई तिनका सीमासहित पढ्नुपर्छ। पहिलो त्यो पुस्तक हो जो धेरै पाठकले पहिले भेटे, र जसले तिनलाई नाम दियो।
 
 ## [ne] बिष्ट, १९६७: राष्ट्रिय सङ्ग्रह
 

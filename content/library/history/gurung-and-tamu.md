@@ -28,7 +28,7 @@ Anyone who has filled in a Nepali form and then stood in a ritual has lived the 
 
 Neither name is a mistake, and neither is a translation of the other. Gurung belongs to Nepali, and through Nepali to English: it is the name the state writes down, the name in the census tables, the name on the regimental roll. Tamu belongs to the community's own speech, to its organisations, and increasingly to its public voice. The two have coexisted for so long that treating them as a succession — as though one replaced the other on a date that could be looked up — loses the thing that matters. People describe themselves according to where they are, who is asking and what the paper in front of them requires. The same person can be Gurung at the bank and Tamu at a Lhosar committee meeting without feeling any contradiction at all.
 
-That double life is the first thing this book has to explain, because everything that follows — clans, origins, rituals, migration — is described by people who move between the two names daily. And the double life is not only a Nepali story. It travels.
+The double life explains much that follows, because clans, origins, rituals and migration belong to people who move between the two names daily. And the double life is not only a Nepali story. It travels.
 
 The convention of writing one name and bracketing the other is not peculiar to this community; anthropologists use it whenever a people's own name differs from the one recorded by the state. What makes the Gurung case distinctive is how long both names have been in simultaneous use, and how little either has been able to displace the other. A name that only existed on forms would have faded; a name that only existed in ritual would never have reached the census. Both reached both places, which is why the brackets are still needed.
 
@@ -56,7 +56,7 @@ Belonging survives distance, but it does not survive unchanged. In Britain, Flor
 
 Family connections mattered. So did ancestral places, language and ritual. But they did not matter in the same combination for every household, and they did not matter in the same way for every generation. People who share a surname might keep different festivals, speak different languages at the kitchen table, and disagree — politely, and then less politely — about what a Tamu organisation in Britain is actually for. One family's Lhosar is a temple visit and a meal; another's is a rented hall, a stage and three hundred people.
 
-That looseness is not a failure of identity. It is what identity looks like when it is carried by people rather than stored in a definition. A community that lives in a village can leave the details to the village; a community scattered across Rushmoor, Reading and Kathmandu has to decide, household by household, what to keep and how. Which is why this book says "many" where it could say "the", and why the next section is a warning about reading it.
+That looseness is not a failure of identity. It is what identity looks like when it is carried by people rather than stored in a definition. A community that lives in a village can leave the details to the village; a community scattered across Rushmoor, Reading and Kathmandu has to decide, household by household, what to keep and how. Hence "many" where another writer might say "the"; the next section explains why.
 
 Her setting matters for how the finding should be read. Rushmoor, the Hampshire district that includes Aldershot, is a garrison town with a Gurkha presence going back decades, and the community she studied lives with British institutions — schools, councils, temples, the army — in a way that a community in Hong Kong or Sikkim does not. The thesis is therefore a careful account of one diaspora situation, not a template for all of them, and it is used here for what it shows about the mechanics of belonging rather than for numbers.
 
@@ -74,11 +74,11 @@ Her setting matters for how the finding should be read. Rushmoor, the Hampshire 
 
 This introduction does not propose one universal model of Tamu identity, and it would be dishonest to pretend that one exists. Community accounts and historical records are read alongside each other here, with attention to region, generation and the situation in which an ethnic name is used. A family in Lamjung, a family in Rushmoor and a family in Sikkim may share a clan and disagree about almost everything else — about which festivals matter, which language children should learn first, and whether the community's future lies in the hills or in the cities.
 
-Where the sources disagree, the disagreement stays visible rather than being smoothed into a sentence that pleases everyone. That is a deliberate choice, and it costs something: a reader who wants a single clean answer will not always get one. What they will get instead is the state of the evidence, which is more useful, and which is the only honest way to write about a community this large and this spread out.
+Where the sources disagree, the disagreement stays visible rather than being smoothed into a sentence that pleases everyone. A single clean answer is not always available. The state of the evidence is more useful, and it is the only honest way to write about a community this large and this spread out.
 
 The first disagreement is the name itself — and it is older than any of the others.
 
-For a reader this has a practical consequence. You will meet hedges in this book — "in some villages", "the sources disagree", "this cannot be dated" — and they are not evasion. They are the places where the evidence genuinely stops, and marking them is what allows the rest of the account to be trusted. A book that smoothed every uncertainty into a confident sentence would read more smoothly and teach less.
+The account therefore hedges — "in some villages", "the sources disagree", "this cannot be dated" — and they are not evasion. They are the places where the evidence genuinely stops, and marking them is what allows the rest of the account to be trusted. A book that smoothed every uncertainty into a confident sentence would read more smoothly and teach less.
 
 ## [ne] व्याख्याबारे एउटा टिप्पणी
 

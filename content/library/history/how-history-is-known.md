@@ -47,7 +47,7 @@ From the eighteenth century, Nepali government documents, legal codes and Britis
 
 ## [en] Research and community writing
 
-Anthropologists such as Macfarlane, Pettigrew and Harrison worked with Gurung villages over many decades, and Gurung scholars now write much of the new history. This library labels each article by type of evidence so readers can see where knowledge comes from.
+Anthropologists such as Macfarlane, Pettigrew and Harrison worked with Gurung villages over many decades, and Gurung scholars now write much of the new history. Each article states its type of evidence, so the origin of the knowledge stays visible.
 
 ## [ne] अनुसन्धान र सामुदायिक लेखन
 

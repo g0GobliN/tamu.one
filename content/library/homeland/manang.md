@@ -29,7 +29,7 @@ The funeral is also a lesson in how a small community absorbs a death. In a vill
 
 The rite is also an economic event in a place where cash is scarce and obligations are not. Grain, livestock, cloth and labour move between households during the days of the funeral, and the movement is remembered. A family that receives help now will be expected at the next death, and the account of who gave what is kept in memory rather than on paper.
 
-What the account cannot tell you is how typical the funeral was. A household with means stages a larger rite than a poor one; a death in winter may be handled differently from a death before the harvest; a family with kin in Kathmandu may have more lamas and fewer shamans than a family without. Mumford describes what he saw, carefully, and a reader should take it as a description rather than a norm.
+What the account cannot tell you is how typical the funeral was. A household with means stages a larger rite than a poor one; a death in winter may be handled differently from a death before the harvest; a family with kin in Kathmandu may have more lamas and fewer shamans than a family without. Mumford describes what he saw; it is a description, not a norm.
 
 ## [ne] स्थानीय विवरणबाट सुरु
 
@@ -43,7 +43,7 @@ Mumford को गुरुङ मृत्यु-विधिको अध्�
 
 नगद दुर्लभ र दायित्व दुर्लभ नभएको ठाउँमा विधि आर्थिक घटना पनि हो। अन्त्येष्टिका दिनमा अन्न, पशु, कपडा र श्रम घरबीच सर्छ, र त्यो सराइ सम्झिन्छ। अहिले सहयोग पाएको परिवार अर्को मृत्युमा अपेक्षित हुन्छ, र कसले के दियो भन्ने हिसाब कागजमा होइन, सम्झनामा राखिन्छ।
 
-विवरणले भन्न नसक्ने कुरा त्यो अन्त्येष्टि कति सामान्य थियो भन्ने हो। साधन भएको घरले गरिबभन्दा ठूलो कर्म गर्छ; हिउँदको मृत्यु बालीअघिको भन्दा फरक तरिकाले हेरिन सक्छ; काठमाडौँमा नाता भएको परिवारसँग नाता नभएकोभन्दा बढी लामा र कम धामी हुन सक्छन्। Mumford ले देखेको कुरा होसियारीसाथ वर्णन गरेका छन्, र पाठकले त्यसलाई मानक होइन, वर्णनका रूपमा लिनुपर्छ।
+विवरणले भन्न नसक्ने कुरा त्यो अन्त्येष्टि कति सामान्य थियो भन्ने हो। साधन भएको घरले गरिबभन्दा ठूलो कर्म गर्छ; हिउँदको मृत्यु बालीअघिको भन्दा फरक तरिकाले हेरिन सक्छ; काठमाडौँमा नाता भएको परिवारसँग नाता नभएकोभन्दा बढी लामा र कम धामी हुन सक्छन्। Mumford ले देखेको कुरा वर्णन गरेका छन्; त्यो वर्णन हो, मानक होइन।
 
 ## [en] Connections without sameness
 
@@ -51,7 +51,7 @@ His description includes relationships with Ghyabre and Paju practitioners and t
 
 The same family may call a shaman for one rite and a lama for another, and the choice is not a contradiction but a division of labour between specialists with different mandates. The Ghyabre and the Paju know the Tamu chants and the Tamu dead; the lama knows the monastic liturgy and the Buddhist cosmology. A household that wants both does not have to choose, and in a valley where the two traditions have lived side by side for centuries, choosing would be the strange thing to do.
 
-Shared landscapes and ritual connections do not make all local communities culturally identical. Holding that distinction is what keeps a village study from turning into a regional claim, and it is also what makes the detail interesting: the mixture is the finding, not an impurity in the data. A reader who wants to know what Gurung religion is will not get an answer here. A reader who wants to know how it works in one place will.
+Shared landscapes and ritual connections do not make all local communities culturally identical. Holding that distinction is what keeps a village study from turning into a regional claim, and it is also what makes the detail interesting: the mixture is the finding, not an impurity in the data. What Gurung religion is has no single answer; how it works in one place does.
 
 The two traditions also meet in the calendar. A household may keep the Buddhist fasting days and call the shaman when someone falls ill, and neither practice is felt to contradict the other. The arrangement is not syncretism in the textbook sense; it is specialisation, and it works because each side knows what it is for.
 
@@ -77,7 +77,7 @@ The division of labour also divides the household's expenses, which is a practic
 
 One village study cannot establish that all of Manang is Gurung.
 
-Future profiles need their own documentation of settlement, local identity, language and livelihood rather than extrapolating a single ethnography to an entire district. That is a rule this archive applies everywhere, and it matters most in a district that is famous, photographed and frequently described in a single sentence.
+Any profile of another village needs its own documentation of settlement, local identity, language and livelihood rather than an extrapolation from one ethnography to a whole district. The rule matters most in a district that is famous, photographed and often described in a single sentence.
 
 The district is, in any case, more mixed than its reputation suggests. Trekking posters present Manang as one place with one culture, and the reality is a set of valleys whose villages differ in language, in monastic affiliation and in how they bury their dead. A village two hours' walk away may keep a different calendar.
 
@@ -85,7 +85,7 @@ Avoiding a regional shortcut is not pedantry; it is the difference between descr
 
 The road changed the terms of that argument. Villages that were days from a market are now hours from one, and a family can build in concrete, import food and send a child to school in Kathmandu. What the road did not bring is a new set of ritual obligations, so the old ones continue, performed in houses that now have glass windows.
 
-That caution has a practical use. A reader who has been to Manang once, in October, on a trek, has seen the valley at its most crowded and its most prosperous. The same valley in February is a different place, and the same district in a village off the main route is a different society. Season and route are variables, and a description that does not name them is not a description.
+A single October trek shows the valley at its most crowded and most prosperous. The same valley in February is a different place, and the same district in a village off the main route is a different society. Season and route are variables, and a description that does not name them is not a description.
 
 For the archive, the consequence is a rule: describe the place you can document, name the season and the route, and say what you have not seen. Manang is not a single subject, and a chapter that pretends otherwise would be easier to write and less true.
 
@@ -101,7 +101,7 @@ For the archive, the consequence is a rule: describe the place you can document,
 
 बाटोले त्यो बहसको सर्त बदल्यो। एक समय बजारबाट दिनौँ टाढा रहेका गाउँ अब घण्टा टाढा छन्, र परिवारले सिमेन्टमा घर बनाउन, खानेकुरा आयात गर्न र छोराछोरीलाई काठमाडौँमा पढाउन सक्छ। बाटोले नल्याएको कुरा नयाँ कर्मकाण्डी दायित्व हो, त्यसैले पुराना दायित्व चलिरहन्छन्, अब सिसाको झ्याल भएका घरमा।
 
-त्यो होसियारीको व्यावहारिक उपयोग छ। असोजमा, पदयात्रामा, मनाङ एकचोटि गएको पाठकले उपत्यकालाई सबैभन्दा भीड र सबैभन्दा सम्पन्न अवस्थामा देखेको छ। फागुनमा त्यही उपत्यका फरक ठाउँ हुन्छ, र मुख्य मार्गबाहिरको गाउँमा त्यही जिल्ला फरक समाज हुन्छ। ऋतु र मार्ग चल्ने कुरा हुन्, र तिनको नाम नलिने वर्णन वर्णन होइन।
+असोजमा गरिएको एउटै पदयात्राले उपत्यकालाई सबैभन्दा भीड र सबैभन्दा सम्पन्न अवस्थामा देखाउँछ। फागुनमा त्यही उपत्यका फरक ठाउँ हुन्छ, र मुख्य मार्गबाहिरको गाउँमा त्यही जिल्ला फरक समाज हुन्छ। ऋतु र मार्ग चल्ने कुरा हुन्, र तिनको नाम नलिने वर्णन वर्णन होइन।
 
 सङ्ग्रहका लागि निष्कर्ष एउटा नियम हो: जुन ठाउँको अभिलेख छ त्यसको वर्णन गर्ने, ऋतु र मार्गको नाम लिने, र नदेखेको कुरा भन्ने। मनाङ एउटै विषय होइन, र अन्यथा दाबी गर्ने अध्याय लेख्न सजिलो र कम सत्य हुन्थ्यो।
 
@@ -147,7 +147,7 @@ The closure of the border in the 1960s, the growth of trekking from the 1970s, t
 
 The old trans-Himalayan world that produced the valley's wealth has gone, but its architecture, its monasteries and its family networks remain as evidence of it. From two very different settlements, the book turns to the year the community celebrates together.
 
-For a reader, Manang is the clearest illustration in this book of a general point: a community is not a single culture but a set of arrangements between neighbours. The arrangements differ by valley, and they change when the trade changes. What remains constant is the obligation to bury the dead properly, and to do it in the presence of people who know what properly means.
+Manang is the clearest illustration of a general point: a community is not a single culture but a set of arrangements between neighbours. The arrangements differ by valley, and they change when the trade changes. What remains constant is the obligation to bury the dead properly, and to do it in the presence of people who know what properly means.
 
 What the valley shows, in the end, is that a trade route is a culture as much as an economy. The manners, the languages, the architecture and the marriages of a corridor village are shaped by the fact that strangers pass through and that some of them stay. When the trade stopped, the manners remained, and the trekkers who replaced the traders found a society already used to visitors.
 
@@ -163,7 +163,7 @@ The road is the latest of these changes and the hardest to judge. It brings ceme
 
 उपत्यकाको सम्पत्ति बनाएको पुरानो तिब्बतपारिको संसार गइसक्यो, तर त्यसको वास्तुकला, गुम्बा र पारिवारिक सञ्जाल त्यसको प्रमाणका रूपमा बाँकी छन्। दुई धेरै फरक बस्तीबाट पुस्तक त्यो वर्षतिर जान्छ जो समुदायले सँगै मनाउँछ।
 
-पाठकका लागि मनाङ यो पुस्तकको एउटा सामान्य बुँदाको सबैभन्दा स्पष्ट उदाहरण हो: समुदाय एउटै संस्कृति होइन, छिमेकीबीचको व्यवस्थाको समूह हो। व्यवस्था उपत्यकाअनुसार फरक पर्छ, र व्यापार बदलिँदा ती पनि बदलिन्छन्। स्थिर रहने कुरा मृतकलाई ठीकसँग गाड्ने दायित्व हो, र त्यो ठीकसँग भन्ने मानिसको उपस्थितिमा गर्ने।
+मनाङ एउटा सामान्य बुँदाको सबैभन्दा स्पष्ट उदाहरण हो: समुदाय एउटै संस्कृति होइन, छिमेकीबीचको व्यवस्थाको समूह हो। व्यवस्था उपत्यकाअनुसार फरक पर्छ, र व्यापार बदलिँदा ती पनि बदलिन्छन्। स्थिर रहने कुरा मृतकलाई ठीकसँग गाड्ने दायित्व हो, र त्यो ठीकसँग भन्ने मानिसको उपस्थितिमा गर्ने।
 
 उपत्यकाले अन्तिममा देखाउने कुरा यो हो: व्यापार-बाटो अर्थतन्त्रजत्तिकै संस्कृति पनि हो। कोरिडोर-गाउँको बानी, भाषा, वास्तुकला र विवाह अपरिचित मानिस आउने र केही बस्ने तथ्यले आकार पाएका हुन्। व्यापार रोकिँदा बानी रह्यो, र व्यापारीको ठाउँमा आएका पदयात्रीले आगन्तुकसँग बानी परिसकेको समाज भेटे।
 

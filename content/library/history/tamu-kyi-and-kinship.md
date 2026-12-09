@@ -36,7 +36,7 @@ Gurung society had no written law code of its own, and this has sometimes been m
 
 The phrase "oral constitution" is a metaphor, but a useful one. A constitution is not only a list of prohibitions; it is the framework that defines offices, relationships and obligations. Gurung kinship did exactly that. It defined the exogamous group, the categories of kin, the preferred and prohibited marriages, the ritual roles of particular lineages and the precedence observed at funerals and festivals. None of it was arbitrary, and very little of it was optional. The difference from a written code is not that the rules were weaker but that their survival depended on people and on a language.
 
-That dependence is the reason this chapter belongs in a history of the deep past rather than only in a description of custom. A written code can be rediscovered in an archive after a century of neglect. A recited constitution cannot. When the last specialist who can perform a funeral recitation dies without a student, the text does not wait in a library; it stops. When a generation stops speaking Tamu Kyi at home, the vocabulary of obligation goes with it. The archive of Gurung law is therefore a fragile archive, and its fragility is recent.
+That dependence puts Gurung law in the deep past, not only in a description of custom. A written code can be rediscovered in an archive after a century of neglect. A recited constitution cannot. When the last specialist who can perform a funeral recitation dies without a student, the text does not wait in a library; it stops. When a generation stops speaking Tamu Kyi at home, the vocabulary of obligation goes with it. The archive of Gurung law is therefore a fragile archive, and its fragility is recent.
 
 ## [en] The pye and the specialists who carry it
 
@@ -68,13 +68,13 @@ Popular summaries sometimes describe Gurung society as divided into two exogamou
 
 The disagreement is not trivial, because "moiety" implies a symmetrical, society-wide division, whereas the Gurung material describes local and unequal groupings. Pignède's model treated the four as a ranked structure; Macfarlane and Indrabahadur Gurung's guide describes clan exogamy and cross-cousin preference without asserting a two-moiety system; Messerschmidt, working in a different area, found no evidence of the char/sora duality in contemporary marriage practice at all. The honest formulation is that Gurung society has a strong tradition of paired and ranked clan categories, and that the extent to which those pairs operated as moieties is an open question rather than an established fact.
 
-That openness matters for how the archive writes. A reader who is told "Gurungs have two moieties" will look for them and not find them in the way the phrase implies. A reader who is told "the sources describe paired clans and disputed rankings" will understand both the structure and the argument about it. The second description is less tidy and more true.
+That openness matters. "Gurungs have two moieties" sends a reader looking for them and not finding them in the way the phrase implies. "The sources describe paired clans and disputed rankings" gives both the structure and the argument about it, and is less tidy and more true.
 
 ## [en] Marriage: cross-cousins, exogamy and negotiation
 
 Gurung marriage was traditionally arranged between families, and the rules that governed it were kinship rules. The first was clan exogamy: no spouse from one's own kle. The second concerned the wider kindred. Preferred matches were cross-cousins — a mother's brother's daughter or a father's sister's daughter — while parallel cousins, the children of a father's brother or a mother's sister, were prohibited. The preference kept alliances and property within a known network; the prohibition prevented the kind of close marriage that the system treated as incestuous.
 
-Macfarlane notes that Gurung informants insisted both kinds of cross-cousin marriage were equally desired, against Pignède's reading of the system as strictly asymmetrical. The disagreement is a good example of how ethnographic models can outrun local testimony. It also shows why the archive should present the rule and the debate together: a reader who wants to know whether a particular marriage was preferred needs to know that the answer varied by village and by family, and that the ethnographers themselves did not agree.
+Macfarlane notes that Gurung informants insisted both kinds of cross-cousin marriage were equally desired, against Pignède's reading of the system as strictly asymmetrical. The disagreement is a good example of how ethnographic models can outrun local testimony. It also shows why the rule and the debate belong together: whether a particular marriage was preferred varied by village and by family, and the ethnographers did not agree.
 
 Negotiation began with clan exogamy and then moved to the larger question of the group: whether the proposed family was char or sora, whether its reputation for keeping its word was good, whether the match repeated an existing alliance, and whether the priests of both households would agree to officiate. Astrological consultation, gifts and blessings formed part of the process. The system was not a machine that produced marriages; it was a framework within which families argued, calculated and sometimes failed to agree.
 
@@ -96,7 +96,7 @@ There is also a hopeful side. The Unicode standard now encodes the scripts used 
 
 ## [en] What can be checked, and what cannot
 
-A reader should be able to tell which claims in this chapter rest on documents and which on testimony. The existence of the pye corpus, the names of the ritual offices, the four-jat and sixteen-jat lists and the cross-cousin preference are all reported in the published ethnography and are cited in the sources at the end of this page. The interpretation of the four-fold scheme as two priestly and two chiefly clans is Pignède's model, and it is contested. The claim that the pairs once functioned as moieties is not established by these sources and is presented here as a question.
+The claims here rest on either documents or testimony, and the difference should stay visible. The existence of the pye corpus, the names of the ritual offices, the four-jat and sixteen-jat lists and the cross-cousin preference are all reported in the published ethnography and are cited in the sources at the end. The interpretation of the four-fold scheme as two priestly and two chiefly clans is Pignède's model, and it is contested. The claim that the pairs once functioned as moieties is not established by these sources and is presented here as a question.
 
 What cannot be checked is the age of the system. No source cited here dates the origin of clan exogamy, the cross-cousin preference or the four-jat scheme. The vamshavalis give genealogies, not dates that can be converted into centuries, and the chronicles of the valley do not describe Gurung kinship at all. The system is old; how old is unknown, and the archive should say so rather than supply a number.
 
@@ -136,7 +136,7 @@ That combination — detailed knowledge of how the system worked, honest ignoran
 
 ## [ne] दुई खण्डको प्रश्न
 
-त्यो खुलापन अभिलेखले कसरी लेख्ने भन्नेमा महत्त्वपूर्ण छ। "गुरुङमा दुई खण्ड छन्" भनिएको पाठकले तिनलाई खोज्छ र वाक्यांशले सङ्केत गरेजस्तो रूपमा भेट्दैन। "स्रोतले जोडी क्ले र विवादित श्रेणी वर्णन गर्छ" भनिएको पाठकले संरचना र त्यसमाथिको बहस दुवै बुझ्छ। दोस्रो विवरण कम सफा र बढी सत्य छ।
+त्यो खुलापन महत्त्वपूर्ण छ। "गुरुङमा दुई खण्ड छन्" भनिए तिनलाई खोजिन्छ र वाक्यांशले सङ्केत गरेजस्तो रूपमा भेटिँदैन। "स्रोतले जोडी क्ले र विवादित श्रेणी वर्णन गर्छ" भनिए संरचना र त्यसमाथिको बहस दुवै बुझिन्छ। दोस्रो विवरण कम सफा र बढी सत्य छ।
 
 लोकप्रिय सारांशले गुरुङ समाजलाई दुई बहिर्विवाह खण्डमा बाँडिएको भन्छ, तर यस पुस्तकालयका नृवंश-स्रोतले त्यसलाई काम गर्ने विवरणका रूपमा समर्थन गर्दैनन्। तिनले वर्णन गर्ने कुरा दुई जोडीमा मिलाइएको चार-खण्ड योजना — दुई पुरोहित र दुई मुखिया क्ले — र क्ले-बहिर्विवाहको नियम हो। खण्ड भन्ने शब्दले सममित, समाजव्यापी विभाजन सङ्केत गर्छ, जबकि गुरुङ सामग्रीले स्थानीय र असमान समूह वर्णन गर्छ। पिग्नेडले चारलाई श्रेणीबद्ध संरचना माने; म्याकफर्लेन र इन्द्रबहादुर गुरुङको मार्गदर्शिकाले दुई-खण्ड दाबी नगरी क्ले-बहिर्विवाह र क्रस-कजिन प्राथमिकता वर्णन गर्छ; मेसर्समिटले समकालीन विवाह-व्यवहारमा चार/सोर्ह द्वैताको प्रमाणै भेटेनन्। त्यसैले गुरुङ समाजमा जोडी र श्रेणी भएका क्ले-वर्गको बलियो परम्परा छ भन्ने ठीक हो, तर ती जोडीले खण्डको रूपमा काम गरेको मात्रा स्थापित तथ्य होइन, खुला प्रश्न हो।
 
@@ -166,7 +166,7 @@ That combination — detailed knowledge of how the system worked, honest ignoran
 
 ## [ne] के जाँच्न सकिन्छ, के सकिँदैन
 
-पाठकले यो अध्यायका कुन दाबी कागजमा टेक्छन् र कुन साक्षीमा भन्ने छुट्याउन सक्नुपर्छ। प्ये-भण्डारको अस्तित्व, कर्मकाण्डी पदका नाम, चार जात र सोर्ह जातका सूची र क्रस-कजिन प्राथमिकता सबै प्रकाशित नृवंश-लेखाइमा छन् र यो पृष्ठको अन्त्यमा स्रोतमा उद्धृत छन्। चार-खण्ड योजनालाई दुई पुरोहित र दुई मुखिया क्लेका रूपमा व्याख्या पिग्नेडको मोडेल हो, र त्यो विवादित छ। ती जोडीले कहिले खण्डको काम गरे भन्ने दाबी यी स्रोतले स्थापित गर्दैनन् र यहाँ प्रश्नका रूपमा राखिएको छ।
+यहाँका दाबी कागज वा साक्षीमा टेक्छन्, र त्यो भेद देखिनुपर्छ। प्ये-भण्डारको अस्तित्व, कर्मकाण्डी पदका नाम, चार जात र सोर्ह जातका सूची र क्रस-कजिन प्राथमिकता सबै प्रकाशित नृवंश-लेखाइमा छन् र अन्त्यका स्रोतमा उद्धृत छन्। चार-खण्ड योजनालाई दुई पुरोहित र दुई मुखिया क्लेका रूपमा व्याख्या पिग्नेडको मोडेल हो, र त्यो विवादित छ। ती जोडीले कहिले खण्डको काम गरे भन्ने दाबी यी स्रोतले स्थापित गर्दैनन् र यहाँ प्रश्नका रूपमा राखिएको छ।
 
 जाँच्न नसकिने कुरा व्यवस्थाको उमेर हो: क्ले-बहिर्विवाह, क्रस-कजिन प्राथमिकता वा चार जात योजनाको उत्पत्तिको मिति कुनै स्रोतले दिँदैन। वंशावलीले वंश दिन्छन्, शताब्दीमा बदल्न सकिने मिति होइन, र उपत्यकाका वंशावलीले गुरुङ साइनोको वर्णनै गर्दैनन्। व्यवस्था पुरानो छ; कति पुरानो अज्ञात छ, र अभिलेखले सङ्ख्या दिनुको सट्टा त्यही भन्नुपर्छ।
 

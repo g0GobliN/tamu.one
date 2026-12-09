@@ -54,8 +54,8 @@ Simon Strickland को गुरुङ प्ये सङ्ग्रहबा
 
 ## [en] Listening with permission and context
 
-ELA provides links to its public recordings on its Gurung language page. This archive directs readers to that published collection rather than copying recordings, inventing audio or assuming unrestricted reuse. A responsible future contribution would include permission, attribution, language variety and an explanation of whether the material is public, family-only or restricted. Preservation includes respecting the limits a speaker sets, not just obtaining a technically clear recording.
+ELA publishes links to its Gurung recordings on its language page. The recordings stay with the alliance, which sets the terms of their use. Recording practice now records permission, attribution, language variety and whether a file is public, family-only or restricted. Preservation includes respecting the limits a speaker sets, not just obtaining a technically clear recording.
 
 ## [ne] अनुमति र परिवेशसहित सुन्ने
 
-ELA ले आफ्नो गुरुङ भाषा पृष्ठमा सार्वजनिक रेकर्डिङका लिङ्क दिन्छ। यो अभिलेखले पाठकलाई त्यही प्रकाशित सङ्ग्रहतिर पठाउँछ, रेकर्डिङ प्रतिलिपि गर्दैन, अडियो बनाउँदैन वा अप्रतिबन्धित पुनःप्रयोग मान्दैन। जिम्मेवार भविष्यको योगदानमा अनुमति, श्रेय, भाषिक रूप र सामग्री सार्वजनिक, परिवार-मात्र वा प्रतिबन्धित हो भन्ने व्याख्या पर्नुपर्छ। संरक्षणमा वक्ताले तोकेको सीमाको सम्मान पर्छ, केवल प्राविधिक रूपमा स्पष्ट रेकर्डिङ लिनु होइन।
+ELA ले आफ्नो गुरुङ भाषा पृष्ठमा आफ्ना रेकर्डिङका लिङ्क प्रकाशित गर्छ। रेकर्डिङ उही संस्थासँग रहन्छ, र प्रयोगका सर्त उसैले तोक्छ। आजको अभिलेखन अभ्यासले अनुमति, श्रेय, भाषिक रूप र फाइल सार्वजनिक, परिवार-मात्र वा प्रतिबन्धित हो भन्ने कुरा सँगै राख्छ। संरक्षणमा वक्ताले तोकेको सीमाको सम्मान पर्छ, केवल प्राविधिक रूपमा स्पष्ट रेकर्डिङ लिनु होइन।

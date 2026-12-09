@@ -24,9 +24,9 @@ Open a language map of Nepal and Gurung sits inside the Sino-Tibetan family — 
 
 It is not. A language family says that these languages descend from a common ancestor at some depth of time, and that the speakers of the ancestor languages were in contact, or were the same people, at some point long before anyone wrote anything down. It does not say where those speakers lived, when they separated, or that anyone today is the direct descendant of the people who spoke the ancestor. Languages can spread across a population without replacing it, and populations can change language without moving at all.
 
-The map invites exactly that mistake, which is why the first thing this chapter has to do is refuse it. A Gurung reader looking for origins will find a family tree, and the tree is real; what is not real is the straight line from a branch on the tree to a village in Lamjung. The next question is therefore not "where on the tree" but "what kind of evidence could say more".
+The map invites exactly that mistake, and the first thing to do is refuse it. A Gurung family tree is real; what is not real is the straight line from a branch on the tree to a village in Lamjung. The next question is therefore not "where on the tree" but "what kind of evidence could say more".
 
-The misreading is common enough to have a shape. A reader sees Gurung placed beside Tamang and Thakali, concludes that the three were once one people, and then looks for the valley where that people lived. Nepal's linguistic surveys encourage the mistake by presenting families as trees with branches, which is accurate for languages and misleading for communities, since a community can change its language and a language can outlive the community that named it.
+The misreading has a shape. Gurung placed beside Tamang and Thakali invites the conclusion that the three were once one people, and then a search for the valley where that people lived. Nepal's linguistic surveys encourage the mistake by presenting families as trees with branches, which is accurate for languages and misleading for communities, since a community can change its language and a language can outlive the community that named it.
 
 ## [ne] भाषा जनसङ्ख्या होइन
 
@@ -34,9 +34,9 @@ The misreading is common enough to have a shape. A reader sees Gurung placed bes
 
 त्यो होइन। भाषा परिवारले भन्छ, यी भाषा कुनै समयमा एउटै पुर्खाबाट आएका हुन्, र पुर्खा भाषा बोल्नेहरू कुनै बिन्दुमा सम्पर्कमा थिए वा एउटै जनता थिए — त्यो पनि कसैले केही लेख्नुभन्दा धेरै अघि। यसले भन्ने छैन ती वक्ता कहाँ बस्थे, कहिले छुट्टिए, वा आज कोही त्यही पुर्खा बोल्ने जनताको सिधा सन्तान हो। भाषा जनसङ्ख्याभर फैलिन सक्छ, त्यसलाई प्रतिस्थापन नगरी, र जनसङ्ख्या नसर्दै भाषा बदल्न सक्छ।
 
-नक्साले ठ्याक्कै त्यही गल्ती निम्त्याउँछ, त्यसैले यो अध्यायको पहिलो काम त्यसलाई अस्वीकार गर्नु हो। उत्पत्ति खोज्ने गुरुङ पाठकले वंशवृक्ष भेट्छ, र वृक्ष साँच्चै छ; जो छैन त्यो वृक्षको हाँगाबाट लमजुङको गाउँसम्मको सिधा रेखा हो। त्यसैले अर्को प्रश्न "वृक्षमा कहाँ" होइन, "कस्तो प्रमाणले थप भन्न सक्छ" हो।
+नक्साले ठ्याक्कै त्यही गल्ती निम्त्याउँछ, र पहिलो काम त्यसलाई अस्वीकार गर्नु हो। गुरुङ वंशवृक्ष साँच्चै छ; जो छैन त्यो वृक्षको हाँगाबाट लमजुङको गाउँसम्मको सिधा रेखा हो। त्यसैले अर्को प्रश्न "वृक्षमा कहाँ" होइन, "कस्तो प्रमाणले थप भन्न सक्छ" हो।
 
-यो भूल यति सामान्य छ कि यसको आकार छ। पाठकले गुरुङ तामाङ र थकालीको छेउमा देख्छ, तीनै कुनै बेला एउटै जनता थिए भन्ने निष्कर्ष निकाल्छ, र त्यसपछि त्यो जनता बसेको उपत्यका खोज्छ। नेपालका भाषिक सर्वेक्षणले पनि परिवारलाई हाँगा भएको वृक्षका रूपमा देखाएर त्यही भूललाई प्रोत्साहन दिन्छन्, जो भाषाका लागि सही र समुदायका लागि भ्रामक छ, किनकि समुदायले आफ्नो भाषा बदल्न सक्छ र भाषा आफ्नो नाम राख्ने समुदायभन्दा लामो बाँच्न सक्छ।
+यो भूल यति सामान्य छ कि यसको आकार छ। गुरुङ तामाङ र थकालीको छेउमा देखिँदा तीनै कुनै बेला एउटै जनता थिए भन्ने निष्कर्ष निस्कन्छ, र त्यसपछि त्यो जनता बसेको उपत्यका खोजिन्छ। नेपालका भाषिक सर्वेक्षणले पनि परिवारलाई हाँगा भएको वृक्षका रूपमा देखाएर त्यही भूललाई प्रोत्साहन दिन्छन्, जो भाषाका लागि सही र समुदायका लागि भ्रामक छ, किनकि समुदायले आफ्नो भाषा बदल्न सक्छ र भाषा आफ्नो नाम राख्ने समुदायभन्दा लामो बाँच्न सक्छ।
 
 ## [en] Different kinds of evidence
 
@@ -46,9 +46,9 @@ Each kind of evidence answers a different question. Archaeology can date a wall 
 
 Each also has its own characteristic error. A radiocarbon date can come from a disturbed layer. A loanword can have been borrowed twice, or borrowed back. A genealogy can be polished for prestige, or shortened to hide a servile origin. A genetic sample can be too small, or drawn from a group that is not representative. None of these errors is a reason to discard the evidence; each is a reason to keep the kinds apart and to say which one is speaking.
 
-What would a good origin claim look like? It would need a dated site, a reconstructed vocabulary with a plausible homeland, a genetic sample large enough to mean something, and an oral tradition recorded independently in several places. Those four would have to agree. Nothing in the current literature assembles them, which is why this chapter describes the state of the question rather than answering it.
+What would a good origin claim look like? It would need a dated site, a reconstructed vocabulary with a plausible homeland, a genetic sample large enough to mean something, and an oral tradition recorded independently in several places. Those four would have to agree. Nothing in the current literature assembles them, so the question stays open.
 
-The distinction between a hypothesis and a finding is what a reader needs to carry away. A hypothesis can be interesting, useful and wrong; a finding has survived an attempt to disprove it. Most of what circulates about Gurung origins is hypothesis presented as finding, and the correction is not to replace it with a different certainty but to restore the label.
+A hypothesis can be interesting, useful and wrong; a finding has survived an attempt to disprove it. Most of what circulates about Gurung origins is hypothesis presented as finding, and the correction is not to replace it with a different certainty but to restore the label.
 
 ## [ne] फरक प्रमाणका किसिम
 
@@ -60,7 +60,7 @@ The distinction between a hypothesis and a finding is what a reader needs to car
 
 राम्रो उत्पत्ति-दाबी कस्तो देखिन्थ्यो? त्यसलाई मिति भएको स्थल, सम्भाव्य मातृभूमिसहित पुनर्निर्मित शब्दभण्डार, अर्थपूर्ण हुने गरी ठूलो आनुवंशिक नमुना, र धेरै ठाउँमा स्वतन्त्र रूपमा रेकर्ड भएको मौखिक परम्परा चाहिन्थ्यो। ती चारै मिल्नुपर्थ्यो। अहिलेको साहित्यमा कुनैले पनि तिनलाई जोड्दैन, त्यसैले यो अध्याय प्रश्नको जवाफ होइन, प्रश्नको अवस्था वर्णन गर्छ।
 
-परिकल्पना र निष्कर्षबीचको भेद पाठकले घर लैजानुपर्ने कुरा हो। परिकल्पना रोचक, उपयोगी र गलत हुन सक्छ; निष्कर्ष खण्डन गर्ने प्रयासबाट बाँचेको हुन्छ। गुरुङ उत्पत्तिबारे घुम्ने धेरै कुरा निष्कर्षका रूपमा प्रस्तुत परिकल्पना हो, र सुधार भनेको अर्को निश्चितता राख्नु होइन, लेबल फर्काउनु हो।
+परिकल्पना रोचक, उपयोगी र गलत हुन सक्छ; निष्कर्ष खण्डन गर्ने प्रयासबाट बाँचेको हुन्छ। गुरुङ उत्पत्तिबारे घुम्ने धेरै कुरा निष्कर्षका रूपमा प्रस्तुत परिकल्पना हो, र सुधार भनेको अर्को निश्चितता राख्नु होइन, लेबल फर्काउनु हो।
 
 ## [en] What remains unresolved
 
@@ -70,7 +70,7 @@ Claims of a Yellow River connection, a Tibetan Plateau origin or descent from th
 
 The temptation to settle it is strong, because a community that has been told for two centuries that it came from somewhere else wants to know where. There is also a political edge to the question, since origin claims are used to argue about who is indigenous to which land. The honest answer is that the question is open, and the reason is not caution but the state of the ground — which is the next thing to look at.
 
-Absence of evidence is not evidence of absence, and this chapter does not claim that the Gurung have no ancient history. It claims something narrower and more useful: that the specific propositions in circulation — a named homeland, a single migration, descent from a named ancient population — have not been demonstrated. A reader is free to believe them; a reader is not free to call them established.
+Absence of evidence is not evidence of absence. The Gurung have an ancient history; what the record does not show is narrower: that the specific propositions in circulation — a named homeland, a single migration, descent from a named ancient population — have not been demonstrated. A reader is free to believe them; a reader is not free to call them established.
 
 ## [ne] के अनिर्णीत छ
 
@@ -80,7 +80,7 @@ Absence of evidence is not evidence of absence, and this chapter does not claim 
 
 टुङ्ग्याउने प्रलोभन बलियो छ, किनकि दुई शताब्दीदेखि अन्त कतैबाट आएको भनिएको समुदाय जान्न चाहन्छ — कहाँबाट। प्रश्नमा राजनीतिक धार पनि छ, किनकि उत्पत्ति-दाबी कुन जनता कुन जमिनका आदिवासी हुन् भन्ने बहसमा प्रयोग हुन्छन्। इमानदार जवाफ यो हो: प्रश्न खुला छ, र कारण सतर्कता होइन, जमिनको अवस्था हो — जो अब हेर्नुपर्ने कुरा हो।
 
-प्रमाणको अभाव अभावको प्रमाण होइन, र यो अध्यायले गुरुङको प्राचीन इतिहास छैन भन्दैन। यसले अझ साँघुरो र उपयोगी कुरा भन्छ: घुमिरहेका खास दाबी — नाम खुलेको मातृभूमि, एउटै बसाइँसराइ, नाम खुलेको प्राचीन जनसमूहबाट सिधा वंश — प्रमाणित भएका छैनन्। पाठक स्वतन्त्र छ ती मान्न, तर तिनलाई स्थापित भन्न स्वतन्त्र छैन।
+प्रमाणको अभाव अभावको प्रमाण होइन। गुरुङको प्राचीन इतिहास छ; अभिलेखले नदेखाएको कुरा अझ साँघुरो छ: घुमिरहेका खास दाबी — नाम खुलेको मातृभूमि, एउटै बसाइँसराइ, नाम खुलेको प्राचीन जनसमूहबाट सिधा वंश — प्रमाणित भएका छैनन्। पाठक स्वतन्त्र छ ती मान्न, तर तिनलाई स्थापित भन्न स्वतन्त्र छैन।
 
 ## [en] The archaeological silence
 
@@ -138,7 +138,7 @@ The useful question is therefore not when the Gurung reached Nepal but how the g
 
 Relative and absolute dating answer different questions. A sequence can tell you that a wall is older than a floor without telling you what year either was built; a single radiocarbon date can anchor a sequence but only if the sample is clean. The Gurung past has plenty of sequence and almost no anchors, which is why the dating question keeps returning and why the next chapter turns to movement instead.
 
-The distinction matters for how the rest of the book is read. Chapters that follow describe clans, villages and rituals that can be dated in decades; this one describes a depth of time that can only be dated in centuries, and the two should not be confused when a reader puts the book down and repeats what it says.
+Clans, villages and rituals can be dated in decades; the depth of time described here can only be dated in centuries, and the two should not be confused.
 
 ## [ne] दस्तावेजबिना बसाइँसराइको मिति
 
@@ -152,4 +152,4 @@ The distinction matters for how the rest of the book is read. Chapters that foll
 
 सापेक्ष र निरपेक्ष मिति फरक प्रश्नको जवाफ दिन्छन्। क्रमले पर्खाल भुइँभन्दा पुरानो हो भन्न सक्छ, कुनै वर्ष कहिले बने भन्न नसकी; एउटै रेडियोकार्बन मितिले क्रम बाँध्न सक्छ, तर नमुना सफा भए मात्र। गुरुङ विगतमा क्रम प्रशस्त छ र बाँध्ने खम्बा लगभग छैन, त्यसैले मितिको प्रश्न फर्किरहन्छ र अर्को अध्याय आवागमनतिर फर्कन्छ।
 
-यो भेद पुस्तकको बाँकी भाग कसरी पढ्ने भन्नेसँग पनि जोडिन्छ। अबका अध्यायले क्ले, गाउँ र कर्मको वर्णन गर्छन् जो दशकमा मिति तोक्न सकिन्छ; यसले शताब्दीमा मात्र तोकिने समय-गहिराइ वर्णन गर्छ, र पाठकले पुस्तक बन्द गरेर यसले भनेको दोहोर्‍याउँदा दुईलाई मिसाउनु हुँदैन।
+क्ले, गाउँ र कर्म दशकमा मिति तोक्न सकिन्छ; यहाँ वर्णन गरिएको समय-गहिराइ शताब्दीमा मात्र तोकिन्छ, र दुईलाई मिसाउनु हुँदैन।

@@ -112,7 +112,7 @@ Shanti Gurung ले अर्घुनलाई मृतकका नामम
 
 The chants and objects used in pae are sacred knowledge held by trained specialists, and this page is a general introduction that does not reproduce ritual texts.
 
-The restraint is deliberate, and it is not squeamishness about religion. A chant that guides a soul is not a poem to be anthologised; it is property, authority and, in the specialists' understanding, a working instrument. Publishing a version would create a text that looks authoritative and has never been performed — the worst of both worlds, since it would mislead readers and would take from the people whose livelihood and standing depend on keeping it.
+The restraint is deliberate, and it is not squeamishness about religion. A chant that guides a soul is not a poem to be anthologised; it is property, authority and, in the specialists' understanding, a working instrument. Publishing a version would create a text that looks authoritative and has never been performed, misleading and taking from the people whose livelihood and standing depend on keeping it.
 
 There is a further reason, which has to do with what a text can carry. A route chant is tied to a landscape and to a lineage: the places named are places this family's dead must pass, and the sequence belongs to the specialist who learned it from his teacher. Printed without that context it becomes a list of names, and a list of names is not a rite.
 
@@ -122,7 +122,7 @@ Consent here is not a formality. A specialist may permit a description and refus
 
 ## [ne] सम्मानबारे एउटा टिप्पणी
 
-प्येमा प्रयोग हुने वाचन र वस्तु तालिमप्राप्त विशेषज्ञले राख्ने पवित्र ज्ञान हुन्, र यो पृष्ठ सामान्य परिचय मात्र हो, कर्मकाण्डी पाठ दोहोर्‍याउँदैन।
+प्येमा प्रयोग हुने वाचन र वस्तु तालिमप्राप्त विशेषज्ञले राख्ने पवित्र ज्ञान हुन्; कर्मकाण्डी पाठ यहाँ दोहोर्‍याइँदैन।
 
 संयम जानाजान हो, र त्यो धर्मबारेको संकोच होइन। आत्मालाई डोर्‍याउने वाचन सङ्कलन गर्न मिल्ने कविता होइन; यो सम्पत्ति हो, अधिकार हो, र विशेषज्ञको बुझाइमा एउटा चल्ने औजार हो। यसको एउटा संस्करण छाप्दा अधिकारिक देखिने तर कहिल्यै नगरिएको पाठ बन्छ — दुवैतिर गलत, किनकि त्यसले पाठकलाई भ्रममा राख्छ र जसको आजीविका र प्रतिष्ठा यसैमा टिकेको छ, त्यसलाई खोस्छ।
 
@@ -130,7 +130,7 @@ Consent here is not a formality. A specialist may permit a description and refus
 
 वर्णन गर्न सकिने कुरा यो हो: विधिले के गर्छ, कसले गर्छ र कति खर्च लाग्छ — जो यही अध्यायको बाँकी हो।
 
-यही संयमले पाठकलाई अर्को कुरा पनि सिकाउँछ: प्रत्येक परम्परा आफ्नै कदरले चल्छ। जसलाई बुझ्न मन छ, उसले सोध्नुपर्छ; जसलाई लेख्न मन छ, उसले अनुमति माग्नुपर्छ, र दुवैमा "अहिले होइन" भन्ने जवाफ स्वीकार्नुपर्छ।
+यही संयमले अर्को कुरा पनि सिकाउँछ: प्रत्येक परम्परा आफ्नै कदरले चल्छ। जसलाई बुझ्न मन छ, उसले सोध्नुपर्छ; जसलाई लेख्न मन छ, उसले अनुमति माग्नुपर्छ, र दुवैमा "अहिले होइन" भन्ने जवाफ स्वीकार्नुपर्छ।
 
 गाउँअनुसार कुन चिज पवित्र मानिन्छ भन्ने पनि फरक पर्छ: कतै ढोल नै सबैभन्दा गोप्य, कतै वाचनको क्रम, कतै चढावाको सूची। त्यसैले "सबै नलेख्ने" भन्ने नीति पनि स्थानीय सल्लाहबिना लागू गर्न मिल्दैन।
 

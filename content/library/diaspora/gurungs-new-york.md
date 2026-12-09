@@ -52,8 +52,8 @@ The linked recording catalogue includes personal accounts of coming to New York,
 
 ## [en] A place to hear real voices
 
-Readers can follow the ELA source to its public recording archive and language-map entry. The present article does not copy the recordings or invent a lesson based on them. The published collection offers a grounded starting point for listening to documented speech and exploring the research that supports it. Current events, society membership and public contact information would need their own up-to-date community source before being added as a directory.
+The ELA source leads to its public recording archive and its language-map entry. No recording is copied, and no lesson is invented from them. The published collection is a grounded starting point for listening to documented speech and for the research that supports it. Current events, society membership and public contact details need an up-to-date community source before they can appear as a directory.
 
 ## [ne] वास्तविक आवाज सुन्ने ठाउँ
 
-पाठकले ELA को स्रोतको यसको सार्वजनिक रेकर्डिङ अभिलेख र भाषा-नक्सा प्रविष्टिमा जान सक्छन्। यो लेखले रेकर्डिङ प्रतिलिपि गर्दैन वा तिनमा आधारित पाठ बनाउँदैन। प्रकाशित सङ्ग्रहले अभिलेखित बोली सुन्न र त्यसलाई सघाउने अनुसन्धान बुझ्न ठोस सुरुवात दिन्छ। आजका कार्यक्रम, सोसाइटी सदस्यता र सार्वजनिक सम्पर्क विवरण निर्देशिकाका रूपमा थप्नुअघि आफ्नै अद्यावधिक सामुदायिक स्रोत चाहिन्छ।
+ELA को स्रोतले त्यसको सार्वजनिक रेकर्डिङ अभिलेख र भाषा-नक्सा प्रविष्टिमा पुर्‍याउँछ। कुनै रेकर्डिङ प्रतिलिपि गरिँदैन, न तिनबाट कुनै पाठ बनाइन्छ। प्रकाशित सङ्ग्रह अभिलेखित बोली सुन्न र त्यसलाई सघाउने अनुसन्धान बुझ्न ठोस सुरुवात हो। आजका कार्यक्रम, सदस्यता र सार्वजनिक सम्पर्क विवरण निर्देशिकाका रूपमा आउनुअघि अद्यावधिक सामुदायिक स्रोत चाहिन्छ।

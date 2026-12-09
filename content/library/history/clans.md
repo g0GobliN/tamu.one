@@ -28,7 +28,7 @@ Ask a Gurung family where they are from and the answer often arrives as a clan n
 
 A clan is a group of families who trace descent through the father's line to a shared ancestor, and that membership has traditionally decided who may marry whom, which ritual duties a family carries and how people introduce themselves to one another. It is not a club you join or a label you choose. Membership is inherited, it arrives with obligations, and it follows a person from birth through marriage to the funeral rites that place them back among their ancestors.
 
-That is why the clan is the right place for this book to begin its account of Gurung society. A village is a place people live; a clan is a set of people who owe each other things across villages, across districts and now across countries. Everything else in this chapter follows from that single fact.
+The clan is the right place to begin an account of Gurung society. A village is a place people live; a clan is a set of people who owe each other things across villages, across districts and now across countries. Everything else in this chapter follows from that single fact.
 
 ## [ne] क्ले भनेको के हो
 
@@ -36,7 +36,7 @@ That is why the clan is the right place for this book to begin its account of Gu
 
 क्ले भनेको बुबाको वंशअनुसार एउटै पुर्खासँग जोडिने परिवारहरूको समूह हो, र त्यो सदस्यताले परम्परागत रूपमा कसले कससँग विवाह गर्न सक्ने, परिवारको कर्मकाण्डी जिम्मेवारी के हुने र मानिसले एकअर्कालाई कसरी चिनाउने भन्ने निर्धारण गर्दै आएको छ। यो सदस्यता जोडिने क्लब वा छान्ने लेबल होइन। यो वंशानुगत आउँछ, दायित्वसहित आउँछ, र जन्मदेखि विवाह हुँदै अन्त्येष्टिसम्म — जसले मानिसलाई फेरि पुर्खामाझ राख्छ — पछ्याउँछ।
 
-त्यसैले गुरुङ समाजको वर्णन सुरु गर्न क्ले नै ठीक ठाउँ हो। गाउँ मानिस बस्ने ठाउँ हो; क्ले भनेको गाउँ, जिल्ला र अहिले देश पार गरेर एकअर्काप्रति दायित्व भएका मानिसहरूको समूह हो। यो अध्यायको बाँकी सबै कुरा त्यही एउटा तथ्यबाट बहन्छ।
+त्यसैले गुरुङ समाजको वर्णन सुरु गर्न क्ले नै ठीक ठाउँ हो। गाउँ मानिस बस्ने ठाउँ हो; क्ले भनेको गाउँ, जिल्ला र अहिले देश पार गरेर एकअर्काप्रति दायित्व भएका मानिसहरूको समूह हो। बाँकी सबै कुरा त्यही एउटा तथ्यबाट बहन्छ।
 
 ## [en] Four clans and sixteen clans
 
@@ -50,7 +50,7 @@ A third list, in the vamshavalis Macfarlane examined, gives exactly sixteen name
 
 Three lists, then, and none of them quite agrees with the others. The four and the sixteen are not a tidy taxonomy that everyone remembers the same way; they are accounts recorded at different times, in different valleys, from people with different reasons for telling them. That disagreement is not a defect in the record. It is the record.
 
-The lists are also a reminder of how much of this knowledge was recorded by outsiders. Bista was a Nepali anthropologist writing in the twentieth century; Pignède was a French ethnographer in the 1950s; Macfarlane worked in the 1970s with Indrabahadur Gurung, whose own knowledge of the vamshavalis shaped what could be read. The names in the lists therefore passed through several languages before reaching this page, and each passage left its mark on the spelling.
+The lists are also a reminder of how much of this knowledge was recorded by outsiders. Bista was a Nepali anthropologist writing in the twentieth century; Pignède was a French ethnographer in the 1950s; Macfarlane worked in the 1970s with Indrabahadur Gurung, whose own knowledge of the vamshavalis shaped what could be read. The names in the lists therefore passed through several languages before reaching print, and each passage left its mark on the spelling.
 
 ## [ne] चार जात र सोर्ह जात
 
@@ -70,7 +70,7 @@ Later writers tried to arrange those lists into an order, and in the twentieth c
 
 Researchers and many Gurungs have questioned it. Some argue that the ranking was shaped by the Hindu caste ideas of the Nepali state rather than by any older Tamu custom — that a society which regulated marriage by clan, not by caste, was given a hierarchy it had never needed. Others observe that the ranking appears in colonial and Nepali administrative writing before it appears in village practice. Macfarlane and Gurung's guide treats the issue as local history and ongoing discussion rather than settled fact, which is the right register for a question this old and this close to people's standing.
 
-A ranking built from outside ideas is still a ranking people live with, and that is why the argument has not gone away. What matters for a reader coming to this cold is that the lists and their order are evidence of a debate, not a table of social rank that can be trusted at a glance. And the next question is not what the list says but what these names do today.
+A ranking built from outside ideas is still a ranking people live with, and that is why the argument has not gone away. The lists and their order are evidence of a debate, not a table of social rank that can be trusted at a glance. And the next question is not what the list says but what these names do today.
 
 ## [ne] विवादित श्रेणी
 
@@ -78,7 +78,7 @@ A ranking built from outside ideas is still a ranking people live with, and that
 
 अनुसन्धानकर्ता र धेरै गुरुङले त्यसमा प्रश्न उठाएका छन्। कोही भन्छन् यो श्रेणीकरण पुरानो तामु चलनभन्दा नेपाली राज्यको हिन्दु जातीय सोचबाट बनेको हो — जुन समाजले विवाह जातले होइन क्लेले नियमित गर्थ्यो, त्यसलाई कहिल्यै नचाहिएको श्रेणी दिइयो। अरू देख्छन्, यो क्रम गाउँको अभ्यासभन्दा पहिले औपनिवेशिक र नेपाली प्रशासनिक लेखाइमा देखिन्छ। Macfarlane र Indrabahadur Gurung को मार्गदर्शिकाले यस मुद्दालाई स्थानीय इतिहास र चलिरहेको बहसका रूपमा लिन्छ, स्थापित तथ्यका रूपमा होइन — यति पुरानो र मानिसको हैसियतसँग यति नजिकको प्रश्नका लागि त्यही ठीक रजिस्टर हो।
 
-बाहिरी सोचबाट बनेको श्रेणीकरण पनि मानिसले बाँच्नुपर्ने श्रेणीकरण नै हो, र त्यसैले बहस सकिएको छैन। नयाँ पाठकका लागि महत्त्वपूर्ण कुरा यो हो: सूची र तिनको क्रम बहसको प्रमाण हुन्, एकै नजरमा पत्याउन मिल्ने सामाजिक दर्जाको तालिका होइन। र अर्को प्रश्न सूचीले के भन्छ भन्ने होइन, यी नामले आज के गर्छन् भन्ने हो।
+बाहिरी सोचबाट बनेको श्रेणीकरण पनि मानिसले बाँच्नुपर्ने श्रेणीकरण नै हो, र त्यसैले बहस सकिएको छैन। सूची र तिनको क्रम बहसको प्रमाण हुन्, एकै नजरमा पत्याउन मिल्ने सामाजिक दर्जाको तालिका होइन। र अर्को प्रश्न सूचीले के भन्छ भन्ने होइन, यी नामले आज के गर्छन् भन्ने हो।
 
 ## [en] Clans today
 

@@ -51,10 +51,10 @@ Households also kept their own medicine: plants gathered from forest and field, 
 
 घरपरिवारसँग आफ्नै औषधि पनि हुन्थ्यो: वन र खेतबाट टिपिएका बुटी, लेप, चिया, र विशेष महिलासँग रहेको ज्ञान। गुरुङ गाउँका नृवंश-वर्णनले यी उपचारलाई विधिसँगै चल्ने, प्रतिस्पर्धामा नभई, र एउटै महिनामा स्वास्थ्य चौकी र पाच्यु दुवै प्रयोग गर्ने परिवार वर्णन गर्छन्। छनोट प्रायः व्यावहारिक हुन्थ्यो — स्वास्थ्य चौकीको दूरी, खर्च, नातेदारको सल्लाह, रोग चिनजानको देखियो कि नदेखियो। "परम्परागत" र "आधुनिक" लाई एकअर्कालाई अस्वीकार गर्ने दुई व्यवस्था मान्दा परिवारको वास्तविक व्यवहार देख्न गाह्रो हुन्छ।
 
-## [en] How to read this chapter
+## [en] Where the evidence stops
 
-Everything above is a report of what ethnographers recorded, not medical fact and not medical advice. Ideas about illness vary between villages, between families and across generations, and a household that consults a pachyu may also be the household that insists on a hospital. The archive's job is to keep the record visible and correctly attributed, so a reader can see what was documented, by whom, and where the evidence stops.
+Everything above is a report of what ethnographers recorded, not medical fact and not medical advice. Ideas about illness vary between villages, between families and across generations, and a household that consults a pachyu may also be the household that insists on a hospital. Each account carries its recorder, its village and its decade, so the edge of the evidence stays visible.
 
-## [ne] यो अध्याय कसरी पढ्ने
+## [ne] प्रमाण कहाँ रोकिन्छ
 
-माथिको सबै नृवंशविद्ले अभिलेख गरेको विवरण हो — चिकित्सकीय तथ्य होइन र चिकित्सकीय सल्लाह पनि होइन। रोगबारे धारणा गाउँ-गाउँ, परिवार-परिवार र पुस्ता-पुस्तामा फरक पर्छ, र पाच्युलाई सोध्ने घरले नै अस्पतालमा जिद्दी गर्न सक्छ। अभिलेखको काम रेकर्डलाई देखिने र ठीकसँग श्रेय दिइएको राख्नु हो, ताकि पाठकले के अभिलेख भयो, कसले गर्‍यो र प्रमाण कहाँ रोकिन्छ देख्न सकून्।
+माथिको सबै नृवंशविद्ले अभिलेख गरेको विवरण हो — चिकित्सकीय तथ्य होइन र चिकित्सकीय सल्लाह पनि होइन। रोगबारे धारणा गाउँ-गाउँ, परिवार-परिवार र पुस्ता-पुस्तामा फरक पर्छ, र पाच्युलाई सोध्ने घरले नै अस्पतालमा जिद्दी गर्न सक्छ। हरेक विवरणसँग अभिलेखक, गाउँ र दशक रहन्छ, ताकि प्रमाण कहाँ रोकिन्छ देखिन्छ।

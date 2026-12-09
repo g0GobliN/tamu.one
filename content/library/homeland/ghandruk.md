@@ -22,7 +22,7 @@ summaryNe: ढुङ्गाका घर, बदलिँदो जीवि�
 
 Ghandruk sits on a ridge with Annapurna South filling the end of the street, and on a clear morning the mountain is so close that people stop noticing it. Tea houses stand where farmhouses stood. A stone staircase climbs between them, and somewhere below the last lodge a woman is turning maize on a mat, doing the work the village did before anyone came to look at it.
 
-That double life is why Ghandruk is worth a chapter. It is not a typical Gurung village, and it is not a museum of one. It is a place where the things this book has described — clans, rituals, migration, soldiering — can be watched happening at once, in a village that has been photographed for a century and has opinions about being photographed.
+Ghandruk leads a double life. It is not a typical Gurung village, and it is not a museum of one. It is a place where clans, ritual, migration and soldiering can be watched happening at once, in a village photographed for a century and with opinions about being photographed.
 
 Two things should be said before the studies are introduced. The village's landscape and architecture should not stand in for every Gurung village; community practices and opportunities differ across valleys and regions, and a village on a trekking route is a poor guide to one four days' walk from the nearest road. And a village studied by two researchers is not a village exhaustively known: it is a village known in two particular ways.
 
@@ -34,7 +34,7 @@ The village also has the oldest kind of authority in the hills: elders who remem
 
 घान्द्रुक एउटा डाँडामा बसेको छ, गल्लीको अन्त्यमा अन्नपूर्ण दक्षिण भरिएको छ, र सफा बिहान पहाड यति नजिक हुन्छ कि मानिसले त्यसलाई देख्नै छाड्छन्। जहाँ किसानका घर थिए त्यहाँ अब चिया-घर छन्। तिनका बीच ढुङ्गाको भर्याङ चढ्छ, र अन्तिम लजभन्दा तल कतै एउटी महिला मकैको ओछ्यानमा मकै पल्टाइरहेकी हुन्छिन् — जो काम गाउँले कसैले हेर्न आउनुअघै गर्दै आएको हो।
 
-त्यही दोहोरो जीवनका कारण घान्द्रुक एक अध्यायको योग्य छ। यो सामान्य गुरुङ गाउँ होइन, न त्यसको संग्रहालय हो। यो त्यस्तो ठाउँ हो जहाँ यो पुस्तकले वर्णन गरेका कुरा — क्ले, कर्म, बसाइँसराइ, सैनिक सेवा — एकैचोटि हुँदै गरेको देख्न सकिन्छ, शताब्दीदेखि तस्बिर खिचिएको र तस्बिर खिचिनुबारे आफ्नै मत भएको गाउँमा।
+घान्द्रुक दोहोरो जीवन बाँच्छ। यो सामान्य गुरुङ गाउँ होइन, न त्यसको संग्रहालय हो। यो त्यस्तो ठाउँ हो जहाँ क्ले, कर्म, बसाइँसराइ र सैनिक सेवा एकैचोटि हुँदै गरेको देखिन्छ, शताब्दीदेखि तस्बिर खिचिएको र तस्बिर खिचिनुबारे आफ्नै मत भएको गाउँमा।
 
 अध्ययन परिचय गर्नुअघि दुई कुरा भन्नुपर्छ। गाउँको भूदृश्य र वास्तुकलालाई हरेक गुरुङ गाउँको प्रतिनिधि मान्नु हुँदैन; उपत्यका र क्षेत्रअनुसार अभ्यास र अवसर फरक पर्छ, र पदयात्रा-मार्गको गाउँ नजिकको बाटोबाट चार दिन टाढाको गाउँको खराब नमुना हो। र दुई अनुसन्धानकर्ताले अध्ययन गरेको गाउँ पूर्ण रूपमा थाहा भएको गाउँ होइन: त्यो दुई खास तरिकाले थाहा भएको गाउँ हो।
 
@@ -52,7 +52,7 @@ The scope of that household research remains important when interpreting its con
 
 What the study shows, within those limits, is how a village negotiates a new economy without dissolving. That is more interesting than either of the stories usually told about trekking — that it saves a place, or that it ruins one — and it is harder to write, because the answer is that it does both, unevenly, over time.
 
-Forestry is the part of the study that surprises readers who expect tourism to be the whole story. A village that cooks for trekkers needs fuel, and a village that was once free to cut is now bound by rules made in Kathmandu and enforced by a local committee. The committee is where the argument happens, and the argument is about who may take what from a slope that everyone can see.
+Forestry is the part of the study that surprises anyone who expects tourism to be the whole story. A village that cooks for trekkers needs fuel, and a village that was once free to cut is now bound by rules made in Kathmandu and enforced by a local committee. The committee is where the argument happens, and the argument is about who may take what from a slope that everyone can see.
 
 The study's other finding is about conservation, and it is a finding about institutions rather than trees. A forest that is used by everyone and owned by the state is, in practice, used by whoever gets there first. A forest managed by a committee with a stake in next year's crop is used differently. The change was not in the resource but in who had the right to decide.
 
@@ -66,7 +66,7 @@ Adhikari र Fischer को सन् २०११ को अध्ययनल�
 
 ती सीमाभित्र अध्ययनले देखाउने कुरा यो हो: गाउँले नयाँ अर्थतन्त्रलाई कसरी घुल्न नदिइकन मोलमोलाइ गर्छ। त्यो पदयात्राबारे सुनाइने दुई कथाभन्दा बढी रोचक छ — यसले ठाउँ बचाउँछ, वा यसले ठाउँ बिगार्छ — र लेख्न पनि गाह्रो, किनकि जवाफ यो हो: यसले दुवै गर्छ, असमान रूपमा, समयसँगै।
 
-वन त्यो भाग हो जसले पर्यटन नै सबै कथा होला भन्ने पाठकलाई छक्क पार्छ। पदयात्रीलाई पकाउने गाउँलाई इन्धन चाहिन्छ, र एक समय खुला रूपमा काट्न पाउने गाउँ अब काठमाडौँमा बनेका र स्थानीय समितिले लागू गर्ने नियममा बाँधिएको छ। समिति नै बहस हुने ठाउँ हो, र बहस सबैले देख्ने भिरालोबाट कसले के लिन पाउने भन्ने हो।
+वन त्यो भाग हो जसले पर्यटन नै सबै कथा होला भन्ने जो कोहीलाई छक्क पार्छ। पदयात्रीलाई पकाउने गाउँलाई इन्धन चाहिन्छ, र एक समय खुला रूपमा काट्न पाउने गाउँ अब काठमाडौँमा बनेका र स्थानीय समितिले लागू गर्ने नियममा बाँधिएको छ। समिति नै बहस हुने ठाउँ हो, र बहस सबैले देख्ने भिरालोबाट कसले के लिन पाउने भन्ने हो।
 
 अध्ययनको अर्को निष्कर्ष संरक्षणबारे छ, र त्यो रूखबारे होइन, संस्थाबारे हो। सबैले प्रयोग गर्ने र राज्यको स्वामित्वमा रहेको वन व्यवहारमा जो पहिले पुग्छ उसैले प्रयोग गर्छ। अर्को वर्षको बालीमा हिस्सा भएको समितिले चलाएको वन फरक तरिकाले प्रयोग हुन्छ। परिवर्तन स्रोतमा भएको थिएन, निर्णय गर्ने हक कसको हुन्छ भन्नेमा भएको थियो।
 
@@ -152,7 +152,7 @@ What the lodges did not change is the obligation. A death still requires the rel
 
 The next village along the ridge has a different story, which is why one study cannot stand for a region. Some villages have more trekkers and fewer farmers; some have neither and are emptying; some have a road and a bus and a very different relationship to the path. Ghandruk is one answer to the question of what a Gurung village becomes, not the answer.
 
-A reader who visits will see the lodges first and the obligations second, which is the wrong order. The right order is the one this chapter has followed: the work, the clans, the rites, and then the economy that arrived to look at them.
+A visitor sees the lodges first and the obligations second. The other order is the truer one: the work, the clans, the rites, and then the economy that arrived to look at them.
 
 ## [ne] सम्पदा-ब्रान्ड बनेको गाउँ
 
@@ -168,4 +168,4 @@ A reader who visits will see the lodges first and the obligations second, which 
 
 डाँडाको अर्को गाउँको कथा फरक छ, त्यसैले एउटा अध्ययनले क्षेत्रको प्रतिनिधित्व गर्न सक्दैन। कुनै गाउँमा पदयात्री बढी र किसान कम छन्; कुनैमा दुवै छैनन् र खाली हुँदै छन्; कुनैमा बाटो र बस छ, र पदमार्गसँग पूरै फरक सम्बन्ध। घान्द्रुक गुरुङ गाउँ के बन्छ भन्ने प्रश्नको एउटा जवाफ हो, जवाफ होइन।
 
-यहाँ आउने पाठकले पहिले लज र पछि दायित्व देख्नेछ, जो उल्टो क्रम हो। ठीक क्रम यही अध्यायले पछ्याएको हो: काम, क्ले, कर्म, र त्यसपछि हेर्न आएको अर्थतन्त्र।
+आउनेले पहिले लज र पछि दायित्व देख्छ। अर्को क्रम बढी साँचो हो: काम, क्ले, कर्म, र त्यसपछि हेर्न आएको अर्थतन्त्र।

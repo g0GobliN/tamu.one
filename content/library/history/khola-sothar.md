@@ -51,9 +51,9 @@ The project completed one excavation season before political insurgency interrup
 
 One season is enough to establish a sequence of occupation and to recover pottery, bone and building traces; it is not enough to date a founding, still less to reconstruct the history of a settlement. A single season also produces a sample, and a sample from one trench in one village is a small window on a large landscape.
 
-Physical remains and community interpretations therefore cannot be condensed into a definitive founding date or a fully reconstructed history of the settlement. What can be said is bounded by one season's evidence, and the account says so rather than filling the gap with inference. That restraint is not a failure of the research; it is what the research actually produced, and a reader is better served by it than by a confident story built on a season's pottery.
+Physical remains and community interpretations therefore cannot be condensed into a definitive founding date or a fully reconstructed history of the settlement. What can be said is bounded by one season's evidence, and the account says so rather than filling the gap with inference. That restraint is not a failure of the research; it is what the research produced, and a season's pottery supports less than a confident story would.
 
-A reader who wants a date will not find one here. That absence is itself part of the record, and it is the reason the next chapter's confederation is described in the terms it is.
+No date can be given. That absence is itself part of the record, and it shapes what can be said about the confederation that followed.
 
 A second season would have changed what could be said. It would have allowed a wider trench, a larger sample and a comparison between the settlement and the fort; it might have produced the radiocarbon dates that a founding claim needs. What exists instead is a fragment, published honestly as a fragment, and that is the material any later account has to work from.
 
@@ -81,7 +81,7 @@ Names that travel through three languages and two centuries of writing arrive in
 
 One caution belongs here too. No unrelated ruins or mountain photographs are presented here as photographs of Kohla. A hill village is easy to illustrate and hard to illustrate truthfully, and a generic picture labelled with a real name is a small lie that spreads: within a year it is on three websites, and within five it is evidence. The second name, though, leads somewhere larger than a village.
 
-Transcription is where local knowledge and scholarly convention meet, and the meeting is usually uneven. A researcher writes what they hear through the phonology of their own language; a clerk writes what fits the registry; a signboard follows neither. Recovering the local form requires asking people who live there, which is why this chapter marks the names as needing verification rather than settling them.
+Transcription is where local knowledge and scholarly convention meet, and the meeting is usually uneven. A researcher writes what they hear through the phonology of their own language; a clerk writes what fits the registry; a signboard follows neither. Recovering the local form requires asking people who live there, so the names are marked as needing verification rather than settled.
 
 None of this makes the names unusable. It makes them provisional, in the way that all place names are provisional when they have crossed a language boundary: usable for an argument, unreliable as an identifier, and best accompanied by the local form when it can be obtained.
 

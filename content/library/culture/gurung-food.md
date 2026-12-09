@@ -56,11 +56,11 @@ The guide describes guests receiving food and drink and notes ceremonial exchang
 
 ## [en] Learning from cooks and speakers
 
-ELA’s public Gurung recording catalogue includes a potato-curry recording, showing how ordinary food knowledge can also support language documentation. A cooking account can preserve names for ingredients, tools, textures and family habits that a formal dictionary misses. This archive has not invented a traditional recipe or assigned unverified Gurung translations to ingredients. A detailed recipe contribution would benefit from a named cook, village or family context, ingredient quantities and permission to publish the account.
+ELA’s public Gurung recording catalogue includes a potato-curry recording, a sign that ordinary food knowledge also serves language documentation. A cooking account preserves names for ingredients, tools, textures and family habits that a formal dictionary misses. No recipe here is invented, and no ingredient carries an unverified Gurung translation. A full recipe needs a named cook, a village, quantities and permission to publish.
 
 ## [ne] पकाउने र बोल्नेबाट सिक्ने
 
-ELA को सार्वजनिक गुरुङ रेकर्डिङ सूचीमा आलुको तरकारीको रेकर्डिङ छ, जसले साधारण खानाको ज्ञानले पनि भाषा-अभिलेखलाई कसरी सघाउन सक्छ देखाउँछ। पाकसम्बन्धी विवरणले औपचारिक शब्दकोशले छुटाउने सामग्री, भाँडा, बनोट र पारिवारिक बानीका नाम जोगाउन सक्छ। यो अभिलेखले परम्परागत रेसिपी बनाएको वा सामग्रीलाई प्रमाणित नभएको गुरुङ अनुवाद दिएको छैन। विस्तृत रेसिपीको योगदानमा नाम खुलेको पकाउने व्यक्ति, गाउँ वा पारिवारिक परिवेश, सामग्रीको मात्रा र प्रकाशन अनुमति हुँदा राम्रो हुन्छ।
+ELA को सार्वजनिक गुरुङ रेकर्डिङ सूचीमा आलुको तरकारीको रेकर्डिङ छ, जसले साधारण खानाको ज्ञानले पनि भाषा-अभिलेखलाई कसरी सघाउन सक्छ देखाउँछ। पाकसम्बन्धी विवरणले औपचारिक शब्दकोशले छुटाउने सामग्री, भाँडा, बनोट र पारिवारिक बानीका नाम जोगाउन सक्छ। यहाँ कुनै रेसिपी बनाइएको छैन, र कुनै सामग्रीलाई प्रमाणित नभएको गुरुङ अनुवाद दिइएको छैन। पूरा रेसिपीका लागि नाम खुलेको पकाउने व्यक्ति, गाउँ, सामग्रीको मात्रा र प्रकाशन अनुमति चाहिन्छ।
 
 ## [en] What is actually on the plate
 

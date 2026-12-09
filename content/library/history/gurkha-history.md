@@ -20,7 +20,7 @@ summaryNe: सैन्य सेवा कथाको महत्त्वप
 
 ## [en] Gurung is not Gurkha
 
-Gurung or Tamu describes a community identity. Gurkha belongs to a wider military history involving more than one community, and the two words sit next to each other so often in print that a reader can be forgiven for treating them as synonyms.
+Gurung or Tamu describes a community identity. Gurkha belongs to a wider military history involving more than one community, and the two words sit next to each other so often in print that they are easily mistaken for synonyms.
 
 Macfarlane and Indrabahadur Gurung describe Gurungs as one of the major groups from which Gurkha soldiers were recruited, not the only group. Magars, Rais, Limbus, Tamangs and others served in the same regiments, wore the same uniform and are commemorated in the same histories, and a book about Gurungs that claimed the Gurkha story as its own would be taking other people's ancestors.
 
@@ -30,7 +30,7 @@ Neither follows. A community can be proud of a regiment without being reducible 
 
 The history that follows is therefore about one community inside a military system, and the system was larger than any community in it.
 
-The confusion is not a small one for a reader new to the subject. It decides whether the chapters that follow describe a people or a profession, and the rest of this chapter is written on the assumption that the answer is a people.
+The confusion decides whether Gurkha history describes a people or a profession. Here it describes a people.
 
 The word itself is a case in point: it entered English through the name of a place, Gorkha, and came to mean a kind of soldier, then a kind of man, and only then a subject of study.
 
@@ -84,11 +84,11 @@ Pariyar को अनुसन्धानले सैनिक भर्ती
 
 ## [en] Lives beyond service
 
-Veterans, families and civilian communities have distinct experiences, and this archive will add biographies and military records only where identities and sources can be verified.
+Veterans, families and civilian communities have distinct experiences, and biographies and military records appear only where identities and sources can be verified.
 
 The caution is not bureaucratic. Service records are full of men with the same name from the same district, and a confident attribution that turns out to be wrong misleads a family about its own ancestor — a mistake that is much harder to undo than to avoid. Where a record cannot be tied to a person, it stays out.
 
-The online version of A Guide to the Gurungs, for instance, is labelled a draft that differs from the published edition. That label is worth repeating, because the draft circulates freely and is often quoted as though it were the book. A reader who wants to cite it should know which version is in front of them.
+The online version of A Guide to the Gurungs, for instance, is labelled a draft that differs from the published edition. That label is worth repeating, because the draft circulates freely and is often quoted as though it were the book. Anyone citing it needs to know which version is in front of them.
 
 The distinction between a veteran's experience and a civilian community's is also easy to blur. A garrison town's shopkeeper, a soldier's widow and a recruit's younger brother lived the same connection differently, and a history that speaks only of soldiers will misdescribe most of the people it claims to describe.
 
@@ -156,7 +156,7 @@ The system was never simply military: it was an economic relationship, a diploma
 
 Which is why the pensions that followed changed the hills more than the campaigns did.
 
-The handbooks are therefore evidence of a relationship rather than a description of a people. They tell a reader what a recruiting officer expected to find, which is not the same thing as what was there.
+The handbooks are therefore evidence of a relationship rather than a description of a people. They record what a recruiting officer expected to find, which is not the same as what was there.
 
 The districts, the depots and the handbooks together produced a self-fulfilling description: an officer who expected to find certain qualities tended to write them down, and the next officer read the file first.
 
@@ -214,7 +214,7 @@ But the same story has been used to define Gurungs entirely as soldiers, to flat
 
 Recent scholarship, including Mitra Pariyar's work on caste, military and migration, treats the Gurkha connection as a social and economic system that shaped everything from marriage to housing. That framing does not diminish the courage; it explains the conditions in which the courage was asked for, and who was left out when the asking stopped.
 
-The archive keeps the courage and examines the system. A reader who wants only the medals will find them in regimental histories, which are good at medals; a reader who wants to understand why a village emptied its young men will find the answer in a system, and the system is what this chapter has tried to describe.
+The courage is real, and the system that used it can be examined. Regimental histories keep the medals; the reason a village emptied its young men lies in the system described above.
 
 Where that system carried people is the subject of the final chapter.
 
