@@ -21,6 +21,7 @@ sources:
   - shanti
   - moisala-2019
   - money
+  - lautarchiv
 sourceNote.stirr-dohori: on festival dohori and its public setting
 sourceNote.museum-nepal: the sections on dohori and Ghatu
 sourceNote.moisala: pp. 152–176, on the Ghatu cycle and its performers
@@ -30,6 +31,7 @@ sourceNote.guide: on song, dance and the shift to Nepali pop
 sourceNote.shanti: on the Syarga dance within the funeral rites
 sourceNote.moisala-2019: on heritagisation and its costs
 sourceNote.money: the vocabulary of *dhok* in a 1918 manual
+sourceNote.lautarchiv: the catalogue entries for PK 636, PK 637 and PK 639, with speaker, place and duration
 titleEn: Songs of the hills: dohori, Ghatu and the sung word
 summaryEn: Question-and-answer duets, three-day dance-dramas, work songs and laments — and the words people use for them.
 titleNe: डाँडाका गीत: दोहोरी, घाटु र गाइने शब्द
@@ -62,9 +64,11 @@ Sorathi, performed around Dasain, is a dance-drama of King Jayasingh and Queen H
 
 Charitra is the third of the sung dance-dramas, and the one that crosses community lines most openly. In central Nepal, pangdure names a set of dance forms that multiethnic troupes perform — Sorathi and Charitra among them — with a lead dancer, dancers who carry madals at their waists, and maruni who dance the female roles, all drawn from different castes and communities. Its episodes come from the epics and are sung in Nepali: Rama's exile, the life of Krishna, and others. Gurung performers made a version of their own. The Krishna Charitra was devised in the 1920s by Subba Narjang Gurung of Ghanpokhara, Lamjung, who took the Krishna story and the melodies of Sorathi and changed the dance.
 
-The clip below is a different episode, and it is not a Gurung performance. Sane Nepali of Jyamrung, in Dhading, sings the episode of Rama's exile, “Rama banabasa”, in Nepali, with English subtitles burned into the picture. The catalogue does not claim him for any one community. It is here as the shared, Nepali-language form of Charitra — the genre to which the Krishna Charitra also belongs — and it is a field video of one singer rather than a staged dance by a troupe.
+Charitra's episodes are sung in Nepali, and a singer may hold one episode rather than the whole cycle: Sane Nepali of Jyamrung, in Dhading, sings the episode of Rama's exile, “Rama banabasa”, and the catalogue that records him does not claim him for any one community. The Gurung contribution to this shared repertoire is the Krishna Charitra, and the two sit in the same genre without belonging to the same community.
 
-[[media:charitra-rama-banabasa]]
+The Tamu Charitra in the recording below belongs to the Gurung side of that history: it invokes Saraswati in Tamu and Nepali, and it is sung here by Sangam Gurung, Mohan Rana, Rita Thapa Magar and Anna Stirr, with Raju Maharjan on mādal.
+
+[[media:charitra-tamu-song]]
 
 ## [ne] गाइने महाकाव्य: घाटु, सोरठी, चरित्र
 
@@ -76,9 +80,11 @@ The clip below is a different episode, and it is not a Gurung performance. Sane 
 
 चरित्र तेस्रो गाइने नृत्य-नाटक हो, र समुदायको सीमा सबैभन्दा खुलेर नाघ्ने पनि। मध्य नेपालमा “पाङ्दुरे” भन्नाले बहुजातीय टोलीले देखाउने नाचहरूको समूह बुझिन्छ — सोरठी र चरित्र तिनमा पर्छन् — जहाँ अगुवा नर्तक, कम्मरमा मादल बाँधेर नाच्ने, र महिला भूमिका नाच्ने मारुनी फरक जात र समुदायबाट आउँछन्। यसका प्रसंग महाकाव्यबाट लिइन्छन् र नेपालीमा गाइन्छन्: रामको बनबास, कृष्णको जीवन, र अरू पनि। गुरुङ कलाकारले आफ्नै संस्करण बनाए। कृष्ण चरित्र सन् १९२० को दशकमा लमजुङको घनपोखराका सुब्बा नरजङ गुरुङले बनाए, जसले कृष्णको कथा र सोरठीको धुन लिएर नाचको शैली बदले।
 
-तलको क्लिप अर्कै प्रसंग हो, र यो गुरुङ प्रस्तुति होइन। धादिङको ज्याम्रुङका साने नेपालीले रामको बनबासको प्रसंग “राम बनबास” नेपालीमा गाउनुहुन्छ, र अंग्रेजी उपशीर्षक तस्बिरमै लेखिएका छन्। अभिलेखले उनलाई कुनै एउटा समुदायको दाबी गर्दैन। यो चरित्रको साझा, नेपाली-भाषी रूपको उदाहरणका रूपमा यहाँ छ — त्यही विधा जसमा कृष्ण चरित्र पनि पर्छ — र यो टोलीको मञ्च-प्रस्तुति होइन, एउटा गायकको फिल्ड भिडियो हो।
+चरित्र नेपालीमा गाइन्छ, र एउटा गायकले पूरै चक्र होइन, एउटा प्रसंग मात्र राख्न सक्छ: धादिङको ज्याम्रुङका साने नेपालीले रामको बनबासको प्रसंग “राम बनबास” गाउनुहुन्छ, र उनलाई अभिलेख गर्ने सूचीले कुनै एउटा समुदायको दाबी गर्दैन। यो साझा परम्परामा गुरुङको योगदान कृष्ण चरित्र हो, र दुवै एउटै विधामा पर्छन् तर एउटै समुदायका होइनन्।
 
-[[media:charitra-rama-banabasa]]
+तलको तमु चरित्र त्यही इतिहासको गुरुङ पक्षमा पर्छ: यसले तमु र नेपालीमा सरस्वतीको वन्दना गर्छ, र यहाँ सङ्गम गुरुङ, मोहन राना, रीता थापा मगर र अन्ना स्टिरले गाएका छन्, मादलमा राजु महर्जन छन्।
+
+[[media:charitra-tamu-song]]
 
 ## [en] Lament, which is not called music
 
@@ -103,3 +109,11 @@ No Gurung song, drum or rite named "dhok" or "dhok bhet" appears in the ethnogra
 ## [ne] मिल्दाजुल्दा शब्द: धोक, ढोका, डोको
 
 नृवंश-विवरण वा अभिलेखमा "धोक" वा "धोक भेट" नामको गुरुङ गीत, बाजा वा विधा भेटिँदैन। सुनिनमा नजिक नेपाली शब्दको अर्थ अर्कै छ: *धोक* भनेको ढोग वा पूजा हो, सन् १९१८ को गोर्खाली म्यानुअलमा चिठी आदरसाथ सुरु गर्दा प्रयोग हुने शब्द; *ढोका* ढोका हो; *डोको* शङ्कु आकारको बोक्ने डालो हो; र *भेट* भनेको भेटघाट हो। प्रश्नोत्तर गाएर गरिने भेट नै दोहोरी हो। गाउँको नामसहित लेखिएको स्थानीय शब्द यसै अध्यायमा बाँकीका साथै राखिन्छ।
+
+## [en] The oldest recording of the singing
+
+The oldest recording of Gurung song that is known was made far from Nepal, on 2 January 1917, in the prisoner-of-war camp at Wünsdorf, south of Berlin. A singer named Motilal, from Marpan in Kaski, cut samples of between seventeen and thirty-six seconds for Heinrich Lüders, who was recording the languages and music of South Asia for the sound archive of the Prussian State Library. The discs are shellac, mono, and were cut through an acoustic horn, so the voice is thin and the room is audible behind it. Motilal also told stories for the collection, and two other Gurung speakers, Hari Prasad of Satum and Dilraj of Nawakote, recorded speech samples in the same session. The twelve discs from that day are held by the Lautarchiv of Humboldt University; the catalogue and the written transcriptions are open to read, and the sound is released only under a signed use agreement. No earlier recording of Gurung song is known.
+
+## [ne] गाइनेको सबैभन्दा पुरानो रेकर्डिङ
+
+ज्ञात गुरुङ गीतको सबैभन्दा पुरानो रेकर्डिङ नेपालबाट टाढा, सन् १९१७ जनवरी २ मा बर्लिनको दक्षिणमा रहेको भुएन्सडोर्फ युद्धबन्दी शिविरमा भएको थियो। कास्कीको मार्पानका मोतीलाल नामका गायकले हेनरिक लुडर्सका लागि सत्रदेखि छत्तीस सेकेन्डका नमुना रेकर्ड गरे; लुडर्स प्रसियन राज्य पुस्तकालयको ध्वनि अभिलेखका लागि दक्षिण एसियाका भाषा र सङ्गीत रेकर्ड गर्दै थिए। डिस्क सेलाख र मोनो थिए र ध्वनि-बाँसुरीमार्फत काटिएका थिए, त्यसैले स्वर पातलो छ र पछाडि कोठाको आवाज सुनिन्छ। मोतीलालले सङ्ग्रहका लागि कथा पनि सुनाए, र सतुमका हरि प्रसाद तथा नवाकोटका दिलराज नामका दुई गुरुङ वक्ताले त्यही सत्रमा बोलीका नमुना रेकर्ड गरे। त्यस दिनका बाह्र डिस्क अहिले हुम्बोल्ट विश्वविद्यालयको लाउटार्किभमा छन्; सूची र लिखित प्रतिलिपि पढ्न खुला छन्, र ध्वनि हस्ताक्षर गरिएको उपयोग सम्झौताअन्तर्गत मात्र दिइन्छ। गुरुङ गीतको यसभन्दा पुरानो रेकर्डिङ ज्ञात छैन।

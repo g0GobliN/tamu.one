@@ -3,16 +3,12 @@
     "en": {
       "eyebrow": "THE LISTENING ROOM",
       "title": "Listen: speech, song and dance",
-      "intro": "Six recordings: a sample of spoken Tamu Kyi, three songs and two films of drums, each with its performer, place, date and licence.",
-      "closing": "The oldest recordings of the language, the 1917 wax discs made in Berlin, are held by the Lautarchiv of Humboldt University and do not play here.",
-      "closingLabel": "About the 1917 discs"
+      "intro": "Five recordings play on this page, from files held here: one sample of spoken Tamu Kyi, three songs and one film of a drum, each with its performer, place, date and licence. Below them are the oldest recordings of the language, listed disc by disc."
     },
     "ne": {
       "eyebrow": "सुन्ने कोठा",
       "title": "सुन्नुहोस्: बोली, गीत र नाच",
-      "intro": "छ रेकर्डिङ: तामु क्यिको एक नमुना, तीन गीत र मादलका दुई दृश्य; हरेकसँग गायक, ठाउँ, मिति र अनुमतिपत्र दिइएको छ।",
-      "closing": "भाषाका सबैभन्दा पुराना रेकर्डिङ, सन् १९१७ मा बर्लिनमा बनेका मोमका डिस्क, हुम्बोल्ट विश्वविद्यालयको लाउटार्किभसँग छन् र यहाँ बज्दैनन्।",
-      "closingLabel": "सन् १९१७ का डिस्कबारे"
+      "intro": "यो पृष्ठमा पाँच रेकर्डिङ बज्छन्, यहीँ राखिएका फाइलबाट: तामु क्यिको एक बोली नमुना, तीन गीत र मादलको एक दृश्य; हरेकसँग गायक, ठाउँ, मिति र अनुमतिपत्र दिइएको छ। तल भाषाका सबैभन्दा पुराना रेकर्डिङ डिस्क-डिस्कै गणना गरिएका छन्।"
     }
   },
   "recordings": [
@@ -20,8 +16,128 @@
     "charitra-tamu-song",
     "madal-jhyaure-sali-bhena-jau",
     "madal-sorathi-lami-chhoti-tal",
-    "charitra-rama-banabasa",
     "khaijadi-chudka-tal-demonstration"
   ],
-  "closingUrl": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10534"
+  "archive": {
+    "en": {
+      "title": "The 1917 Berlin discs",
+      "intro": "On 2 January 1917, in the prisoner-of-war camp at Wünsdorf, south of Berlin, Heinrich Lüders recorded Gurung speakers and a Gurung singer for the sound archive that Wilhelm Doegen had founded at the Prussian State Library. The recordings were cut on 27 cm wax and shellac discs, mono, through an acoustic horn, and they are the oldest surviving sound of Tamu Kyi and of Gurung song. The discs are held today by the Lautarchiv of Humboldt University.",
+      "note": "The catalogue and the written papers — the speaker's questionnaire, the text in two spellings and a German translation — are open to read. The sound is not: the Lautarchiv sends recordings only under a signed use agreement, and the Gurung discs are not among the few samples that play on its own website. Each disc is listed below with its speaker, the place he came from and its running time, and each inventory number opens the archive's catalogue entry. A reader who needs the sound writes to lautarchiv@hu-berlin.de for the agreement."
+    },
+    "ne": {
+      "title": "सन् १९१७ का बर्लिन डिस्क",
+      "intro": "सन् १९१७ जनवरी २ मा, बर्लिनको दक्षिणमा रहेको भुएन्सडोर्फ युद्धबन्दी शिविरमा, हेनरिक लुडर्सले गुरुङ वक्ता र एक गुरुङ गायकलाई विल्हेम डेगेनले प्रसियन राज्य पुस्तकालयमा स्थापना गरेको ध्वनि अभिलेखका लागि रेकर्ड गरे। यी रेकर्डिङ २७ सेन्टिमिटरका मोम र सेलाख डिस्कमा, मोनो, ध्वनि-बाँसुरीमार्फत काटिएका थिए, र तिनै तमु क्यि र गुरुङ गीतका सबैभन्दा पुराना बचेका आवाज हुन्। डिस्क अहिले हुम्बोल्ट विश्वविद्यालयको लाउटार्किभसँग छन्।",
+      "note": "सूची र लिखित कागजात — वक्ताको प्रश्नावली, दुई लेखाइमा पाठ र जर्मन अनुवाद — पढ्न खुला छन्। ध्वनि खुला छैन: लाउटार्किभले हस्ताक्षर गरिएको उपयोग सम्झौताअन्तर्गत मात्र रेकर्डिङ दिन्छ, र गुरुङ डिस्क तिनका आफ्नै वेबसाइटमा बज्ने थोरै नमुनामा पर्दैनन्। तल हरेक डिस्क वक्ता, उनको ठाउँ र अवधिसहित दिइएको छ, र हरेक इन्भेन्टरी नम्बरले अभिलेखको सूची-प्रविष्टि खोल्छ। ध्वनि चाहिनेले सम्झौताका लागि lautarchiv@hu-berlin.de मा लेख्न सक्छ।"
+    }
+  },
+  "archiveItems": [
+    {
+      "disc": "PK 636/1",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Hari Prasad",
+      "origin": "Satum, Nepal",
+      "duration": "0:42",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10534"
+    },
+    {
+      "disc": "PK 636/2",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Hari Prasad",
+      "origin": "Satum, Nepal",
+      "duration": "0:26",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10535"
+    },
+    {
+      "disc": "PK 636/3",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Hari Prasad",
+      "origin": "Satum, Nepal",
+      "duration": "0:34",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10536"
+    },
+    {
+      "disc": "PK 637/1",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Dilraj",
+      "origin": "Nawakote, Nepal",
+      "duration": "0:50",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10537"
+    },
+    {
+      "disc": "PK 637/2",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Hari Prasad",
+      "origin": "Satum, Nepal",
+      "duration": "1:01",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10538"
+    },
+    {
+      "disc": "PK 637/3",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Hari Prasad",
+      "origin": "Satum, Nepal",
+      "duration": "0:50",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10539"
+    },
+    {
+      "disc": "PK 639/1",
+      "labelEn": "Song sample",
+      "labelNe": "गीत नमुना",
+      "speaker": "Motilal",
+      "origin": "Marpan, Kaski",
+      "duration": "0:36",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10546"
+    },
+    {
+      "disc": "PK 639/2",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Motilal",
+      "origin": "Marpan, Kaski",
+      "duration": "0:17",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10547"
+    },
+    {
+      "disc": "PK 639/3",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Motilal",
+      "origin": "Marpan, Kaski",
+      "duration": "0:22",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10548"
+    },
+    {
+      "disc": "PK 639/4",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Motilal",
+      "origin": "Marpan, Kaski",
+      "duration": "0:27",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10549"
+    },
+    {
+      "disc": "PK 639/5",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Motilal",
+      "origin": "Marpan, Kaski",
+      "duration": "0:28",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10550"
+    },
+    {
+      "disc": "PK 639/6",
+      "labelEn": "Speech sample",
+      "labelNe": "बोली नमुना",
+      "speaker": "Motilal",
+      "origin": "Marpan, Kaski",
+      "duration": "0:30",
+      "url": "https://www.lautarchiv.hu-berlin.de/en/objekte/lautarchiv/10551"
+    }
+  ]
 }
