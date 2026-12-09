@@ -3771,27 +3771,6 @@ html[lang="ne"] .collection-number {
   text-decoration: underline;
 }
 
-/* ---------- Citation panel ---------- */
-.cite-panel {
-  max-width: 42rem;
-  margin-top: 1rem;
-  padding: 1rem 1.1rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--card);
-}
-.cite-panel p {
-  margin: 0.4rem 0 0.9rem;
-  font-size: 0.9rem;
-  line-height: 1.7;
-  overflow-wrap: anywhere;
-}
-.cite-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
 /* ---------- Reading size ---------- */
 .reading-size {
   display: inline-flex;
