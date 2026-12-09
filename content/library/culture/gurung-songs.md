@@ -76,6 +76,14 @@ Older songs were in Tamu Kyi, and the Rodhi songs kept a poetic vocabulary that 
 
 पुराना गीत तामु क्यिमा थिए, र रोदीका गीतले साधारण बोलीमा नहुने काव्यिक शब्दावली राख्थे। म्याकफर्लेन र गुरुङले एउटा परिवर्तन लेख्छन्: सन् १९८०–९० को दशकसम्म रोदीका गायकले परम्परागत गुरुङ गीतभन्दा नेपाली पप गीत बढी गाउन थाले, र विद्यालय, बसाइँसराइ तथा मिश्रित भेलाको हिन्दु आलोचनासँगै रोदी आफैँ कमजोर भयो। मोइसालाले त्यसपछिको कुरा देखाउँछिन् — चाड र राज्यका कार्यक्रमका लागि केही विधालाई "सम्पदा" छानिनु, र बाहिरियाका लागि मञ्चमा देखाइएको परम्पराले आफ्नो सामाजिक र धार्मिक काम गुमाउन सक्ने जोखिम। कुनै विवरणले सङ्गीत मर्दै छ भन्दैन। दुवैले यो पुनर्गठन हुँदै छ, र हराउनेमध्ये केही कतै रेकर्ड नभएको छ भन्छन्।
 
+## [en] Where to hear them
+
+Four of the forms described here are recorded in this site's [listening room](/listening): a Charitra song in Tamu and Nepali, a jhyāure, the slow and fast soraṭhī tāls, and a khaijadī lesson on the chuḍkā tāls of pāṅgdure dance. Each plays with its performer, place and date printed under it, so a reader can put the description beside the sound.
+
+## [ne] कहाँ सुन्ने
+
+यहाँ वर्णन गरिएका चार विधा यो साइटको [सुन्ने कोठा](/listening)मा रेकर्ड छन्: तमु र नेपालीमा एउटा चरित्र गीत, एउटा झ्याउरे, सोरठीका ढिलो र छिटो ताल, र पाङ्दुरे नाचको चुड्का तालमा खैंजडीको पाठ। हरेकसँगै गायक, ठाउँ र मिति लेखिएको छ, त्यसैले पाठकले वर्णनलाई ध्वनिसँगै राखेर हेर्न सक्छन्।
+
 ## [en] Words that look alike: dhok, dhoka, doko
 
 Readers sometimes ask about a Gurung "dhok" or "dhok bhet". The archive has not found a Gurung song, drum or rite by that name in the ethnographic or archival record, and it will not invent one. The Nepali words that sound close mean something else: *dhok* is a bow or act of worship, the word a letter used to open respectfully in a 1918 Gurkhali manual; *dhoka* is a door; *doko* is a conical carrying basket; and *bhet* is a meeting. The question behind the query is a real one, though: a meeting between two people, sung as questions and answers, is exactly what dohori is. If a local term has been missed, a reader who knows it can send it with the village it comes from, and this chapter can carry it with the same care as the rest.
