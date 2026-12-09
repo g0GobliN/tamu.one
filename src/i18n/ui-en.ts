@@ -158,7 +158,7 @@ export const en = {
     intro: "History, language, places and people. Follow a thread. Discover a connection.",
     archiveTitle: "The Archive",
     archiveIntro:
-      "Every article in the collection, in one searchable place. Filter by subject, region and type of evidence.",
+      "Gurung history, language, culture and geography, searchable by subject, region and type of evidence.",
     searchLabel: "Search articles",
     searchPlaceholder: "Search history, places, traditions…",
     clearSearch: "Clear search",
@@ -250,9 +250,10 @@ export const en = {
     empty: "No chapters have been reviewed yet.",
   },
   timeline: {
-    eyebrow: "EXPLORE BY DATE",
+    eyebrow: "TAMU · HISTORY BY DATE",
     title: "Timeline of Gurung history",
-    intro: "Pick a period, tap any moment to learn more, and open the stories behind it.",
+    intro:
+      "Gurung history by date, from ancestral journeys and the first written records to the Gurkha regiments, the identity movement and the worldwide Tamu community of today.",
     allPeriods: "All periods",
     periodsLabel: "Periods",
     related: "RELATED STORIES",
