@@ -9,6 +9,13 @@
 import raw from "../../content/places.json";
 import { defaultLocale, type Locale } from "@/i18n/locales";
 
+export interface PlaceCoordinates {
+  lat: number;
+  lon: number;
+  /** The OpenStreetMap object the coordinate is read from. */
+  osm: string;
+}
+
 export interface PlaceRecord {
   id: string;
   nameEn: string;
@@ -18,6 +25,8 @@ export interface PlaceRecord {
   /** The chapter whose summary introduces the place. */
   article: string;
   image?: string;
+  /** Present only where an OpenStreetMap object gives a checkable point. */
+  coordinates?: PlaceCoordinates;
   /** Chapters shown on the hub, including `article`. */
   slugs: string[];
 }

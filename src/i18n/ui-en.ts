@@ -915,6 +915,12 @@ Anything else:
     title: "Places in the archive",
     intro:
       "Villages, valleys and pastures of the Gurung homeland. Each place holds the chapters, dated moments and photograph connected to it.",
+    mapTitle: "The places on a map",
+    mapIntro: "From the Annapurna foothills to the Dhorpatan valley. Each pin opens that place.",
+    mapLabel: "Map of the places in the archive",
+    mapCredit: "Map tiles © OpenStreetMap contributors, under the ODbL licence.",
+    mapCoordinates: "Place coordinates, from OpenStreetMap:",
+    mapLamjungNote: "Lamjung is pinned at Besisahar, the district headquarters.",
     chapters: "Chapters about this place",
     chapterCount: "chapters",
     timeline: "Moments in the timeline",
