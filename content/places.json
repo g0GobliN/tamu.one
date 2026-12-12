@@ -7,6 +7,11 @@
     "regionNe": "कास्की, गण्डकी",
     "article": "ghandruk",
     "image": "village",
+    "coordinates": {
+      "lat": 28.376865,
+      "lon": 83.807793,
+      "osm": "https://www.openstreetmap.org/node/388572114"
+    },
     "slugs": [
       "ghandruk",
       "terraces-and-crops",
@@ -25,6 +30,11 @@
     "regionNe": "कास्की, गण्डकी",
     "article": "sikles",
     "image": "sikles",
+    "coordinates": {
+      "lat": 28.3579571,
+      "lon": 84.1049946,
+      "osm": "https://www.openstreetmap.org/node/4817959277"
+    },
     "slugs": [
       "sikles",
       "sikles-initiation",
@@ -42,6 +52,11 @@
     "regionNe": "मनाङ, गण्डकी",
     "article": "manang",
     "image": "manang",
+    "coordinates": {
+      "lat": 28.666111,
+      "lon": 84.023117,
+      "osm": "https://www.openstreetmap.org/node/293620183"
+    },
     "slugs": [
       "manang",
       "kyirong-and-the-north",
@@ -57,6 +72,11 @@
     "regionNe": "लमजुङ, गण्डकी",
     "article": "lamjung",
     "image": "gurungKid",
+    "coordinates": {
+      "lat": 28.231316,
+      "lon": 84.376144,
+      "osm": "https://www.openstreetmap.org/node/293621413"
+    },
     "slugs": [
       "lamjung",
       "hill-kingdoms",
@@ -72,6 +92,11 @@
     "regionNe": "कास्की–लमजुङ उच्च पहाड",
     "article": "khola-sothar",
     "image": "siklesStream",
+    "coordinates": {
+      "lat": 28.3789568,
+      "lon": 84.1850261,
+      "osm": "https://www.openstreetmap.org/node/11275673831"
+    },
     "slugs": [
       "khola-sothar",
       "migrations",
@@ -87,6 +112,11 @@
     "regionNe": "बागलुङ, रुकुम र म्याग्दी",
     "article": "dhorpatan-herding",
     "image": "sheepDhorpatan",
+    "coordinates": {
+      "lat": 28.4902865,
+      "lon": 83.0672741,
+      "osm": "https://www.openstreetmap.org/node/3095431554"
+    },
     "slugs": [
       "dhorpatan-herding",
       "seasonal-herding",

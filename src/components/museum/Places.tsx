@@ -5,6 +5,7 @@ import { getArticleBySlug } from "@/i18n/content";
 import { useLocale, useUi } from "@/i18n";
 import { localizeMedia } from "@/i18n/media-ne";
 import { AppLink } from "./AppLink";
+import { PlaceMap } from "./PlaceMap";
 
 /** Every place that has enough chapters to gather into a hub. */
 export function Places() {
@@ -18,6 +19,7 @@ export function Places() {
         <h1>{ui.places.title}</h1>
         <p>{ui.places.intro}</p>
       </section>
+      <PlaceMap />
       <section className="library-content">
         <div className="place-grid">
           {places.map((place) => {

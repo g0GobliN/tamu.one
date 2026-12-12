@@ -3919,6 +3919,134 @@ html[lang="ne"] .collection-number {
   scroll-margin-top: 110px;
 }
 
+/* ---------- Places on a map ---------- */
+.place-map-section {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 1.5rem 3rem;
+}
+.place-map-section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 500;
+}
+.place-map-intro {
+  max-width: 46rem;
+  margin-top: 0.5rem;
+  color: var(--muted-foreground);
+}
+.place-map-figure {
+  margin: 1.25rem 0 0;
+}
+.place-map-frame {
+  overflow-x: auto;
+}
+.place-map {
+  position: relative;
+  width: 100%;
+  max-width: 768px;
+  margin: 0 auto;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--muted);
+}
+.place-map .map-tile {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+.map-pin {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  color: inherit;
+}
+.map-pin-dot {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.45);
+  transition: transform 0.15s ease;
+}
+.map-pin:hover .map-pin-dot,
+.map-pin:focus-visible .map-pin-dot {
+  transform: scale(1.35);
+}
+.map-pin:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.map-pin-label {
+  position: absolute;
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.map-pin-below .map-pin-label {
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.map-pin-above .map-pin-label {
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.map-attribution {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  z-index: 3;
+  padding: 0.05rem 0.4rem;
+  border-radius: 3px;
+  background: rgb(255 255 255 / 0.9);
+  color: #333;
+  font-size: 0.65rem;
+}
+.place-map-caption {
+  display: grid;
+  gap: 0.25rem;
+  max-width: 768px;
+  margin: 0.7rem auto 0;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+}
+.place-map-caption a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.place-map-caption a:hover {
+  color: var(--primary);
+}
+@media (max-width: 520px) {
+  .map-pin-dot {
+    width: 10px;
+    height: 10px;
+  }
+  .map-pin-label {
+    padding: 0.05rem 0.3rem;
+    font-size: 0.6rem;
+  }
+}
+
 /* ---------- Places ---------- */
 .place-grid {
   display: grid;
